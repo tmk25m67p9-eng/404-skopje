@@ -97,8 +97,7 @@ const town: Town = {
     ],
   },
   notes: {
-    howChecked: { mk: 'Страниците се читани во прелистувач и преку сајтот, а документите се преземени и броени (текстот не е чуван). Сè е читано по една страница во секунда, со почитување на robots.txt, на 18.12.2026.', en: 'The pages were checked in a browser and through the site, and the documents were downloaded and counted (the text was not kept). Everything was read one page a second, obeying robots.txt, on 18 Dec 2026.' },
-    documentsLead: { mk: 'Овде се броени страниците со текст што може да се пребара. Не е направена читлива верзија на ниту еден документ.', en: 'Here the pages with searchable text are counted. No readable version of any document was made.' },
+    howChecked: { mk: 'Страниците се читани во прелистувач и преку сајтот, а документите се преземени и броени (чуван е само текстот на документот со читлива верзија). Сè е читано по една страница во секунда, со почитување на robots.txt, на 18.12.2026.', en: 'The pages were checked in a browser and through the site, and the documents were downloaded and counted (only the text of the document with a readable edition was kept). Everything was read one page a second, obeying robots.txt, on 18 Dec 2026.' },
     contractsOnSite: { mk: 'Страницата „Јавни набавки“ на општината не ги вградува договорите: нуди само планови и индикатори.', en: 'The municipality’s “Public procurement” page does not embed the contracts: it offers only plans and indicators.' },
     schoolsNotRead: { mk: 'Прочитани се само страниците за училиштата на сајтот на општината, не сајтовите на самите училишта.', en: 'Only the pages about the schools on the municipality’s site were read, not the schools’ own sites.' },
     schoolsChecked: { mk: 'Проверено во прелистувач, 18 декември 2026.', en: 'Checked in a browser, 18 December 2026.' },

@@ -102,8 +102,7 @@ const town: Town = {
     ],
   },
   notes: {
-    howChecked: { mk: 'Страниците се читани преку сајтот и во прелистувач, а документите се преземени и броени по страница (текстот не е чуван). Сè е читано по една страница во секунда, со почитување на robots.txt.', en: 'The pages were read through the site and in a browser, and the documents were downloaded and counted by page (the text was not kept). Everything was read at one page a second, obeying robots.txt.' },
-    documentsLead: { mk: 'Овде се броени страниците со текст што може да се пребара. Не е направена читлива верзија на ниту еден документ.', en: 'Here the pages with searchable text are counted. No readable version of any document was made.' },
+    howChecked: { mk: 'Страниците се читани преку сајтот и во прелистувач, а документите се преземени и броени по страница (чуван е само текстот на документот со читлива верзија). Сè е читано по една страница во секунда, со почитување на robots.txt.', en: 'The pages were read through the site and in a browser, and the documents were downloaded and counted by page (only the text of the document with a readable edition was kept). Everything was read at one page a second, obeying robots.txt.' },
     contractsOnSite: { mk: 'Страниците „Планирани набавки“, „Склучени договори“ и „Реализирани договори“ ги вградуваат списоците од порталот.', en: 'The pages “Planned procurement”, “Concluded contracts” and “Realised contracts” embed the portal’s lists.' },
     schoolsNotRead: { mk: 'Прочитани се само страниците за училиштата и градинката на сајтот на општината, не сајтовите на самите училишта.', en: 'Only the pages about the schools and the kindergarten on the municipality’s site were read, not the schools’ own sites.' },
     schoolsChecked: { mk: 'Адресите на сајтовите проверени на 18 декември 2026.', en: 'The website addresses were checked on 18 December 2026.' },

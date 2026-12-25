@@ -22,10 +22,12 @@ __pycache__/
 *.pyc
 # Centar readable documents stay on this computer, like Karpoš
 public/towns/centar/documents/
-# Kisela Voda readable documents stay on this computer, like Karpoš
-public/towns/kiselavoda/documents/
+# Of Kisela Voda and Čair only the released readable documents are stored (25 Dec 2026); the others stay on this computer, like Karpoš
+public/towns/kiselavoda/documents/*
+!public/towns/kiselavoda/documents/budzet-2026/
 
 # unredacted copies of saved pages: they show private contact details
 evidence-originals/
-public/towns/cair/documents/
+public/towns/cair/documents/*
+!public/towns/cair/documents/budzet-2026/
 *.tsbuildinfo

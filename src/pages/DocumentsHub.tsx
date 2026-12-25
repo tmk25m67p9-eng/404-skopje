@@ -11,7 +11,7 @@ export function DocumentsHub() {
   const sessions = useJson<{ duration: number }[]>(townFile('transcripts/index.json'))
   const cards: { href: string; n: number | string; text: T; name: T; icon: string }[] = []
   const editions = (TOWN.documents ?? []).filter((d) => SHOW_DRAFTS || d.publish).length
-  if (editions) cards.push({ href: '#/dokumenti/izdanija', n: editions, icon: 'file-pdf', name: { mk: 'Читливи верзии', en: 'Readable editions' }, text: { mk: 'скенирани документи, направени читливи', en: 'scanned documents, made readable' } })
+  if (editions) cards.push({ href: '#/dokumenti/izdanija', n: editions, icon: 'file-pdf', name: { mk: 'Читливи верзии', en: 'Readable editions' }, text: { mk: 'документи што не се пребаруваа, направени читливи', en: 'documents that could not be searched, made readable' } })
   if (TOWN.checkedTranscript) {
     const hrs = sessions ? Math.round(sessions.reduce((s, i) => s + i.duration, 0) / 3600) : 0
     cards.push({ href: '#/dokumenti/sednici', n: sessions ? sessions.length : '…', icon: 'video-recorder', name: { mk: 'Седници на Советот', en: 'Council sessions' }, text: hrs ? { mk: `седници, околу ${hrs} часа снимка`, en: `sessions, about ${hrs} hours of recording` } : { mk: 'седници на Советот', en: 'Council sessions' } })

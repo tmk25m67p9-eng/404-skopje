@@ -6,7 +6,7 @@
  *
  * The findings are in findings.ts; register.ts and severity.ts hold what is said about each; duties.ts what the law says must be public.
  * Not done in piece 5a: the schools', kindergartens' and the public company's own sites, the municipality's boundary
- * outline, a readable copy of the budget, the amendment search on the procurement portal, the promises (no programme found).
+ * outline, the amendment search on the procurement portal, the promises (no programme found).
  */
 import type { Town } from '../../town/types'
 import CARD from './card.json'

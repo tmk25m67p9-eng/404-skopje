@@ -22,6 +22,8 @@ type Doc = {
     made: string
     dpi?: number /** turned from Latin codes, not machine-read */
     converted?: boolean
+    /** places corrected from the page picture (kit/fixes) */
+    fixed?: number
   }
   pages: Page[]
 }
@@ -69,11 +71,11 @@ export function Documents() {
       <PageHead
         trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Читливи верзии', en: 'Readable editions' } }]}
         eyebrow={{ mk: 'Како би требало да биде', en: 'As it should have been' }}
-        title={{ mk: 'Скенирани документи во читлив облик', en: 'Scanned documents, made readable' }}
-        lead={TOWN.notes?.documentsLead ?? { mk: 'Скенирани документи (слики), прочитани машински, со поглавја, пребарување и резиме. Од секој дел може да се отвори оригиналната страница.', en: 'Scanned documents (pictures), read by machine, with chapters, search and a summary, always beside the original page.' }}
+        title={{ mk: 'Документи во читлив облик', en: 'Documents, made readable' }}
+        lead={TOWN.notes?.documentsLead ?? { mk: 'Документи што во оригиналот не се пребаруваат, бидејќи се скенирани (слики) или се пишувани со стар фонт. Овде имаат текст што се пребарува, поглавја и резиме. Од секоја страница може да се отвори оригиналната.', en: 'Documents that cannot be searched in the original, because they are scanned (pictures) or written in an old font. Here they have searchable text, chapters and a summary, and every page links to the original one.' }}
       />
-      <Notice kind="care" title={t({ mk: 'Машински прочитан текст, а не оригинал', en: 'A machine reading, not the original' })}>
-        {t({ mk: 'Текстот е направен со програма за препознавање на букви и може да има грешки, особено во броевите. Меродавен е само оригиналот, а секоја страница води до него.', en: 'The text was made by character-recognition software and can contain mistakes, especially in numbers. Only the original is authoritative: every page links to it.' })}
+      <Notice kind="care" title={t({ mk: 'Машински прочитан или претворен текст, а не оригинал', en: 'A machine reading or a conversion, not the original' })}>
+        {t({ mk: 'Текстот е направен со програма: скенираните страници се прочитани машински, а буквите од стар фонт се претворени во кирилица. Може да има грешки, особено во броевите. Меродавен е само оригиналот, а секоја страница води до него.', en: 'The text was made by software: scanned pages were machine-read, and letters of an old font were turned into Cyrillic. It can contain mistakes, especially in numbers. Only the original is authoritative: every page links to it.' })}
       </Notice>
       <h2 className="sr-only">{t({ mk: 'Документи', en: 'Documents' })}</h2>
       {/* every edition may still be held back; the address is then reached only by typing it */}
@@ -169,7 +171,7 @@ function Reader({ slug }: { slug: string }) {
       </div>
       <p className="source">{t(doc.meta.converted
         ? { mk: 'Текстот од самата датотека, со буквите претворени во кирилица. Постапката е повторлива: kit/latin-codes.py.', en: 'The file’s own text, with the letters turned into Cyrillic. The method is repeatable: kit/latin-codes.py.' }
-        : { mk: `Направено со ${doc.meta.engine}, ${doc.meta.dpi} dpi. Постапката е повторлива: kit/ocr.py.`, en: `Made with ${doc.meta.engine} at ${doc.meta.dpi} dpi. The method is repeatable: kit/ocr.py.` })} ({lang === 'mk' ? 'отворен код' : 'open source'})</p>
+        : { mk: `Направено со ${doc.meta.engine}, ${doc.meta.dpi} dpi.${doc.meta.fixed ? ` Поправки според сликата на страницата: ${doc.meta.fixed}.` : ''} Постапката е повторлива: kit/ocr.py.`, en: `Made with ${doc.meta.engine} at ${doc.meta.dpi} dpi.${doc.meta.fixed ? ` Corrections from the page picture: ${doc.meta.fixed}.` : ''} The method is repeatable: kit/ocr.py.` })} ({lang === 'mk' ? 'отворен код' : 'open source'})</p>
     </div>
   )
 }
