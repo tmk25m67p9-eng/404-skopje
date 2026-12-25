@@ -1,0 +1,23 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. NOT yet reviewed. */
+export const PLAIN_EN: Record<string, string> = {
+  '16773/2025': 'A water main, rainwater drain and rebuilt streets in the village of Laskarci',
+  '06283/2023': 'Water supply for the villages of Rašče, Kopanica, Bojane, Bukovik and Laskarci',
+  '02081/2024': 'Rebuilding the local road from Dolno Svilare to Gorno Svilare',
+  '16292/2025': 'Building a multi-sport hall in the village of Rašče',
+  '04065/2025': 'Building, rebuilding and paving local roads with concrete paving blocks',
+  '11519/2024': 'Building, rebuilding and paving local roads with concrete paving blocks',
+  '16464/2025': 'Rebuilding a road in the settlement of Rašče',
+  '14588/2023': 'Electricity for the municipal building, the primary schools and the kindergarten',
+  '03516/2026': 'Electricity for the municipality and its primary schools',
+  '16358/2025': 'Building a retaining wall on a road in the village of Glumovo',
+  '15901/2024': 'Electricity for street lighting, the municipal building and the primary schools',
+  '01692/2024': 'A multi-purpose machine: a tractor with a crane arm and a hedge-trimming tool',
+  '00690/2024': 'Building a multi-purpose playground in the settlement of Krušopek',
+  '21998/2023': 'Installing street lighting',
+  '00175/2024': 'Building a car park',
+  '02830/2023': 'Two refuse trucks for collecting waste and cleaning streets',
+  '04281/2025': 'Petrol and diesel fuel',
+  '01291/2024': 'Rebuilding the boiler room and heating system at a primary school',
+  '02825/2023': 'A street-sweeping machine for cleaning public surfaces',
+  '18845/2024': 'Winter road maintenance services',
+}

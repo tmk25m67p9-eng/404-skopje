@@ -1,0 +1,23 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. */
+export const PLAIN_EN: Record<string, string> = {
+  '15767/2025': 'Building a new kindergarten (“Prolet” 2)',
+  '07426/2025': 'Reconstruction of the “Majski Cvet” kindergarten, Taftalidže 1',
+  '11276/2023': 'Replacing street lights with energy-saving LED lamps',
+  '15558/2025': 'A multi-purpose sports hall at the Dimo Hadži Dimov primary school',
+  '17337/2025': 'A multi-purpose sports hall at the Bratstvo primary school',
+  '01375/2025': 'Finishing works and lifts in the municipal administration building',
+  '18142/2025': 'A new secondary street network, part of street K, Bardovci',
+  '15345/2023': 'Finishing works in the municipal administration building',
+  '18760/2025': 'Infrastructure for new planned streets 5, 6 and 7, Bardovci',
+  '19032/2024': 'Finishing works in the municipal administration building',
+  '02516/2025': 'Building part of new planned streets E and 3, Bardovci',
+  '01284/2024': 'Electricity for street lighting and municipal buildings',
+  '15571/2025': 'Reconstruction of the street network on Sofiska Street, Taftalidže 2',
+  '15397/2025': 'Reconstruction of streets and pavements, part of Atinska Street, Taftalidže 1',
+  '14952/2025': 'Reconstruction of the street network on Džumajska Street',
+  '02980/2025': 'Electricity for street lighting and municipal buildings',
+  '06461/2026': 'Electricity from the open market for street lighting and municipal buildings',
+  '00564/2025': 'Sewers, drainage and water mains for new planned streets in Bardovci',
+  '15572/2025': 'A new secondary street network on street 1687, Bardovci',
+  '01848/2026': 'Temporary-employment services for the municipality',
+}

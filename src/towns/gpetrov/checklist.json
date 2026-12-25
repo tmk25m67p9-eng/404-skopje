@@ -1,0 +1,126 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      27
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      28
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      6,
+      29
+    ]
+  },
+  "news-figures": {
+    "answer": "unchecked",
+    "note": "The post of 24 Dec 2025 gives about 1.45 billion denars and over 596 million for capital spending. The budget file entered here totals 1,437,944,683 and is dated March 2026; whether the two describe the same version was not settled.",
+    "findings": []
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      39
+    ]
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      30
+    ]
+  },
+  "rules-readable": {
+    "answer": "fine",
+    "note": "The Statute (38 of 38 pages) and the Council’s rules of procedure (44 of 45) can be searched in Cyrillic.",
+    "date": "2026-12-22"
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      40
+    ]
+  },
+  "hearing-notice": {
+    "answer": "unchecked",
+    "findings": [],
+    "note": "Two calls were read. The server dates the file for the 8th session 10 March 2026, 3 days before the session (13 March, 12:00), and for the 10th 15 May, 6 days before (21 May, 09:30). How many days the Council’s rules ask for was not compared, and public hearings were not examined."
+  },
+  "decisions-announced": {
+    "answer": "unchecked",
+    "note": "The 2026 budget (24 Dec 2025) and its first revision (2 Sep 2026) have posts of their own. The other decisions with a large local effect (plans, fees, schools) were not listed and compared.",
+    "findings": []
+  },
+  "councillor-contact": {
+    "answer": "problem",
+    "findings": [
+      41
+    ]
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      9
+    ]
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      1
+    ]
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      42
+    ]
+  },
+  "ask-answered": {
+    "answer": "na",
+    "note": "No form or page for putting a question was found; there is only the general contact form."
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "note": "Not answered: this needs the current year’s gazettes and decisions searched for private people’s data, and those files need the download permission.",
+    "findings": []
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "The e-services page lists the national electronic systems it leads to. Nothing was submitted.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "fine",
+    "note": "The forms page is headed as requests that can be handed in electronically and offers 11 files. The files were not opened and nothing was sent.",
+    "date": "2026-12-22"
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      26
+    ]
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      19
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      12
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      25
+    ]
+  }
+}

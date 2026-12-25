@@ -1,0 +1,8 @@
+/* The proof's list of facts and the steps of a request (FindingEnd.tsx, AskSteps.tsx). The boxes themselves are Box.tsx. */
+.fe-facts { display: grid; gap: 0; margin: 0 0 1.25rem; border-block-start: 1px solid var(--k-border); }
+.fe-facts > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: .25rem 1rem; padding-block: .7rem; border-block-end: 1px solid var(--k-border); }
+.fe-facts dt { font-weight: 700; }
+.fe-facts dd { margin: 0; overflow-wrap: anywhere; }
+.fe-steps { margin: .75rem 0 1.25rem; padding-inline-start: 1.35rem; display: grid; gap: .5rem; }
+.fe-steps li::marker { font-weight: 700; }
+@media (max-width: 640px) { .fe-facts > div { grid-template-columns: minmax(0, 1fr); } }

@@ -1,0 +1,131 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      6
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      2
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      1,
+      3
+    ]
+  },
+  "news-figures": {
+    "answer": "fine",
+    "note": "The 192 posts from 30 Jan to 21 Dec 2026 were searched for amounts with the word budget or revision. None was found, so nothing disagrees with the documents.",
+    "date": "2026-12-22"
+  },
+  "open-data": {
+    "answer": "fine",
+    "note": "The first revision of the 2026 budget and the proposal for the second are published as Excel files. There is no open-data page of its own, and the municipality is not on the national portal. The files were not opened.",
+    "date": "2026-12-22"
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      40
+    ],
+    "ratingWhy": "Only two of the ten opened issues are affected, each with one notice."
+  },
+  "rules-readable": {
+    "answer": "fine",
+    "findings": [
+      7
+    ]
+  },
+  "session-record": {
+    "answer": "fine",
+    "date": "2026-12-22",
+    "note": "The minutes of sessions 12 to 17 of this term were read: each gives who was present, every item, the votes for, against and abstaining, and the outcome; what was said is given briefly. Minutes 1 to 18 are listed."
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      8
+    ],
+    "note": "Session invitations are finding 8. Public hearings on plans were not examined."
+  },
+  "decisions-announced": {
+    "answer": "problem",
+    "findings": [
+      33
+    ]
+  },
+  "councillor-contact": {
+    "answer": "fine",
+    "note": "All 27 councillors have an address at aerodrom.gov.mk on the council pages. No message was sent.",
+    "date": "2026-12-22"
+  },
+  "reporting-channel": {
+    "answer": "fine",
+    "note": "The integrity officer’s page also links to the State Commission for Prevention of Corruption, the Ministry of Interior, the prosecution and the Ombudsman.",
+    "date": "2026-12-22"
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      9
+    ]
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      34
+    ]
+  },
+  "ask-answered": {
+    "answer": "problem",
+    "findings": [
+      35
+    ]
+  },
+  "private-data": {
+    "answer": "problem",
+    "held": "Found on 22 December 2026. No details are written in the project."
+  },
+  "online-services": {
+    "answer": "problem",
+    "findings": [
+      16
+    ]
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      36
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      37
+    ],
+    "ratingWhy": "The chat page asks for no account up to its message button; only the follow-up is missing."
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      38
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      19
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      39
+    ]
+  }
+}

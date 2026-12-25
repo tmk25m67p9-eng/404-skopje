@@ -1,0 +1,344 @@
+{
+ "note": "What is particular to each finding; the rest of its card comes from its check in data/matrix.json. Tested by npm run matrix.",
+ "matrix": "0.11",
+ "textReviewed": false,
+ "findingsReviewedUpTo": 0,
+ "findings": {
+  "1": {
+   "check": "DEC-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако недостига некој број на гласникот. Бројот 14 за 2026 покажува дека пред него имало 13 броја; тие не се наведени.",
+    "en": "The check fails if a gazette number is missing. Issue 14 of 2026 shows that 13 issues came before it; they are not listed."
+   },
+   "unsure": {
+    "mk": "Списокот е прочитан од податоците на сајтот на македонски и албански. Не е проверено дали бројот 8 бил последен за 2023 година, ниту дали некаде на друг сајт се објавени броевите што недостигаат.",
+    "en": "The list was read from the site’s data in Macedonian and Albanian. We did not check whether issue 8 was the last of 2023, or whether the missing issues are published on another website."
+   }
+  },
+  "2": {
+   "check": "MON-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако недостига буџетот или завршната сметка. Буџетот за 2026 е објавен; завршна сметка по 2023 година не најдовме.",
+    "en": "The check fails if the budget or the final accounts are missing. The 2026 budget is published; we found no final account after 2023."
+   },
+   "unsure": {
+    "mk": "Пребарани се објавите на сајтот и категориите на двата јазика. Гласниците од 2025 година не се отворени; сметката може да биде во некој од нив.",
+    "en": "The site’s entries and categories were searched in both languages. The 2025 gazette issues were not opened; the account may be in one of them."
+   }
+  },
+  "3": {
+   "check": "DOC-02",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако последната завршна сметка не може да се пребара. Сите 36 страници се без текст.",
+    "en": "The check fails if the latest final account cannot be searched. All 36 pages have no text."
+   },
+   "unsure": {
+    "mk": "Страниците се броени програмски. Датотеката не е прочитана страница по страница.",
+    "en": "The pages were counted by program. The file was not read page by page."
+   }
+  },
+  "4": {
+   "check": "MON-02",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако на страницата недостига извештај што требал да биде објавен. Недостигаат извештаите од 2024 година наваму.",
+    "en": "The check fails if a due report is missing from its page. The reports from 2024 on are missing."
+   },
+   "unsure": {
+    "mk": "Пребарани се објавите на сајтот на двата јазика. Гласниците не се отворени.",
+    "en": "The site’s entries were searched in both languages. The gazette issues were not opened."
+   }
+  },
+  "5": {
+   "check": "ACT-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако некој советник нема службена адреса. Тука нема за ниту еден.",
+    "en": "The check fails if any councillor has no official address. Here none has one."
+   },
+   "unsure": {
+    "mk": "Прочитани се страницата на советот и страницата на претседателот на советот. Контакти може да има во документ што не е отворен.",
+    "en": "The council page and the council president’s page were read. Contacts may be in a document that was not opened."
+   }
+  },
+  "6": {
+   "check": "DEC-02",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако одржана седница нема дневен ред на страницата што ги собира.",
+    "en": "The check fails if a held session has no agenda on the page that collects them."
+   },
+   "unsure": {
+    "mk": "Пребарани се менито на советот, категориите и пребарувањето на сајтот на двата јазика. Профилите на социјални мрежи не се гледани.",
+    "en": "The council menu, the categories and the site search were checked in both languages. Social network pages were not looked at."
+   }
+  },
+  "7": {
+   "check": "DEC-03",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако некоја седница нема записник што може да се пребара или писмен преглед со одлуките.",
+    "en": "The check fails if any session lacks searchable minutes or a written summary with the decisions."
+   },
+   "unsure": {
+    "mk": "Пребарани се менито, категориите и пребарувањето на сајтот на двата јазика. Гласниците не се отворени; одлуките (не записниците) се објавуваат таму, со празнините од наодот 1.",
+    "en": "The menu, the categories and the site search were checked in both languages. The gazette issues were not opened; decisions (not minutes) are published there, with the gaps in finding 1."
+   }
+  },
+  "8": {
+   "check": "RTK-04",
+   "outcome": "partly",
+   "misses": {
+    "mk": "Делумно: лице со контакт е објавено, но само во стар извештај, а не на страницата за информации.",
+    "en": "Partly: a person with contact details is published, but only in an old report, not on the information page."
+   },
+   "unsure": {
+    "mk": "Извештајот е прочитан на 22.12.2026. Телефонот и е-поштата не се пробани. Во категоријата со истото име има два формулари (Word) што не се отворени.",
+    "en": "The report was read on 22 Dec 2026. The telephone and e-mail were not tried. The category of the same name holds two forms (Word) that were not opened."
+   }
+  },
+  "9": {
+   "check": "RTK-05",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако нема листа или нејзиниот најнов датум е постар од една година.",
+    "en": "The check fails if there is no list or its newest date is over a year old."
+   },
+   "unsure": {
+    "mk": "Пребарани се категоријата за информации од јавен карактер и пребарувањето на сајтот на двата јазика.",
+    "en": "The public-information category and the site search were checked in both languages."
+   }
+  },
+  "10": {
+   "check": "SRV-05",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако формуларот прикажува код или грешка.",
+    "en": "The check fails if a form shows code or an error."
+   },
+   "unsure": {
+    "mk": "Видено во прелистувач. Не е испратена порака и е-поштата не е пробана.",
+    "en": "Seen in a browser. No message was sent and the e-mail address was not tried."
+   }
+  },
+  "11": {
+   "check": "BAS-05",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако јавна страница е празна.",
+    "en": "The check fails if a public page is empty."
+   },
+   "unsure": {
+    "mk": "Прочитани на македонски. Не се прегледани сите страници на сајтот.",
+    "en": "Read in Macedonian. Not every page of the site was looked at."
+   }
+  },
+  "12": {
+   "check": "BAS-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако некој банер, кратенка или ставка од менито не води до страница што работи.",
+    "en": "The check fails if any banner, shortcut or menu item does not lead to a working page."
+   },
+   "unsure": {
+    "mk": "Проверени се линковите на насловната; не секоја внатрешна страница.",
+    "en": "The home page’s links were tried; not every inner page."
+   }
+  },
+  "13": {
+   "check": "CON-02",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако читателите гледаат текст од шаблон на друг јазик.",
+    "en": "The check fails if template text in another language shows to readers."
+   },
+   "unsure": {
+    "mk": "Прочитани се контактната страница, страницата за грешка и подножјето.",
+    "en": "The contact page, the error page and the footer were read."
+   }
+  },
+  "14": {
+   "check": "INC-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако недостига јазик што Статутот го наведува за службена употреба.",
+    "en": "The check fails if a language the statute names for official use is missing."
+   },
+   "unsure": {
+    "mk": "Пребаран е сајтот и насловите на објавите. Отворен е еден број од гласникот.",
+    "en": "The site and the titles of its entries were searched. One gazette issue was opened."
+   }
+  },
+  "15": {
+   "check": "BAS-07",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако најновата ставка на страница што треба да е тековна е постара од шест месеци.",
+    "en": "The check fails if the newest item on a page meant to be current is over 6 months old."
+   },
+   "unsure": {
+    "mk": "Датумите се тие на објавите на сајтот. Документите во објавите не се отворени.",
+    "en": "The dates are those of the site’s entries. The documents in the entries were not opened."
+   }
+  },
+  "16": {
+   "check": "MON-08",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако нема тековен граѓански буџет: последниот е за 2024 година и објавата не води до него.",
+    "en": "The check fails if there is no current citizens’ budget: the last one is for 2024 and its entry does not lead to it."
+   },
+   "unsure": {
+    "mk": "Датотеката за 2024 година е прочитана на 22.12.2026 и споредена со првата страница на буџетот; разликата е точно износот на депозитите. Датотеката не ги спомнува.",
+    "en": "The 2024 file was read on 22 Dec 2026 and compared with the budget’s first page; the difference is exactly the amount of the deposits. The file does not mention them."
+   }
+  },
+  "17": {
+   "check": "SAF-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако 112 не е прикажан.",
+    "en": "The check fails if 112 is not shown."
+   },
+   "unsure": {
+    "mk": "Проверени се текстот и сликите на насловната во прелистувач.",
+    "en": "The home page’s text and pictures were checked in a browser."
+   }
+  },
+  "18": {
+   "check": "SEC-02",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако недостига Strict-Transport-Security или Content-Security-Policy.",
+    "en": "The check fails if Strict-Transport-Security or Content-Security-Policy is missing."
+   },
+   "unsure": {
+    "mk": "Заглавијата се прочитани од насловната во прелистувач.",
+    "en": "The headers were read from the home page in a browser."
+   }
+  },
+  "19": {
+   "check": "PRV-02",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако има барање за следење пред согласност.",
+    "en": "The check fails if there is a tracking request before consent."
+   },
+   "unsure": {
+    "mk": "Видени се барањата во прелистувач при две читања; не видовме прозорец за согласност. Мерењето може да го додава Cloudflare, а не самиот сајт. Колачиња видливи за скрипти нема; тие што скриптите не ги гледаат не може да се видат на овој начин.",
+    "en": "The requests were seen in a browser on two readings; we saw no consent box. The measurement may be added by Cloudflare rather than by the site itself. There are no cookies that scripts can see; those hidden from scripts cannot be seen this way."
+   }
+  },
+  "20": {
+   "check": "ACC-05",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако нема објавена изјава.",
+    "en": "The check fails if no statement is published."
+   },
+   "unsure": {
+    "mk": "Пребарани се менито, подножјето и пребарувањето на сајтот.",
+    "en": "The menu, the footer and the site search were checked."
+   }
+  },
+  "21": {
+   "check": "MON-06",
+   "outcome": "record",
+   "misses": {
+    "mk": "Ова е запис со датум, не проблем.",
+    "en": "This is a dated record, not a problem."
+   },
+   "unsure": {
+    "mk": "Вредноста на договорот не е исто што и исплатено. Измените на договорите не се читани.",
+    "en": "A contract’s value is not what was paid. Contract amendments were not read."
+   }
+  },
+  "22": {
+   "check": "DOC-01",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако некој дел од годинешниот буџет не може да се пребара.",
+    "en": "The check fails if any of this year’s budget cannot be searched."
+   },
+   "unsure": {
+    "mk": "Бројани се двете датотеки. Буџетите за 2024 и 2025 година не се отворени.",
+    "en": "Both files were counted. The budgets for 2024 and 2025 were not opened."
+   }
+  },
+  "51": {
+   "check": "BAS-05",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако јавна страница е празна: објавите имаат само наслов.",
+    "en": "The check fails if a public page is empty: the entries have a title only."
+   },
+   "unsure": {
+    "mk": "Секоја објава меѓу финансиските документи е отворена во прелистувач. Датотеките за буџетот 2024 и сметката 2021 се отворени и се тие документи; за буџетот 2022 тоа е заклучено од името.",
+    "en": "Every entry among the financial documents was opened in a browser. The files for the 2024 budget and the 2021 account were opened and are those documents; for the 2022 budget this is taken from its name."
+   }
+  },
+  "52": {
+   "check": "DEC-06",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако расправа е најавена помалку од 7 дена порано; оваа е најавена еден ден порано, за работен ден во 12:00.",
+    "en": "The check fails if a hearing is announced under 7 days ahead; this one was announced one day ahead, for a weekday at 12:00."
+   },
+   "unsure": {
+    "mk": "Прочитан е датумот на објавата на сајтот. Социјалните мрежи не се проверени, а консултацијата е постара од 12 месеци; понова најава на сајтот не најдовме.",
+    "en": "The date of the post on the site was read. Social networks were not checked, and the consultation is over 12 months old; we found no newer announcement on the site."
+   }
+  },
+  "53": {
+   "check": "MON-03",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако документот побива износ од веста.",
+    "en": "The check fails if the document contradicts an amount in the post."
+   },
+   "unsure": {
+    "mk": "Буџетот е слика, па износите се прочитани со око, на две места во документот (страници 6 и 40). Можно е веста да собира и други средства; не кажува.",
+    "en": "The budget is a picture, so the amounts were read by eye, in two places in the document (pages 6 and 40). The post may be adding other money; it does not say so."
+   }
+  },
+  "54": {
+   "check": "ACT-03",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако нема страница за пријавување.",
+    "en": "The check fails if there is no reporting page."
+   },
+   "unsure": {
+    "mk": "Пребарано е со зборови на македонски и албански. Од датотеките се прочитани буџетите, сметките, извештајот за 2022 година, Деловникот и гласник 14/2026; другите не се.",
+    "en": "Searched with Macedonian and Albanian words. Of the files, the budgets, accounts, the 2022 report, the Council’s rules and gazette 14/2026 were read; the others were not."
+   }
+  },
+  "55": {
+   "check": "BAS-05",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако јавна страница покажува пробен текст.",
+    "en": "The check fails if a public page shows placeholder text."
+   },
+   "unsure": {
+    "mk": "Страницата не е во менито; се отвора со својата адреса.",
+    "en": "The page is not in the menu; it opens at its own address."
+   }
+  },
+  "56": {
+   "check": "ACT-04",
+   "outcome": "fail",
+   "misses": {
+    "mk": "Проверката паѓа ако нема контакт.",
+    "en": "The check fails if there is no contact."
+   },
+   "unsure": {
+    "mk": "Прочитани се од 23 до 27 страници по сајт. Датотеките не се отворени; „Исмаил Ќемали“ и „Снежана“ не се пребарани за ова, а сајтовите на „Тефејјуз“ и „Конгреси и Манастирит“ не се отворија.",
+    "en": "Between 23 and 27 pages per site were read. No file was opened; “Ismail Qemali” and “Snezhana” were not searched for this, and the sites of “Tefejjuz” and “Kongresi i Manastirit” did not open."
+   }
+  }
+ }
+}

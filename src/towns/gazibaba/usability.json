@@ -1,0 +1,100 @@
+{
+  "town": "gazibaba",
+  "schema": 1,
+  "path": [],
+  "search": [],
+  "people": null,
+  "proxies": {
+    "measured": "2026-12-18",
+    "conditions": {
+      "phone": "375 x 812, touch",
+      "desktop": "1280 x 900",
+      "slowConnection": {
+        "latencyMs": 150,
+        "downKbps": 1600,
+        "upKbps": 750,
+        "timeoutMs": 60000
+      },
+      "userAgent": "404-kit/1.0"
+    },
+    "lix": "LIX = average words per sentence + share of words longer than six letters. Under 30 very easy, 30-40 easy, 40-50 medium, 50-60 hard, over 60 very hard. The bands were set for Swedish and Latin-script languages: for Macedonian read it as a comparison between pages, not as a grade. A page break between list items or headings counts as the end of a sentence.",
+    "pages": [
+      {
+        "version": "today",
+        "site": "gazibaba",
+        "url": "https://gazibaba.gov.mk",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-18",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 211,
+          "smallTapTargets": 43,
+          "bodyTextPx": 13,
+          "mainTextPx": 14,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 7676,
+          "loadMs": 38986,
+          "timedOut": false,
+          "bytes": 7217398,
+          "requests": 162
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "business",
+        "url": "https://business.gazibaba.gov.mk",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-18",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 80,
+          "smallTapTargets": 42,
+          "bodyTextPx": 13,
+          "mainTextPx": 13,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 2148,
+          "loadMs": 11963,
+          "timedOut": false,
+          "bytes": 2222165,
+          "requests": 53
+        },
+        "navigation": {
+          "topLevelItems": 5,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      }
+    ],
+    "consistency": {
+      "today": {
+        "sitesRead": 2,
+        "navigationLayouts": 2,
+        "searchBoxes": 2,
+        "sitesWithoutSearchBox": 0,
+        "phoneNumberFormats": 0,
+        "phoneFormats": [],
+        "checked": "2026-12-18"
+      }
+    }
+  },
+  "updated": "2026-12-18"
+}

@@ -1,0 +1,23 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. NOT yet reviewed. */
+export const PLAIN_EN: Record<string, string> = {
+  '13386/2023': 'A system to run and rebuild public lighting, with digital control and metering (smart cabinets)',
+  '22677/2024': 'Phase 2 of rebuilding the Rabotnički sports hall',
+  '06632/2024': 'Electricity for the municipality (joint purchase)',
+  '10250/2026': 'Electricity for the municipality (joint purchase)',
+  '16736/2025': 'Paving and landscaping at City Wall block 1 and the Green Market',
+  '05758/2023': 'Electricity (joint purchase)',
+  '11500/2023': 'Adding classrooms at the Kole Nedelkovski primary school',
+  '18067/2025': 'Rebuilding the road and pavements of Leninova Street, Debar Maalo',
+  '22779/2024': 'Building streets and services on Todor Aleksandrov streets 6 to 12',
+  '11625/2024': 'Phase 1 of rebuilding the Rabotnički sports hall',
+  '10469/2024': 'Landscaping and paving in Kapištec, from the car park by Zebra to Kapištec park',
+  '16080/2024': 'Preparing detailed urban plans',
+  '06259/2026': 'Building, rebuilding and routine upkeep of structures across the municipality',
+  '08740/2025': 'Building, rebuilding and routine upkeep of structures across the municipality',
+  '14378/2026': 'Roof repairs and painting at the Dimitar Miladinov primary school',
+  '05411/2026': 'Pothole repairs and rebuilding asphalted public surfaces',
+  '05429/2025': 'Rebuilding Svetozar Marković Street',
+  '05088/2026': 'Building and repairing water, hydrant, rainwater and sewage systems where needed',
+  '07740/2024': 'Rebuilding Elisie Popovski Street',
+  '06654/2026': 'Enforcement of administrative decisions',
+}

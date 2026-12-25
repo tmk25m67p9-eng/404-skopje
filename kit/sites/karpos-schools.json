@@ -1,0 +1,67 @@
+[
+ {
+  "id": "oou-pisevski",
+  "name": "ООУ „Аврам Писевски“",
+  "url": "http://oouavrampisevski.edu.mk/"
+ },
+ {
+  "id": "oou-bratstvo",
+  "name": "ООУ „Братство“",
+  "url": "http://ooubratstvo.edu.mk/"
+ },
+ {
+  "id": "oou-trena",
+  "name": "ООУ „Вера Циривири Трена“",
+  "url": "http://veraciriviritrena.edu.mk/"
+ },
+ {
+  "id": "oou-tasevski",
+  "name": "ООУ „Владо Тасевски“",
+  "url": "https://sites.google.com/view/oou-vlado-tasevski/"
+ },
+ {
+  "id": "oou-cernodrinski",
+  "name": "ООУ „Војдан Чернодрински“",
+  "url": "http://oouvojdancernodrinski.edu.mk/"
+ },
+ {
+  "id": "oou-dimov",
+  "name": "ООУ „Димо Хаџи Димов“",
+  "url": "http://www.ou-dimohdimov.edu.mk/"
+ },
+ {
+  "id": "oou-komenski",
+  "name": "ООУ „Јан Амос Коменски“",
+  "url": "http://ooujanamoskomenski.edu.mk/"
+ },
+ {
+  "id": "oou-trpovski",
+  "name": "ООУ „Лазо Трповски“",
+  "url": "http://www.lazotrpovski.edu.mk/"
+ },
+ {
+  "id": "oou-arsov",
+  "name": "ООУ „Петар Поп Арсов“",
+  "url": "http://ooupetarpoparsov.edu.mk/"
+ },
+ {
+  "id": "oou-htkarpos",
+  "name": "ООУ „Христијан Тодоровски Карпош“",
+  "url": "http://oouhtkarpos.edu.mk/"
+ },
+ {
+  "id": "jodg-nikolov",
+  "name": "ЈОУДГ „Орце Николов“",
+  "url": "https://www.gon.mk/"
+ },
+ {
+  "id": "jodg-prolet",
+  "name": "ЈОУДГ „Пролет“",
+  "url": "https://www.gradinkaprolet.mk/"
+ },
+ {
+  "id": "jodg-mladost",
+  "name": "ЈОУДГ „Распеана младост“",
+  "url": "https://www.raspeanamladost.mk/"
+ }
+]

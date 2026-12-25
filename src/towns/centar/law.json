@@ -1,0 +1,55 @@
+{
+ "note": "This place’s rows in the accessibility law block (src/components/AccessLaw.tsx). A row lists the findings behind “problem found”; “none” is a test that found nothing; an absent row reads “not checked”. “left”: failed results kept out of a row, with why. Filled and worded by the assistant; marked reviewed on 19 December 2026 without being read. Tested by tests/law.test.mjs.",
+ "rows": {
+  "keyboard": {
+   "found": [
+    86
+   ]
+  },
+  "statement": {
+   "found": [
+    37,
+    65
+   ]
+  },
+  "documents": {
+   "found": [
+    1,
+    2,
+    3,
+    4,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85
+   ]
+  },
+  "language": {
+   "found": [
+    64
+   ]
+  },
+  "auto": {
+   "found": [
+    21,
+    63
+   ]
+  },
+  "captions": {
+   "note": {
+    "mk": "Не е решено дали законот ги опфаќа видеата на општината.",
+    "en": "Whether the law covers the municipality’s videos is not settled."
+   }
+  },
+  "pictures": {
+   "found": [
+    99
+   ]
+  }
+ },
+ "left": {
+  "48": "recordings: publication dates and outside video service not settled"
+ }
+}

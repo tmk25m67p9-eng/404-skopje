@@ -1,0 +1,5 @@
+{
+  "captionsDespiteRobots": true,
+  "decided": "2026-11-29",
+  "why": "The automatic captions of the council's public recordings are the only text of the sessions. The video service serves them from an address its robots.txt does not allow."
+}

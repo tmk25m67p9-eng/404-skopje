@@ -1,0 +1,23 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. NOT yet reviewed. */
+export const PLAIN_EN: Record<string, string> = {
+  '21858/2023': 'Carrying out the “Smart Aerodrom” project in the municipality',
+  '15562/2025': 'Extension of the Blaže Koneski primary school, phase 2',
+  '02619/2024': 'Extension of the Blaže Koneski primary school',
+  '14406/2025': 'Rebuilding streets in the municipality',
+  '00193/2024': 'Extending and upgrading the Izvorče kindergarten',
+  '15684/2025': 'Rebuilding the multifunctional centre in the municipality (phase 1)',
+  '14926/2025': 'Upgrading the Goce Delčev primary school, Gorno Lisiče',
+  '14192/2025': 'Rebuilding public pedestrian areas in the municipality',
+  '18223/2024': 'Repair and rehabilitation of the pedestrian square behind the Kapitol shopping centre',
+  '00902/2025': 'Rebuilding streets and pavements in the Lisiče barracks settlement',
+  '03520/2023': 'Electricity for the public company (public lighting and others)',
+  '08817/2026': 'Electricity for public lighting in the municipality',
+  '07508/2025': 'Electricity for public lighting in the municipality',
+  '18511/2024': 'Rebuilding service streets on Jane Sandanski boulevard',
+  '18608/2024': 'Rebuilding public pedestrian areas',
+  '03229/2023': 'Upkeep and rebuilding of playgrounds, sports grounds and other street furniture',
+  '04975/2024': 'Electricity for the public company',
+  '06445/2023': 'Upkeep of public green areas, cleaning of public areas and other communal services',
+  '18377/2024': 'Rebuilding Milan Zečar Street with pavements as they are',
+  '09811/2026': 'School clothing for pupils in the primary schools',
+}

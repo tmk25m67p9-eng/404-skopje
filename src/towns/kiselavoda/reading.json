@@ -1,0 +1,5 @@
+{
+  "certificateNotChecked": ["kiselavoda.gov.mk", "www.kiselavoda.gov.mk"],
+  "decided": "2026-12-17",
+  "why": "The site leaves out a part of its certificate chain, so the check fails although browsers open it. Pages are only read: no cookies, no passwords."
+}

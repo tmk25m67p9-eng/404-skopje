@@ -1,0 +1,15 @@
+# Addresses anon:check should not flag. These are the institutions' OWN official mailboxes that the findings cite as sources.
+# One address per line, lower case; or `local:<regular expression>` to allow any address whose part before the @ matches.
+# Add yours only if it is the address of a public body, never of a person.
+local:biblio|muzej|bolnic|hospital|opstina
+
+# a template example address that a finding quotes from a school page (not a person's mailbox)
+primer@gmail.com
+# the start of a repository address, not a mailbox
+git@github.com
+
+# `domain:` lines: addresses at these domains, and below them, belong to public bodies or are made up
+domain:gov.mk
+domain:edu.mk
+domain:example.org
+domain:noreply.invalid

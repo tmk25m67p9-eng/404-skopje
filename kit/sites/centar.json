@@ -1,0 +1,23 @@
+[
+ {
+  "id": "opstina",
+  "name": "Municipality (centar.gov.mk)",
+  "url": "https://www.centar.gov.mk/"
+ },
+ {
+  "id": "mojbudzet",
+  "name": "My budget (mojbudzet.centar.gov.mk)",
+  "url": "https://mojbudzet.centar.gov.mk/",
+  "refused": "2026-12-01: HTTP 403 to automatic reading, not retried"
+ },
+ {
+  "id": "gis",
+  "name": "Map portal (gis.centar.gov.mk)",
+  "url": "https://gis.centar.gov.mk/NexusPublicPortal/PublicPortal/Map"
+ },
+ {
+  "id": "twin",
+  "name": "3D model (twin.centar.gov.mk)",
+  "url": "https://twin.centar.gov.mk/"
+ }
+]

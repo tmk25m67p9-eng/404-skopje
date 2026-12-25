@@ -1,0 +1,37 @@
+import type { Recheck } from '../../town/types'
+
+/** The second look, 22 Dec 2026. The contract amendments (23–50) were read once; addAmendmentFindings says so. */
+export const RECHECK: Recheck = {
+  date: '2026-12-22',
+  results: {
+  1: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  2: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  3: {"state": "changed", "note": {"mk": "Проверено по втор пат на 22.12.2026; текстот е дополнет или исправен.", "en": "Looked at again on 22 Dec 2026; the text was extended or corrected."}},
+  4: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  5: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  6: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  7: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  8: {"state": "changed", "note": {"mk": "Исправено на 22.12.2026: лицето е наведено во извештајот за 2022 година.", "en": "Corrected on 22 Dec 2026: the officer is named in the 2022 report."}},
+  9: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  10: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  11: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  12: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  13: {"state": "changed", "note": {"mk": "Проверено по втор пат на 22.12.2026; текстот е дополнет или исправен.", "en": "Looked at again on 22 Dec 2026; the text was extended or corrected."}},
+  14: {"state": "changed", "note": {"mk": "Проверено по втор пат на 22.12.2026; текстот е дополнет или исправен.", "en": "Looked at again on 22 Dec 2026; the text was extended or corrected."}},
+  15: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  16: {"state": "changed", "note": {"mk": "Проверено по втор пат на 22.12.2026; текстот е дополнет или исправен.", "en": "Looked at again on 22 Dec 2026; the text was extended or corrected."}},
+  17: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  18: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  19: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  20: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  21: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  22: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  51: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  52: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  53: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  55: {"state": "same", "note": {"mk": "Проверено по втор пат на 22.12.2026: ист резултат.", "en": "Looked at again on 22 Dec 2026: the same result."}},
+  54: {"state": "changed", "note": {"mk": "Исправено на 22.12.2026: овластено лице е наведено во извештајот за 2022 година.", "en": "Corrected on 22 Dec 2026: an authorised person is named in the 2022 report."}},
+  56: {"state": "not", "note": {"mk": "Напишано на 22.12.2026; не е проверено по втор пат.", "en": "Written on 22 Dec 2026; not checked a second time."}},
+    34: { state: 'changed', note: { mk: "Прочитано по втор пат на порталот на 24.12.2026. Текстот е исправен.", en: "Read a second time on the portal on 24 Dec 2026. The text is corrected." } },
+},
+}

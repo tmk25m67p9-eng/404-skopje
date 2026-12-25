@@ -1,0 +1,24 @@
+import type { Agency } from '../../agencies'
+
+/**
+ * The bodies listed so far: the municipality, its eleven primary schools and two kindergartens, as the municipality's own page
+ * „ЈП и институции на ОГБ“ lists them (read 18 Dec 2026). Their own websites were NOT opened in this reading;
+ * only their pages on gazibaba.gov.mk were. The public companies and the secondary schools on that page belong to the City of Skopje and the state.
+ * A finding belongs to a school or kindergarten when its text names it in quotation marks. Drafted 18 Dec 2026; NOT reviewed.
+ */
+export const AGENCIES: Agency[] = [
+  { id: 'council', kind: 'local', icon: 'bank-fill', name: { mk: 'Општина и Совет', en: 'Municipality and Council' }, role: { mk: 'Буџет, одлуки, услуги, градба, документи', en: 'Budget, decisions, services, building, documents' }, site: 'https://gazibaba.gov.mk/' },
+  { id: 'oou-vera-jocic', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Вера Јоциќ“", en: "“Vera Jocic” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://www.oouverajocikj.edu.mk", many: true, match: /„Вера Јоциќ“|“Vera Jocic”/ },
+  { id: 'oou-negos', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Његош“", en: "“Njegos” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "http://ounjegos.edu.mk/", many: true, match: /„Његош“|“Njegos”/ },
+  { id: 'oou-stiv-naumov', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Стив Наумов“", en: "“Stiv Naumov” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://ou-stivnaumov.edu.mk/", many: true, match: /„Стив Наумов“|“Stiv Naumov”/ },
+  { id: 'oou-krum-tosev', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Крум Тошев“", en: "“Krum Tosev” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://oukrumtosev.mk/", many: true, match: /„Крум Тошев“|“Krum Tosev”/ },
+  { id: 'oou-kiril-metodij', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Кирил и Методиј“", en: "“Kiril i Metodij” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://ooukirilimetodij.edu.mk/", many: true, match: /„Кирил и Методиј“|“Kiril i Metodij”/ },
+  { id: 'oou-dane-krapcev', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Дане Крапчев“", en: "“Dane Krapcev” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://oudanekrapcev.edu.mk/", many: true, match: /„Дане Крапчев“|“Dane Krapcev”/ },
+  { id: 'oou-naum-naumovski', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Наум Наумовски – Борче“", en: "“Naum Naumovski – Borce” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://naumnaumovskiborce.edu.mk/", many: true, match: /„Наум Наумовски“|“Naum Naumovski”/ },
+  { id: 'oou-krste-misirkov', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Крсте Мисирков“", en: "“Krste Misirkov” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://km.edu.mk/", many: true, match: /„Крсте Мисирков“|“Krste Misirkov”/ },
+  { id: 'oou-gligor-prlicev', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Глигор Прличев“", en: "“Gligor Prlicev” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "https://grigorprlicev.edu.mk/", many: true, match: /„Глигор Прличев“|“Gligor Prlicev”/ },
+  { id: 'oou-25-maj', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „25 Мај“", en: "“25 Maj” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, many: true, match: /„25 Мај“|“25 Maj”/ },
+  { id: 'oou-naum-ohridski', kind: 'local', group: 'schools', icon: 'school', name: { mk: "ООУ „Наум Охридски“", en: "“Naum Ohridski” Primary School" }, role: { mk: 'Основно општинско училиште', en: 'Municipal primary school' }, site: "http://naumohridski.edu.mk/", many: true, match: /„Наум Охридски“|“Naum Ohridski”/ },
+  { id: 'dg-detska-radost', kind: 'local', icon: 'person', name: { mk: "Градинка „Детска радост“", en: "“Detska Radost” Kindergarten" }, role: { mk: 'Општинска детска градинка', en: 'Municipal kindergarten' }, site: "https://gdr.mk/", match: /Градинка „Детска радост“|“Detska Radost” Kindergarten/ },
+  { id: 'dg-25-maj', kind: 'local', icon: 'person', name: { mk: "Градинка „25 Мај“", en: "“25 Maj” Kindergarten" }, role: { mk: 'Општинска детска градинка', en: 'Municipal kindergarten' }, site: "http://www.gradinka25maj.mk", match: /Градинка „25 Мај“|“25 Maj” Kindergarten/ },
+]

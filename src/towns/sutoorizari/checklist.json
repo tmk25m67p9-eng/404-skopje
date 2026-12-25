@@ -1,0 +1,128 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      1
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      2
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      5
+    ]
+  },
+  "news-figures": {
+    "answer": "fine",
+    "note": "The posts about the 2025 and 2026 budgets give no amounts, so nothing disagrees with the documents.",
+    "date": "2026-12-22"
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      29
+    ]
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      3
+    ]
+  },
+  "rules-readable": {
+    "answer": "problem",
+    "findings": [
+      4
+    ]
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      16
+    ]
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      30
+    ]
+  },
+  "decisions-announced": {
+    "answer": "problem",
+    "findings": [
+      38
+    ]
+  },
+  "councillor-contact": {
+    "answer": "problem",
+    "findings": [
+      31
+    ]
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      32
+    ]
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      33
+    ]
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      34
+    ]
+  },
+  "ask-answered": {
+    "answer": "na",
+    "note": "No form or page for putting a question to the municipality was found."
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "note": "Not answered: this needs the current year’s gazettes and decisions searched for private people’s data, and those files need the download permission.",
+    "findings": []
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "The site links to the national electronic system for building permits, which counts as an online service. Nothing was submitted.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      35
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      36
+    ]
+  },
+  "home-links": {
+    "answer": "fine",
+    "note": "70 links from the home page were tested and all opened. The picture “Report corruption” has no link.",
+    "date": "2026-12-22"
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      7
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      37
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+ "checked": "2026-12-18",
+ "broken": [
+  {
+   "title": "Даноци и такси (датотека „2015_danoci_i_taksi.pdf“)",
+   "page": "Даноци и такси",
+   "pageUrl": "https://gazibaba.gov.mk/danoci/",
+   "url": "https://gazibaba.gov.mk/wp-content/uploads/2023/05/2015_danoci_i_taksi.pdf"
+  },
+  {
+   "title": "Информативен флаер",
+   "page": "Буџет на ОГБ (Бизнис инфо центар)",
+   "pageUrl": "https://business.gazibaba.gov.mk/mk/finansii-i-budget/budzet-na-ogb",
+   "url": "https://arhiva.gazibaba.gov.mk/media/publikacii/brosuri/2016_informativen_flaer.pdf"
+  }
+ ],
+ "unreadable": [],
+ "late": [],
+ "opened": {
+  "linked": 916,
+  "opened": 206,
+  "notFound": 2,
+  "timedOut": 0,
+  "refused": 1,
+  "notOpened": 709,
+  "notOpenedWhy": "709 of the links are download-manager links (?sdm_process_download=…), which count a download when opened; they were not opened"
+ },
+ "contactUrl": "https://gazibaba.gov.mk/kontakt/",
+ "foiUrl": "https://gazibaba.gov.mk/sloboden-pristap-do-informacii/"
+}

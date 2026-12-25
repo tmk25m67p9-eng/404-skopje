@@ -1,0 +1,5 @@
+/* The message in the page before the site draws itself (scripts/html.mjs). The site replaces it; it shows after ten seconds when that never happens. */
+.fallback { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; font: 1.0625rem/1.6 system-ui, sans-serif; color: #14151a; visibility: hidden; animation: fallback 0s 10s forwards; }
+.fallback a { color: #3348f4; }
+.fallback li { margin-block: .5rem; }
+@keyframes fallback { to { visibility: visible; } }

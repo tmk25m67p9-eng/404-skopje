@@ -1,0 +1,134 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "note": "Not checked yet by a person.",
+    "findings": [
+      1,
+      3
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "note": "Not checked yet by a person.",
+    "findings": [
+      2,
+      3
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      30
+    ]
+  },
+  "news-figures": {
+    "answer": "fine",
+    "note": "The only budget post of the last 12 months (19 Dec 2025, the proposal for 2026) gives no amounts.",
+    "date": "2026-12-22"
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      31
+    ]
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      6
+    ]
+  },
+  "rules-readable": {
+    "answer": "problem",
+    "findings": [
+      36
+    ]
+  },
+  "session-record": {
+    "answer": "problem",
+    "note": "Not checked yet by a person.",
+    "findings": [
+      7
+    ]
+  },
+  "hearing-notice": {
+    "answer": "unchecked",
+    "note": "A public hearing was posted on 29 Jun 2026, but its date is inside a file that was not opened. No session notice since November 2024 was found.",
+    "findings": []
+  },
+  "decisions-announced": {
+    "answer": "unchecked",
+    "note": "The proposal for the 2026 budget has a post (19 Dec 2025). No post on its adoption was found, and the adopted budget was not found either. The other decisions with a large local effect (plans, fees, schools) were not listed and compared.",
+    "findings": []
+  },
+  "councillor-contact": {
+    "answer": "fine",
+    "note": "All 19 councillors have an address at saraj.gov.mk. No message was sent.",
+    "date": "2026-12-22"
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      32
+    ]
+  },
+  "info-page": {
+    "answer": "fine",
+    "note": "The public-information page exists, with a list from 2023, request and complaint forms and an authorised person; its content was read, not compared with the law.",
+    "findings": [],
+    "date": "2026-12-18"
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      33
+    ]
+  },
+  "ask-answered": {
+    "answer": "problem",
+    "findings": [
+      34
+    ]
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "note": "Not answered: this needs the current year’s gazettes and decisions searched for private people’s data, and those files need the download permission.",
+    "findings": []
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "The site links to the national electronic system for building permits, which counts as an online service. Nothing was submitted.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      35
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "note": "Not checked yet by a person.",
+    "findings": [
+      10
+    ]
+  },
+  "home-links": {
+    "answer": "fine",
+    "note": "70 links from the home page were tested and none is broken. Two national sites do not allow testing by a program.",
+    "date": "2026-12-22"
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      19
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "note": "Not checked yet by a person.",
+    "findings": [
+      16
+    ]
+  }
+}

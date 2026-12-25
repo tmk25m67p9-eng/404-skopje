@@ -1,0 +1,127 @@
+/* DESIGN LAYER on the NL Design System: project tokens (--k-*) come from src/styles/theme.css, which maps them to the Voorbeeld tokens. */
+:root {
+  /* short names for this file only, each one an NLDS-backed project token */
+  --ink: var(--k-ink);
+  --ink-3: var(--k-ink-subtle);
+  --line: var(--k-border);
+  --dark: var(--k-surface-dark);
+  --on-dark: var(--k-on-dark);
+  --on-dark-2: var(--k-on-dark);
+  --accent-on-dark: var(--k-accent-on-dark);
+  --warn-on-dark: var(--k-warn-on-dark);
+  --good-on-dark: var(--k-good-on-dark);
+}
+body { background: var(--k-surface); }
+.section { padding-block: var(--k-space-10); }
+
+/* ---------- hero: dark ink surface, display type, red accent ---------- */
+.hero { background: var(--dark); color: var(--on-dark); position: relative; overflow: hidden; }
+.hero::before { content: "404"; position: absolute; right: -2vw; top: -3vw; font: 700 clamp(14rem, 34vw, 30rem)/1 var(--k-font-display); color: transparent; -webkit-text-stroke: 2px color-mix(in srgb, var(--on-dark) 9%, transparent); pointer-events: none; user-select: none; }
+.hero h1, .hero h2 { color: var(--on-dark); }
+.hero h1 em { font-style: normal; color: var(--accent-on-dark); }
+.hero .actions { display: flex; flex-wrap: wrap; gap: var(--k-space-4); }
+/* ---------- stat band ---------- */
+.stat { padding: var(--k-space-7); border-left: 1px solid color-mix(in srgb, var(--on-dark) 20%, transparent); }
+.stat:first-child { border-left: 0; }
+.stat__in { display: grid; gap: var(--k-space-2); color: inherit; text-decoration: none; }
+.stat__icon { color: var(--warn-on-dark); }
+.stat__n { font: 700 clamp(2.5rem, 6vw, 4rem)/1 var(--k-font-display); letter-spacing: -.02em; color: var(--on-dark); }
+.stat--red .stat__n { color: var(--accent-on-dark); } .stat--green .stat__n { color: var(--good-on-dark); } .stat--amber .stat__n { color: var(--warn-on-dark); }
+.stat__label { font-size: var(--k-fs-body); opacity: .88; max-width: 14rem; }
+@media (hover: hover) { a.stat__in:hover .stat__label { text-decoration: underline; opacity: 1; } }
+a.stat__in:focus-visible .stat__label { text-decoration: underline; opacity: 1; }
+.stats--light { background: var(--k-surface-raised); border: 1px solid var(--k-border); border-radius: var(--k-radius-lg); color: var(--ink); }
+.stats--light .stat { border-left-color: var(--line); }
+.stats--light .stat__n { color: var(--ink); }
+.stats--light .stat--red .stat__n { color: var(--k-danger); } .stats--light .stat--green .stat__n { color: var(--k-success); } .stats--light .stat--amber .stat__n { color: var(--k-warning); }
+.stats--light .stat__icon { color: var(--sm-blue); } .stats--light .stat__label { color: var(--ink-3); opacity: 1; }
+
+/* ---------- screenshot in a browser frame (evidence imagery) ---------- */
+.shot { margin: 0; background: var(--k-surface-raised); border-radius: var(--k-radius-lg); overflow: hidden; box-shadow: var(--k-shadow-lg, 0 18px 40px rgba(0,0,0,.35)); color: var(--ink); }
+.shot__bar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; background: var(--k-surface-muted); font-size: var(--k-fs-caption); color: var(--ink-3); }
+.shot__bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--k-border); display: block; }
+.shot__bar span { margin-left: 8px; background: var(--k-surface-raised); border-radius: 999px; padding: 2px 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.shot__view { aspect-ratio: 16 / 10; overflow: hidden; }
+.shot__view img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+.shot figcaption { padding: var(--k-space-3) var(--k-space-4); font-size: var(--k-fs-body-sm); background: var(--k-ink-soft); color: var(--k-on-dark); display: flex; gap: var(--k-space-2); align-items: center; }
+
+/* ---------- section heads, card grids (cards are src/ui/nl.tsx) ---------- */
+.cardgrid3 { display: grid; gap: var(--k-space-6); }
+@media (min-width: 900px) { .cardgrid3 { grid-template-columns: repeat(3, 1fr); } .cardgrid3--n2 { grid-template-columns: repeat(2, 1fr); } .cardgrid3--n1 { grid-template-columns: minmax(0, 30rem); } }
+.tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--k-space-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); }
+.tiles > li { min-width: 0; }
+
+/* ---------- page header band: red-tinted surface, full width, same on every page ---------- */
+.pagehead { background: var(--k-primary-bg); box-shadow: 0 0 0 100vmax var(--k-primary-bg); clip-path: inset(0 -100vmax); padding-block: var(--k-space-6) var(--k-space-8); margin-block-end: var(--k-space-8); display: grid; gap: var(--k-space-4); align-content: start; }
+.pagehead > * { margin: 0; }
+.page:has(> .pagehead:first-child) { padding-top: 0; }
+.stat__btn { background: none; border: 0; text-align: left; cursor: pointer; font: inherit; width: 100%; }
+.stat__btn { padding: 0; color: inherit; }
+.stat__btn:focus-visible { outline: 3px solid var(--k-ink); outline-offset: 4px; border-radius: var(--k-radius); }
+/* pressed filter: the whole cell is marked (tint and a bar along its foot), not a box around the text */
+.stats--light .stat:has(> .stat__btn[aria-pressed="true"]) { background: var(--k-surface-muted); box-shadow: inset 0 -4px 0 var(--k-ink); }
+@media (hover: hover) { .stats--light .stat:has(> .stat__btn:hover) { background: var(--k-surface-muted); } }
+.stats--light { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); }
+.stats--light .stat__n { font-size: clamp(2rem, 4vw, 3rem); }
+.pagehead { min-width: 0; } .pagehead > * { min-width: 0; max-width: 100%; } .pagehead h1 { overflow-wrap: anywhere; }
+article.page { overflow-wrap: anywhere; } article.page > * { min-width: 0; }
+
+/* ---------- "how it could work" blocks ---------- */
+.related { display: grid; gap: var(--k-space-3); list-style: none; padding: 0; margin: 0; }
+.related a { display: flex; gap: var(--k-space-3); align-items: baseline; text-decoration: none; padding: var(--k-space-3) var(--k-space-4); border: 1px solid var(--k-border); border-radius: var(--k-radius); background: var(--k-surface-raised); }
+@media (hover: hover) { .related a:hover { border-color: var(--k-primary); } }
+.hubsec { display: grid; gap: var(--k-space-5); }
+.hubsec > h2 { display: flex; align-items: center; gap: var(--k-space-3); }
+.hubsec > h2 .k-icon { color: var(--k-primary); }
+.docact { display: flex; flex-wrap: wrap; gap: var(--k-space-3); margin-block-start: var(--k-space-3); }
+
+/* ---------- why a substantial finding matters: a tinted box, so it never looks like a small one.
+   Red marks only that it is a problem: the edge and the icon. The words stay black on the pale blue. ---------- */
+.severity { border-inline-start: 8px solid var(--k-danger); border-radius: var(--k-radius-lg); background: var(--sm-sky); padding: clamp(1.25rem, 4vw, 2rem); display: grid; gap: var(--k-space-4); margin-block: var(--k-space-7); }
+.k-theme .severity :is(h2, p) { margin: 0; }
+
+
+/* ---------- pills: info state (explains) and link state (goes somewhere), both with hover and focus ---------- */
+.pill { display: inline-flex; align-items: center; gap: .35rem; padding: .2rem .7rem; border-radius: 999px; border: 1px solid var(--k-border); background: var(--k-surface-raised); color: var(--ink); font-size: var(--k-fs-label); font-weight: 600; line-height: 1.4; text-decoration: none; transition: background .12s, color .12s, border-color .12s; }
+.pill--primary { color: var(--k-primary); border-color: var(--k-primary-border, var(--k-primary)); background: var(--k-primary-bg); }
+.pill--danger { color: var(--k-danger); border-color: var(--k-danger-border, var(--k-danger)); background: var(--k-danger-bg); }
+.pill--warning { color: var(--k-warning); border-color: var(--k-warning-border, var(--k-warning)); background: var(--k-warning-bg); }
+.pill--success { color: var(--k-success); border-color: var(--k-success-border, var(--k-success)); background: var(--k-success-bg); }
+.pill--info { cursor: help; }
+.pill--info:hover, .pill--info:focus-visible { border-color: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 18%, transparent); }
+.pill--link { cursor: pointer; }
+.pill--link .pill__go { transition: transform .12s; }
+@media (hover: hover) { .pill--link:hover { background: var(--k-primary); border-color: var(--k-primary); color: var(--k-on-dark); } }
+@media (hover: hover) { .pill--link.pill--danger:hover { background: var(--k-danger); border-color: var(--k-danger); } }
+@media (hover: hover) { .pill--link:hover .pill__go { transform: translateX(3px); } }
+.pill:focus-visible { outline: 3px solid var(--k-primary); outline-offset: 2px; }
+.tagchips { list-style: none; padding: 0; margin: var(--k-space-3) 0; display: flex; flex-wrap: wrap; gap: var(--k-space-3); }
+.related__row { display: flex; gap: var(--k-space-4); align-items: baseline; padding: var(--k-space-3) var(--k-space-4); border: 1px solid var(--k-border); border-radius: var(--k-radius); background: var(--k-surface-raised); }
+.related__row .pill { flex: none; }
+h3 + .cardgrid3, h3 + .tiles { margin-block-start: var(--k-space-5); }
+
+
+/* ---------- references to law: a dotted link to the exact page of the source ---------- */
+a.legal { text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: .2em; color: inherit; font-weight: 600; }
+a.legal::after { content: "↗"; font-size: .75em; margin-inline-start: .15em; color: var(--k-primary); }
+@media (hover: hover) { a.legal:hover { color: var(--k-primary); text-decoration-style: solid; } }
+
+/* ---------- finding page: how we know ---------- */
+.how { display: grid; gap: var(--k-space-6); margin-block: var(--k-space-8); }
+.evfig { margin: 0; display: grid; gap: var(--k-space-3); }
+.evfig .shot { box-shadow: var(--k-shadow, 0 8px 24px rgba(0,0,0,.18)); }
+.evfig .shot__view { aspect-ratio: 16 / 11; }
+.verify h3 { margin-block: 0 var(--k-space-4); }
+
+/* ---------- hero: one column, nothing but the question ---------- */
+.hero h1 { margin: var(--k-space-4) 0 0; }
+.hero::before { right: -1vw; top: 50%; transform: translateY(-50%); font-size: clamp(12rem, 30vw, 28rem); }
+
+/* ---------- the numbers: one colour, equal columns, aligned to the page ---------- */
+.hero .eyebrow { color: var(--on-dark); opacity: .72; }
+
+/* a short plain explanation under a stat's label (the home page's unreadable-documents stat) */
+.stat__note { font-size: var(--k-fs-body-sm); opacity: .8; max-width: 17rem; line-height: 1.4; }
+
+/* the hero heading is two sentences: the first ends its line, and the lines are balanced so none ends on a lone short word */
+.hero h1 { text-wrap: balance; }

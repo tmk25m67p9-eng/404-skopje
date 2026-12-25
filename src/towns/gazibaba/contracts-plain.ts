@@ -1,0 +1,22 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. */
+export const PLAIN_EN: Record<string, string> = {
+  '00764/2024': 'Building a new primary school (“Krste Misirkov”)',
+  '14742/2025': 'Building a kindergarten in Madžari-Triangla',
+  '14748/2025': 'A new phase of vacuum sewerage in Jurumleri',
+  '18930/2024': 'Reconstruction of the “11 Oktomvri” culture centre, Čento',
+  '12486/2024': 'Designing, financing, building and running the municipality’s street-lighting system',
+  '12052/2023': 'Service streets with full infrastructure, “East Gate” complex, first phase',
+  '07635/2024': 'Finishing the foul-water sewerage in Jurumleri, zones 1 and 2',
+  '13672/2025': 'Storm-water sewerage on Gemidžiska and Filip Filipović streets, Železara',
+  '00398/2025': 'Revitalising and rehabilitating streets, roads and car parks',
+  '09228/2023': 'Revitalising streets and roads in the municipality',
+  '13696/2025': 'Secondary foul-water sewerage (phase 1) in Idrizovo',
+  '21803/2024': 'Building a kindergarten in Indžikovo',
+  '02646/2024': 'Revitalising and rehabilitating streets, roads and car parks',
+  '21090/2023': 'Municipal infrastructure in Hipodrom 2',
+  '13097/2025': 'Reconstruction of Palmiro Togliatti street, Čento',
+  '18554/2024': 'A sports hall at the “Naum Ohridski” primary school, Cresevo',
+  '18557/2024': 'Building a kindergarten in Trubarevo, phase 2',
+  '00365/2025': 'Car parks, pavements, footpaths, cycle paths and squares in the municipality',
+  '13728/2025': 'An extension to the “Krum Tošev” primary school, Trubarevo',
+}

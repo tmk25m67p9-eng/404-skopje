@@ -1,0 +1,47 @@
+{
+ "checked": "2026-12-21",
+ "contactUrl": "https://opstinakiselavoda.gov.mk/%d0%ba%d0%be%d0%bd%d1%82%d0%b0%d0%ba%d1%82%d0%b8/",
+ "foiUrl": "https://opstinakiselavoda.gov.mk/%d0%bb%d0%b8%d1%86%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+ "broken": [],
+ "unreadable": [
+  {
+   "title": "Квартален извештај, прв квартал 2026",
+   "page": "Квартални извештаи",
+   "pageUrl": "https://opstinakiselavoda.gov.mk/%d0%ba%d0%b2%d0%b0%d1%80%d1%82%d0%b0%d0%bb%d0%bd%d0%b8-%d0%b8%d0%b7%d0%b2%d0%b5%d1%88%d1%82%d0%b0%d1%98%d0%b8/",
+   "url": "https://opstinakiselavoda.gov.mk/wp-content/uploads/2026/09/I-kvartal-2026.pdf",
+   "pages": 9,
+   "mb": 0.3,
+   "reason": "All 9 pages are pictures with no text."
+  },
+  {
+   "title": "Годишен извештај за 2025",
+   "page": "Завршни сметки",
+   "pageUrl": "https://opstinakiselavoda.gov.mk/%d0%b7%d0%b0%d0%b2%d1%80%d1%88%d0%bd%d0%b8-%d1%81%d0%bc%d0%b5%d1%82%d0%ba%d0%b8/",
+   "url": "https://opstinakiselavoda.gov.mk/wp-content/uploads/2026/07/I.-Godisen-izvestaj-za-2025.pdf",
+   "pages": 25,
+   "mb": 5.2,
+   "reason": "17 of the 25 pages are pictures with no text; 7 can be searched."
+  }
+ ],
+ "late": [],
+ "undated": [
+  {
+   "id": "gazette-upload",
+   "topic": "council",
+   "what": {
+    "mk": "Службениот гласник бр. 1 и бр. 10 од 2026",
+    "en": "Official gazette no. 1 and no. 10 of 2026"
+   },
+   "basis": {
+    "mk": "Бр. 1 е датиран 22.1.2026, бр. 10 е датиран 21.9.2026; заглавието на датотеката на сајтот дава 3.12.2026 и за двете.",
+    "en": "No. 1 is dated 22 Jan 2026 and no. 10 is dated 21 Sep 2026; the file header on the site gives 3 Dec 2026 for both."
+   },
+   "page": "Службени гласници",
+   "note": {
+    "mk": "Датумот на датотеката не мора да е денот кога бројот првпат бил јавен (можеби е прикачена повторно). Рок за објава не е пронајден, па не се нарекува доцнење.",
+    "en": "The file date need not be the day the issue first became public (it may have been uploaded again). No publication deadline was found, so this is not called late."
+   }
+  }
+ ],
+ "opened": {}
+}

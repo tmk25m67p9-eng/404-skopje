@@ -1,0 +1,4 @@
+# Python packages for the kit (Python 3.9 or newer)
+Pillow>=10      # strips image metadata, reads scanned pages
+pypdf>=4        # reads the text of PDFs for the usability tasks and the document checks
+pymupdf>=1.24   # turns scanned pages into pictures for kit/ocr.py (AGPL-3.0; a tool only, nothing of it is in the site)

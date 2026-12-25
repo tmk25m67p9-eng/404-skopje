@@ -1,0 +1,20 @@
+/* The Method preview and the issue card. Loaded only with the preview. */
+.icard { display: grid; grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr); margin: 1rem 0 0; border-block-start: 2px solid currentColor; }
+.icard dt, .icard dd { padding-block: 0.75rem; border-block-end: 1px solid rgb(0 0 0 / 0.18); margin: 0; }
+.icard dt { font-weight: 800; padding-inline-end: 1rem; }
+.icard dd p { margin: 0 0 0.5rem; overflow-wrap: break-word; }
+.icard dd p:last-child { margin: 0; }
+.icard__label { display: inline-block; border: 1px solid currentColor; border-radius: 999px; padding: 0.1rem 0.7rem; margin-inline-end: 0.25rem; font-weight: 700; font-size: 0.9em; }
+.icard__note { font-size: 0.95em; }
+.icard__proposed { border-inline-start: 6px solid currentColor; padding: 0.25rem 0 0.25rem 1rem; margin-block: 1rem; }
+.icheck { border-block-end: 1px solid rgb(0 0 0 / 0.18); }
+.icheck summary { cursor: pointer; padding-block: 0.75rem; }
+.icheck__id { font-weight: 800; margin-inline-end: 0.5rem; white-space: nowrap; }
+.method .tablewrap { margin-block-end: 1rem; }
+.method td { overflow-wrap: break-word; vertical-align: top; }
+.method td:first-child { min-width: 8.5rem; }
+@media (max-width: 40rem) { .method td:first-child { min-width: 0; } }
+@media (max-width: 40rem) {
+  .icard { grid-template-columns: minmax(0, 1fr); }
+  .icard dt { padding-block-end: 0; border: 0; }
+}

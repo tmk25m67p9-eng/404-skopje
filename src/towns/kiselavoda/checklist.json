@@ -1,0 +1,132 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "note": "Budget files are almost all scans or Latin codes (21 Dec 2026).",
+    "findings": [
+      12
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      12
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "fine",
+    "note": "The page lists quarterly reports from 2021 to the second quarter of 2026 (checked 20 Dec 2026); the files were not opened.",
+    "findings": [],
+    "date": "2026-12-20"
+  },
+  "news-figures": {
+    "answer": "fine",
+    "note": "The post of 2 Jan 2026 gives 1,578,271,060 denars, the same total as the budget adopted on 30 Dec 2025.",
+    "date": "2026-12-22"
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      27
+    ]
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "note": "Official gazette no. 10 of 2026 is partly Latin codes (21 Dec 2026).",
+    "findings": [
+      12
+    ]
+  },
+  "rules-readable": {
+    "answer": "fine",
+    "note": "The Statute and the Council’s rules of procedure are published as web pages, so they can be searched.",
+    "date": "2026-12-22"
+  },
+  "session-record": {
+    "answer": "problem",
+    "note": "No minutes found; the decisions page has one file for 2024 (20 Dec 2026).",
+    "findings": [
+      8
+    ]
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      7
+    ]
+  },
+  "decisions-announced": {
+    "answer": "problem",
+    "findings": [
+      34
+    ]
+  },
+  "councillor-contact": {
+    "answer": "fine",
+    "note": "The 27 councillor pages were read, and every address on them is at kiselavoda.gov.mk. No message was sent.",
+    "date": "2026-12-22"
+  },
+  "reporting-channel": {
+    "answer": "fine",
+    "note": "The “Report corruption” page names people at the municipality and links to protected reporting at other state bodies.",
+    "date": "2026-12-22"
+  },
+  "info-page": {
+    "answer": "fine",
+    "note": "The public-information page exists, with a list of 20 items, three annual reports, four named officers and request and appeal forms; its content was read, not compared with the law (20 Dec 2026).",
+    "findings": [],
+    "date": "2026-12-20"
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      28
+    ]
+  },
+  "ask-answered": {
+    "answer": "problem",
+    "findings": [
+      29
+    ]
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "note": "Not answered: this needs the current year’s gazettes and decisions searched for private people’s data, and those files need the download permission.",
+    "findings": []
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "The site links to the national electronic system for building permits, which counts as an online service. Nothing was submitted.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      30
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      31
+    ],
+    "ratingWhy": "The form works without a code or account; only the follow-up is missing."
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      32
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      13
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      33
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      15
+    ]
+  },
+  "accounts-readable": {
+    "answer": "unchecked",
+    "note": "The latest final account was not opened: it needs the download permission.",
+    "findings": []
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      17
+    ]
+  },
+  "news-figures": {
+    "answer": "fine",
+    "note": "The post on adopting the 2026 budget (25 Dec 2025) gives no budget total; its few amounts are single grants. No post on a 2026 revision was found.",
+    "date": "2026-12-22"
+  },
+  "open-data": {
+    "answer": "fine",
+    "note": "The open-data page has about 57 links, with Excel files for 2025 and November 2026. Not every file was opened.",
+    "date": "2026-12-22"
+  },
+  "gazette-readable": {
+    "answer": "unchecked",
+    "note": "The 2026 gazettes were not opened: they need the download permission.",
+    "findings": []
+  },
+  "rules-readable": {
+    "answer": "unchecked",
+    "note": "The Statute can be searched (finding 24). The Council’s rules of procedure were not found on the pages read, so only half the question is answered.",
+    "findings": []
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      22
+    ]
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      56
+    ],
+    "ratingWhy": "The notice came in time; only the hour is a problem."
+  },
+  "decisions-announced": {
+    "answer": "unchecked",
+    "note": "The adoption of the 2026 budget has a post of its own (25 Dec 2025). The other decisions with a large local effect (plans, fees, schools) were not listed and compared.",
+    "findings": []
+  },
+  "councillor-contact": {
+    "answer": "problem",
+    "findings": [
+      63
+    ],
+    "ratingWhy": "26 of the 27 addresses are official and well formed; one has a typing mistake."
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      57
+    ]
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      20
+    ]
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      58
+    ]
+  },
+  "ask-answered": {
+    "answer": "problem",
+    "findings": [
+      59
+    ]
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "note": "Not answered: this needs the current year’s gazettes and decisions searched for private people’s data, and those files need the download permission.",
+    "findings": []
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "The site links to the national electronic system for building permits, which counts as an online service. Nothing was submitted.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      60
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      61
+    ],
+    "ratingWhy": "The form works without a code or account; only the follow-up is missing."
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      2
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      9
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      62
+    ]
+  }
+}

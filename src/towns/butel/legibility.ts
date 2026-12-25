@@ -1,0 +1,72 @@
+import type { Town } from '../../town/types'
+
+const NA = { t1: 'not-assessed', t3: 'not-assessed', t4: 'not-assessed', t5: 'not-assessed' } as const
+
+/**
+ * The legibility scorecard for Butel. Measured on 18 and 19 Dec 2026 from files downloaded that day from opstinabutel.gov.mk (nothing is kept;
+ * docs/unattended/downloads/butel.csv): every page was read with a PDF text extractor and counted as "readable" when it yields Cyrillic
+ * words; a page with no text (a scan) or with text only in Latin letters is not. Only test T2 (real text) was measured: pass = every page readable, partial = at least half of the pages readable, fail = under half; the others stay 'not-assessed'.
+ * The numbers match findings 10 to 13. Written by an unattended run, NOT reviewed.
+ */
+export const LEGIBILITY: NonNullable<Town['legibility']> = {
+  checked: '2026-12-18',
+  items: [
+    { id: 'budget2026', name: { mk: 'Буџет за 2026 (предлог)', en: 'Budget for 2026 (proposal)' }, format: { mk: 'PDF, 32 страници, 0,3 MB', en: 'PDF, 32 pages, 0.3 MB' },
+      facts: { mk: '2 од 32 страници се пребаруваат на кирилица: 30 со латинични кодови.', en: '2 of 32 pages can be searched in Cyrillic: 30 stored as Latin codes.' },
+      url: 'https://opstinabutel.gov.mk/wp-content/uploads/2026/01/Budzet2026.pdf', finding: 13, ...NA, t2: 'fail' },
+    { id: 'annual2025', name: { mk: 'Годишен извештај за 2025', en: 'Annual report for 2025' }, format: { mk: 'PDF, 108 страници, 1,9 MB', en: 'PDF, 108 pages, 1.9 MB' },
+      facts: { mk: '49 од 108 страници се пребаруваат на кирилица: 58 со латинични кодови, 1 без текст.', en: '49 of 108 pages can be searched in Cyrillic: 58 stored as Latin codes, 1 with no text.' },
+      url: 'https://opstinabutel.gov.mk/wp-content/uploads/2026/05/%D0%93%D0%9E%D0%94%D0%98%D0%A8%D0%95%D0%9D-%D0%98%D0%97%D0%92%D0%95%D0%A8%D0%A2%D0%90%D0%88-2025.pdf', finding: 13, ...NA, t2: 'fail' },
+    { id: 'budget2025', name: { mk: 'Буџет за 2025', en: 'Budget for 2025' }, format: { mk: 'PDF, 29 страници, 0,4 MB', en: 'PDF, 29 pages, 0.4 MB' },
+      facts: { mk: '2 од 29 страници се пребаруваат на кирилица: 26 со латинични кодови, 1 без текст.', en: '2 of 29 pages can be searched in Cyrillic: 26 stored as Latin codes, 1 with no text.' },
+      url: 'https://opstinabutel.gov.mk/wp-content/uploads/2025/01/Budzet2025.pdf', finding: 13, ...NA, t2: 'fail' },
+    { id: 'annual2022', name: { mk: 'Годишен извештај за 2022', en: 'Annual report for 2022' }, format: { mk: 'PDF, 87 страници, 1,8 MB', en: 'PDF, 87 pages, 1.8 MB' },
+      facts: { mk: '48 од 87 страници се пребаруваат на кирилица: 38 со латинични кодови, 1 без текст.', en: '48 of 87 pages can be searched in Cyrillic: 38 stored as Latin codes, 1 with no text.' },
+      url: 'https://opstinabutel.gov.mk/wp-content/uploads/2023/04/%d0%93%d0%be%d0%b4%d0%b8%d1%88%d0%b5%d0%bd-%d0%b8%d0%b7%d0%b2%d0%b5%d1%88%d1%82%d0%b0%d1%98-2022.pdf', finding: 13, ...NA, t2: 'partial' },
+    { id: 'quarterly1-2026', name: { mk: 'Квартален извештај, прв квартал 2026', en: 'Quarterly report, first quarter 2026' }, format: { mk: 'PDF, 7 страници, 3,5 MB', en: 'PDF, 7 pages, 3.5 MB' },
+      facts: { mk: '0 од 7 страници се пребаруваат на кирилица: 7 без текст.', en: '0 of 7 pages can be searched in Cyrillic: 7 with no text.' },
+      url: 'https://opstinabutel.gov.mk/KvartalniIzvestai/1kvartal2026.pdf', finding: 12, ...NA, t2: 'fail' },
+    { id: 'procurement2026', name: { mk: 'Годишен план за јавни набавки 2026', en: 'Annual procurement plan 2026' }, format: { mk: 'PDF, 5 страници, 3,5 MB', en: 'PDF, 5 pages, 3.5 MB' },
+      facts: { mk: '0 од 5 страници се пребаруваат на кирилица: 5 со латинични кодови.', en: '0 of 5 pages can be searched in Cyrillic: 5 stored as Latin codes.' },
+      url: 'https://opstinabutel.gov.mk/Plan2026.pdf', ...NA, t2: 'fail' },
+    { id: 'statute', name: { mk: 'Статут на општина Бутел (пречистен текст)', en: 'Statute of the Municipality of Butel (consolidated text)' }, format: { mk: 'PDF, 38 страници, 0,9 MB', en: 'PDF, 38 pages, 0.9 MB' },
+      facts: { mk: '0 од 38 страници се пребаруваат на кирилица: 37 со латинични кодови, 1 без текст.', en: '0 of 38 pages can be searched in Cyrillic: 37 stored as Latin codes, 1 with no text.' },
+      url: 'https://opstinabutel.gov.mk/wp-content/uploads/2023/04/%d0%a1%d0%a2%d0%90%d0%a2%d0%a3%d0%a2-%d0%9f%d1%80%d0%b5%d1%87%d0%b8%d1%81%d1%82%d0%b5%d0%bd-%d1%82%d0%b5%d0%ba%d1%81%d1%82.pdf', finding: 11, ...NA, t2: 'fail' },
+    { id: 'rules', name: { mk: 'Деловник на Советот', en: 'Council rules of procedure' }, format: { mk: 'PDF, 32 страници, 0,2 MB', en: 'PDF, 32 pages, 0.2 MB' },
+      facts: { mk: '0 од 32 страници се пребаруваат на кирилица: 32 со латинични кодови.', en: '0 of 32 pages can be searched in Cyrillic: 32 stored as Latin codes.' },
+      url: 'https://opstinabutel.gov.mk/wp-content/uploads/2022/09/DELOVNIK-ZA-BUTEL.pdf', finding: 11, ...NA, t2: 'fail' },
+    { id: 'gazette01-2026', name: { mk: 'Службен гласник бр. 1 (2026, јануари)', en: 'Official gazette no. 1 (2026, January)' }, format: { mk: 'PDF, 149 страници, 6,0 MB', en: 'PDF, 149 pages, 6.0 MB' },
+      facts: { mk: '44 од 149 страници се пребаруваат на кирилица: 3 со латинични кодови, 102 без текст.', en: '44 of 149 pages can be searched in Cyrillic: 3 stored as Latin codes, 102 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik01-2026.pdf', finding: 10, ...NA, t2: 'fail' },
+    { id: 'gazette02-2026', name: { mk: 'Службен гласник бр. 2 (2026, февруари)', en: 'Official gazette no. 2 (2026, February)' }, format: { mk: 'PDF, 30 страници, 0,9 MB', en: 'PDF, 30 pages, 0.9 MB' },
+      facts: { mk: '30 од 30 страници се пребаруваат на кирилица.', en: '30 of 30 pages can be searched in Cyrillic.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik02-2026.pdf', finding: 10, ...NA, t2: 'pass' },
+    { id: 'gazette03-2026', name: { mk: 'Службен гласник бр. 3 (2026, март)', en: 'Official gazette no. 3 (2026, March)' }, format: { mk: 'PDF, 254 страници, 6,1 MB', en: 'PDF, 254 pages, 6.1 MB' },
+      facts: { mk: '132 од 254 страници се пребаруваат на кирилица: 4 со латинични кодови, 118 без текст.', en: '132 of 254 pages can be searched in Cyrillic: 4 stored as Latin codes, 118 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik03-2026.pdf', finding: 10, ...NA, t2: 'partial' },
+    { id: 'gazette04-2026', name: { mk: 'Службен гласник бр. 4 (2026, април)', en: 'Official gazette no. 4 (2026, April)' }, format: { mk: 'PDF, 214 страници, 6,7 MB', en: 'PDF, 214 pages, 6.7 MB' },
+      facts: { mk: '106 од 214 страници се пребаруваат на кирилица: 3 со латинични кодови, 105 без текст.', en: '106 of 214 pages can be searched in Cyrillic: 3 stored as Latin codes, 105 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik04-2026.pdf', finding: 10, ...NA, t2: 'fail' },
+    { id: 'gazette05-2026', name: { mk: 'Службен гласник бр. 5 (2026, мај)', en: 'Official gazette no. 5 (2026, May)' }, format: { mk: 'PDF, 76 страници, 3,9 MB', en: 'PDF, 76 pages, 3.9 MB' },
+      facts: { mk: '6 од 76 страници се пребаруваат на кирилица: 2 со латинични кодови, 68 без текст.', en: '6 of 76 pages can be searched in Cyrillic: 2 stored as Latin codes, 68 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik05-2026.pdf', finding: 10, ...NA, t2: 'fail' },
+    { id: 'gazette06-2026', name: { mk: 'Службен гласник бр. 6 (2026, јуни)', en: 'Official gazette no. 6 (2026, June)' }, format: { mk: 'PDF, 24 страници, 0,9 MB', en: 'PDF, 24 pages, 0.9 MB' },
+      facts: { mk: '20 од 24 страници се пребаруваат на кирилица: 4 без текст.', en: '20 of 24 pages can be searched in Cyrillic: 4 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik06-2026.pdf', finding: 10, ...NA, t2: 'partial' },
+    { id: 'gazette07-2026', name: { mk: 'Службен гласник бр. 7 (2026, јули)', en: 'Official gazette no. 7 (2026, July)' }, format: { mk: 'PDF, 189 страници, 6,1 MB', en: 'PDF, 189 pages, 6.1 MB' },
+      facts: { mk: '79 од 189 страници се пребаруваат на кирилица: 2 со латинични кодови, 108 без текст.', en: '79 of 189 pages can be searched in Cyrillic: 2 stored as Latin codes, 108 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik07-2026.pdf', finding: 10, ...NA, t2: 'fail' },
+    { id: 'gazette08-2026', name: { mk: 'Службен гласник бр. 8 (2026, јули)', en: 'Official gazette no. 8 (2026, July)' }, format: { mk: 'PDF, 10 страници, 0,8 MB', en: 'PDF, 10 pages, 0.8 MB' },
+      facts: { mk: '10 од 10 страници се пребаруваат на кирилица.', en: '10 of 10 pages can be searched in Cyrillic.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik08-2026.pdf', finding: 10, ...NA, t2: 'pass' },
+    { id: 'gazette09-2026', name: { mk: 'Службен гласник бр. 9 (2026, август)', en: 'Official gazette no. 9 (2026, August)' }, format: { mk: 'PDF, 79 страници, 1,2 MB', en: 'PDF, 79 pages, 1.2 MB' },
+      facts: { mk: '77 од 79 страници се пребаруваат на кирилица: 2 со латинични кодови.', en: '77 of 79 pages can be searched in Cyrillic: 2 stored as Latin codes.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2026/SluzbenGlasnik09-2026.pdf', finding: 10, ...NA, t2: 'partial' },
+    { id: 'gazette19-2025', name: { mk: 'Службен гласник бр. 19 (2025)', en: 'Official gazette no. 19 (2025)' }, format: { mk: 'PDF, 410 страници, 8,2 MB', en: 'PDF, 410 pages, 8.2 MB' },
+      facts: { mk: '322 од 410 страници се пребаруваат на кирилица: 9 со латинични кодови, 79 без текст.', en: '322 of 410 pages can be searched in Cyrillic: 9 stored as Latin codes, 79 with no text.' },
+      url: 'https://opstinabutel.gov.mk/SluzbenGlasnik/2025/SluzbenGlasnik19-2025.pdf', ...NA, t2: 'partial' },
+    { id: 'minutes16', name: { mk: 'Записник од 16. седница (30.10.2026)', en: 'Minutes of the 16th session (30 Oct 2026)' }, format: { mk: 'PDF, 8 страници, 0,2 MB', en: 'PDF, 8 pages, 0.2 MB' },
+      facts: { mk: '8 од 8 страници се пребаруваат на кирилица.', en: '8 of 8 pages can be searched in Cyrillic.' },
+      url: 'https://opstinabutel.gov.mk/ZapisniciSednici/Zapisnik16sednica2026.pdf', ...NA, t2: 'pass' },
+  ],
+}

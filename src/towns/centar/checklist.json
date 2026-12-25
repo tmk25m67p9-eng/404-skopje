@@ -1,0 +1,142 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      1,
+      82
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      2,
+      81,
+      83
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      3,
+      6,
+      80
+    ]
+  },
+  "news-figures": {
+    "answer": "unchecked",
+    "note": "The news posts about the budget were not compared with the documents: the budgets are scans, and no news list for the last 12 months was read this time."
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      12
+    ]
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      4
+    ]
+  },
+  "rules-readable": {
+    "answer": "fine",
+    "findings": [
+      5
+    ]
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      15
+    ]
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      14
+    ],
+    "ratingWhy": "The 7 days in the rules are for sending the invitation to councillors, not for the website; public hearings were not checked."
+  },
+  "decisions-announced": {
+    "answer": "problem",
+    "findings": [
+      39
+    ]
+  },
+  "councillor-contact": {
+    "answer": "fine",
+    "findings": [
+      38
+    ]
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      32
+    ]
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      13,
+      18,
+      70,
+      71
+    ],
+    "ratingWhy": "The municipality’s page works and names an officer; the missing officers and lists are at schools, kindergartens and companies, rated by their checks."
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      72
+    ]
+  },
+  "ask-answered": {
+    "answer": "problem",
+    "findings": [
+      35
+    ]
+  },
+  "private-data": {
+    "answer": "problem",
+    "held": "Two problems found on 1 December 2026; it was decided that both stay off the site. No details are written in the project."
+  },
+  "online-services": {
+    "answer": "fine",
+    "date": "2026-12-01",
+    "note": "The e-services page links to the national electronic systems for building permits and urban planning. Nothing was submitted, and a sign-in is needed."
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      98
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      34
+    ],
+    "ratingWhy": "The form works without a code or account; only the follow-up is missing."
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      52
+    ],
+    "ratingWhy": "The municipality’s own home page links answered; the failures are on a company’s and a school’s home page."
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      99
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      33,
+      68
+    ]
+  }
+}

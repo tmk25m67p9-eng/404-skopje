@@ -1,0 +1,43 @@
+{
+ "checked": "2026-12-18",
+ "broken": [],
+ "unreadable": [
+  {
+   "title": "Буџет за 2024",
+   "page": "Финансии (менито)",
+   "pageUrl": "https://saraj.gov.mk/finansat/",
+   "url": "https://saraj.gov.mk/wp-content/uploads/2023/12/Buxheti-2024-shqip.pdf",
+   "pages": 19,
+   "mb": 2.9,
+   "reason": "no-text"
+  },
+  {
+   "title": "Завршна сметка за 2024",
+   "page": "Финансии (менито)",
+   "pageUrl": "https://saraj.gov.mk/finansat/",
+   "url": "https://saraj.gov.mk/wp-content/uploads/2025/10/Llogaria-perfundimtare-2024-.pdf",
+   "pages": 6,
+   "mb": 1.9,
+   "reason": "no-text"
+  },
+  {
+   "title": "Буџетски календар",
+   "page": "Финансии (менито)",
+   "pageUrl": "https://saraj.gov.mk/finansat/",
+   "url": "https://saraj.gov.mk/wp-content/uploads/2025/10/Kalendari-Buxhetor.pdf",
+   "pages": 1,
+   "mb": 0.5,
+   "reason": "no-text"
+  }
+ ],
+ "late": [],
+ "opened": {
+  "linked": 234,
+  "opened": 225,
+  "notFound": 0,
+  "timedOut": 0,
+  "refused": 8
+ },
+ "contactUrl": "https://saraj.gov.mk/kontakt/",
+ "foiUrl": "https://saraj.gov.mk/informata-me-karakter-publik/"
+}

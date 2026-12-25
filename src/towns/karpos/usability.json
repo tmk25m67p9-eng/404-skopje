@@ -1,0 +1,515 @@
+{
+  "town": "karpos",
+  "schema": 1,
+  "path": [],
+  "search": [],
+  "people": null,
+  "proxies": {
+    "measured": "2026-11-30",
+    "conditions": {
+      "phone": "375 x 812, touch",
+      "desktop": "1280 x 900",
+      "slowConnection": {
+        "latencyMs": 150,
+        "downKbps": 1600,
+        "upKbps": 750,
+        "timeoutMs": 60000
+      },
+      "userAgent": "404-kit/1.0"
+    },
+    "lix": "LIX = average words per sentence + share of words longer than six letters. Under 30 very easy, 30-40 easy, 40-50 medium, 50-60 hard, over 60 very hard. The bands were set for Swedish and Latin-script languages: for Macedonian read it as a comparison between pages, not as a grade. A page break between list items or headings counts as the end of a sentence.",
+    "pages": [
+      {
+        "version": "today",
+        "site": "opstina",
+        "url": "https://karpos.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 315,
+          "smallTapTargets": 39,
+          "bodyTextPx": 13,
+          "mainTextPx": 13,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 6372,
+          "loadMs": 28947,
+          "timedOut": false,
+          "bytes": 5323587,
+          "requests": 195
+        },
+        "navigation": {
+          "topLevelItems": 5,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "katastar",
+        "url": "https://katastar.na.zagaduvaci.karpos.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 7,
+          "smallTapTargets": 0,
+          "bodyTextPx": 15,
+          "mainTextPx": 13.3,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 4140,
+          "loadMs": 4120,
+          "timedOut": false,
+          "bytes": 542412,
+          "requests": 51
+        },
+        "navigation": {
+          "topLevelItems": 3,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "gis",
+        "url": "http://217.16.84.66:6080/karposgis/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"http://217.16.84.66:6080/karposgis/\", waiting until \"load\"\n"
+      },
+      {
+        "version": "today",
+        "site": "mojkarticka",
+        "url": "https://mojkarpos.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://mojkarpos.mk/\nCall log:\n  - navigating to \"https://mojkarpos.mk/\", waiting until \"load\"\n"
+      },
+      {
+        "version": "today",
+        "site": "oou-pisevski",
+        "url": "http://oouavrampisevski.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 102,
+          "smallTapTargets": 8,
+          "bodyTextPx": 14,
+          "mainTextPx": 14,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 8952,
+          "loadMs": 13981,
+          "timedOut": false,
+          "bytes": 2656332,
+          "requests": 50
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-bratstvo",
+        "url": "http://ooubratstvo.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 32,
+          "smallTapTargets": 12,
+          "bodyTextPx": 14,
+          "mainTextPx": 17,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 1716,
+          "loadMs": 16107,
+          "timedOut": false,
+          "bytes": 2923771,
+          "requests": 56
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-trena",
+        "url": "http://veraciriviritrena.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 60,
+          "smallTapTargets": 23,
+          "bodyTextPx": 15.6,
+          "mainTextPx": 15.6,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 2336,
+          "loadMs": 3077,
+          "timedOut": false,
+          "bytes": 466442,
+          "requests": 41
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-tasevski",
+        "url": "https://sites.google.com/view/oou-vlado-tasevski/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 8,
+          "smallTapTargets": 0,
+          "bodyTextPx": 16,
+          "mainTextPx": null,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 16784,
+          "loadMs": 16751,
+          "timedOut": false,
+          "bytes": 3230756,
+          "requests": 39
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-cernodrinski",
+        "url": "http://oouvojdancernodrinski.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 58,
+          "smallTapTargets": 24,
+          "bodyTextPx": 15.6,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 3344,
+          "loadMs": 3319,
+          "timedOut": false,
+          "bytes": 494766,
+          "requests": 37
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-dimov",
+        "url": "http://www.ou-dimohdimov.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": false,
+          "layoutWidth": 1032,
+          "tapTargets": 99,
+          "smallTapTargets": 52,
+          "bodyTextPx": 12,
+          "mainTextPx": 12,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "on screen"
+        },
+        "load": {
+          "mainVisibleMs": 3480,
+          "loadMs": 14263,
+          "timedOut": false,
+          "bytes": 2581125,
+          "requests": 118
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-komenski",
+        "url": "http://ooujanamoskomenski.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 78,
+          "smallTapTargets": 44,
+          "bodyTextPx": 14,
+          "mainTextPx": 14,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 1408,
+          "loadMs": 2104,
+          "timedOut": false,
+          "bytes": 274654,
+          "requests": 33
+        },
+        "navigation": {
+          "topLevelItems": 8,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-trpovski",
+        "url": "http://www.lazotrpovski.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 52,
+          "smallTapTargets": 17,
+          "bodyTextPx": 15.6,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 2560,
+          "loadMs": 2779,
+          "timedOut": false,
+          "bytes": 413281,
+          "requests": 37
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-arsov",
+        "url": "http://ooupetarpoparsov.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 13,
+          "smallTapTargets": 0,
+          "bodyTextPx": 16,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 10576,
+          "loadMs": 14808,
+          "timedOut": false,
+          "bytes": 2876541,
+          "requests": 21
+        },
+        "navigation": {
+          "topLevelItems": null,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-htkarpos",
+        "url": "http://oouhtkarpos.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 41,
+          "smallTapTargets": 22,
+          "bodyTextPx": 14,
+          "mainTextPx": 14,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 16820,
+          "loadMs": 15037,
+          "timedOut": false,
+          "bytes": 3094259,
+          "requests": 106
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "jodg-nikolov",
+        "url": "https://www.gon.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 64,
+          "smallTapTargets": 31,
+          "bodyTextPx": 15.6,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 2284,
+          "loadMs": 3265,
+          "timedOut": false,
+          "bytes": 542913,
+          "requests": 44
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "jodg-prolet",
+        "url": "https://www.gradinkaprolet.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "error": "page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.gradinkaprolet.mk/\nCall log:\n  - navigating to \"https://www.gradinkaprolet.mk/\", waiting until \"load\"\n"
+      },
+      {
+        "version": "today",
+        "site": "jodg-mladost",
+        "url": "https://www.raspeanamladost.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-11-30",
+        "format": "html",
+        "phone": {
+          "viewportMeta": false,
+          "layoutWidth": 991,
+          "tapTargets": 22,
+          "smallTapTargets": 3,
+          "bodyTextPx": 13,
+          "mainTextPx": 12,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "on screen"
+        },
+        "load": {
+          "mainVisibleMs": 4376,
+          "loadMs": 4346,
+          "timedOut": false,
+          "bytes": 739034,
+          "requests": 23
+        },
+        "navigation": {
+          "topLevelItems": null,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      }
+    ],
+    "consistency": {
+      "today": {
+        "sitesRead": 14,
+        "navigationLayouts": 8,
+        "searchBoxes": 6,
+        "sitesWithoutSearchBox": 4,
+        "phoneNumberFormats": 3,
+        "phoneFormats": [
+          "999 / 999 - 999",
+          "999 999 999",
+          "999/999-999"
+        ],
+        "checked": "2026-11-30"
+      }
+    }
+  },
+  "updated": "2026-11-30"
+}

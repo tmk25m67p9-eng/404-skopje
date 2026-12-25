@@ -1,0 +1,143 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      2
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      3
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      35,
+      57
+    ]
+  },
+  "news-figures": {
+    "answer": "problem",
+    "findings": [
+      34,
+      36
+    ]
+  },
+  "open-data": {
+    "answer": "fine",
+    "duty": "opendata",
+    "date": "2026-11-30",
+    "note": "The open data page offers the 2026 budget and second revision as Excel files, which open, and agendas up to the 17th session. The third revision (6 November) and later agendas are not there yet. The national portal was not checked."
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      1
+    ]
+  },
+  "rules-readable": {
+    "answer": "problem",
+    "findings": [
+      4
+    ]
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      9,
+      10,
+      59
+    ],
+    "note": "The minutes of the 17th and 18th sessions can be searched (finding 12)."
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      63
+    ],
+    "ratingWhy": "The 7 days in the rules are for sending the invitation to councillors, not for the website, and no hearing with a day or less of notice was found."
+  },
+  "decisions-announced": {
+    "answer": "unchecked",
+    "note": "The first (21 May 2026) and third (6 Nov 2026) budget revisions, the repeal of plan J 02 (10 July) and the energy plan (8 July) have posts of their own. The second revision has a post on what it pays for (1 October), not on the revision. A full list of the year’s large decisions was not made, so the question stays open.",
+    "findings": []
+  },
+  "councillor-contact": {
+    "answer": "fine",
+    "findings": [
+      13
+    ]
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      60
+    ]
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      5,
+      6,
+      24
+    ]
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  "ask-answered": {
+    "answer": "fine",
+    "date": "2026-11-30",
+    "note": "A page of frequent questions with answers, last changed in June 2021, is linked from the home and contact pages. No form for sending a question was found."
+  },
+  "private-data": {
+    "answer": "problem",
+    "held": "Found on 30 November 2026. It was decided that it stays off the site; no details are written in the project."
+  },
+  "online-services": {
+    "answer": "fine",
+    "duty": "services",
+    "date": "2026-11-30",
+    "note": "Building permits are applied for in the national electronic system, which the municipality links to; its sign-in page opens. Signing in was not tried, and no other online service was found."
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      62
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      18
+    ]
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      15,
+      16,
+      17,
+      19
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      26
+    ]
+  },
+  "safety-info": {
+    "answer": "fine",
+    "date": "2026-12-19",
+    "note": "The number 112 is shown in large type in the picture of a home-page banner (“Guide for protection and self-protection”). The number is in the picture only: the picture has an empty description."
+  }
+}

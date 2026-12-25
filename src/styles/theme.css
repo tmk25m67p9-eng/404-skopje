@@ -1,0 +1,86 @@
+/* =========================================================================================
+   404 theme on the NL Design System.
+   Components: Utrecht (@utrecht/component-library-css, EUPL-1.2). Tokens: the open "Gemeente Voorbeeld" example
+   tokens (@nl-design-system-unstable/voorbeeld-design-tokens, EUPL-1.2), NOT @utrecht/design-tokens, whose files
+   belong to Gemeente Utrecht. This is an independent project, so it carries its own theme, as NLDS intends.
+   Voorbeeld takes action colours from two palettes (violet for actions, blauw for links); pointing both at the
+   Voorbeeld red palette recolours every Utrecht component at once. Nothing else is invented: spacing and type sizes
+   are the only values NLDS leaves to the theme, and they are named here in one place.
+   ========================================================================================= */
+.voorbeeld-theme.k-theme {
+  /* actions and links: Voorbeeld red */
+  --voorbeeld-kleuren-violet-50: var(--voorbeeld-kleuren-rood-50);
+  --voorbeeld-kleuren-violet-100: hsl(358 80% 95%);
+  --voorbeeld-kleuren-violet-200: var(--voorbeeld-kleuren-rood-200);
+  --voorbeeld-kleuren-violet-300: hsl(358 70% 78%);
+  --voorbeeld-kleuren-violet-400: hsl(358 55% 52%);
+  --voorbeeld-kleuren-violet-500: var(--voorbeeld-kleuren-rood-500);
+  --voorbeeld-kleuren-violet-600: var(--voorbeeld-kleuren-rood-600);
+  --voorbeeld-kleuren-violet-700: var(--voorbeeld-kleuren-rood-700);
+  --voorbeeld-kleuren-blauw-50: var(--voorbeeld-kleuren-violet-50);
+  --voorbeeld-kleuren-blauw-100: var(--voorbeeld-kleuren-violet-100);
+  --voorbeeld-kleuren-blauw-200: var(--voorbeeld-kleuren-violet-200);
+  --voorbeeld-kleuren-blauw-300: var(--voorbeeld-kleuren-violet-300);
+  --voorbeeld-kleuren-blauw-400: var(--voorbeeld-kleuren-violet-400);
+  --voorbeeld-kleuren-blauw-500: var(--voorbeeld-kleuren-violet-500);
+  --voorbeeld-kleuren-blauw-600: var(--voorbeeld-kleuren-violet-600);
+  --voorbeeld-kleuren-blauw-700: var(--voorbeeld-kleuren-violet-700);
+  /* ink: Voorbeeld's darkest grey is navy; this brand uses a neutral ink */
+  --voorbeeld-kleuren-grijs-700: hsl(220 18% 12%);
+  --voorbeeld-kleuren-grijs-600: hsl(220 12% 30%);
+  --voorbeeld-kleuren-grijs-500: hsl(220 9% 40%);
+  /* type: Inter has Cyrillic; Voorbeeld's Noto Serif headings are replaced */
+  --basis-heading-font-family: 'Inter', system-ui, sans-serif;
+  --basis-text-font-family: 'Inter', system-ui, sans-serif;
+  --basis-text-font-family-default: 'Inter', system-ui, sans-serif; /* breadcrumbs, form labels and tables: one typeface everywhere */
+  --utrecht-typography-sans-serif-font-family: 'Inter', system-ui, sans-serif;
+  --utrecht-document-color: var(--voorbeeld-kleuren-grijs-700);
+  --utrecht-document-background-color: var(--voorbeeld-kleuren-wit);
+  --utrecht-focus-outline-color: var(--voorbeeld-kleuren-grijs-700);
+  --utrecht-focus-background-color: var(--voorbeeld-kleuren-geel-200);
+
+  /* ---- project names, each one an NLDS value ---- */
+  --k-ink: var(--voorbeeld-kleuren-grijs-700);
+  --k-ink-soft: var(--voorbeeld-kleuren-grijs-600);
+  --k-ink-subtle: var(--voorbeeld-kleuren-grijs-500);
+  --k-surface: var(--voorbeeld-kleuren-wit);
+  --k-surface-muted: var(--voorbeeld-kleuren-grijs-50);
+  --k-surface-raised: var(--voorbeeld-kleuren-wit);
+  --k-surface-dark: var(--voorbeeld-kleuren-grijs-700);
+  --k-on-dark: var(--voorbeeld-kleuren-wit);
+  --k-border: var(--voorbeeld-kleuren-grijs-200);
+  --k-border-strong: var(--voorbeeld-kleuren-grijs-400);
+
+  --k-primary: var(--voorbeeld-kleuren-violet-500);
+  --k-primary-strong: var(--voorbeeld-kleuren-violet-600);
+  --k-primary-bg: var(--voorbeeld-kleuren-violet-50);
+  --k-primary-border: var(--voorbeeld-kleuren-violet-200);
+
+  --k-danger: var(--voorbeeld-kleuren-rood-500);
+  --k-danger-bg: var(--voorbeeld-kleuren-rood-50);
+  --k-danger-border: var(--voorbeeld-kleuren-rood-200);
+  --k-warning: var(--voorbeeld-kleuren-oranje-500);
+  --k-warning-bg: var(--voorbeeld-kleuren-geel-50);
+  --k-warning-border: var(--voorbeeld-kleuren-geel-200);
+  --k-warning-fill: var(--voorbeeld-kleuren-geel-200);
+  --k-success: var(--voorbeeld-kleuren-groen-500);
+  --k-success-bg: var(--voorbeeld-kleuren-groen-50);
+  --k-success-border: var(--voorbeeld-kleuren-groen-200);
+
+  --k-accent-on-dark: hsl(4 100% 78%);
+  --k-warn-on-dark: var(--voorbeeld-kleuren-geel-200);
+  --k-good-on-dark: var(--voorbeeld-kleuren-groen-200);
+
+  --k-radius: 6px;
+  --k-radius-lg: 12px;
+  --k-shadow: 0 8px 24px hsl(220 18% 12% / .16);
+  --k-shadow-lg: 0 24px 60px hsl(220 18% 12% / .35);
+
+  --k-space-1: .25rem; --k-space-2: .5rem; --k-space-3: .75rem; --k-space-4: 1rem; --k-space-5: 1.25rem; --k-space-6: 1.5rem;
+  --k-space-7: 2rem; --k-space-8: 2.5rem; --k-space-9: 3rem; --k-space-10: 4rem; --k-space-12: 6rem;
+
+  --k-fs-caption: .8125rem; --k-fs-label-sm: .75rem; --k-fs-label: .875rem; --k-fs-body-sm: .9375rem; --k-fs-body: 1.0625rem;
+  --k-fs-subtitle: 1.25rem; --k-fs-h3: 1.375rem; --k-fs-h2: clamp(1.6rem, 3vw, 2.25rem); --k-fs-h2-lg: clamp(1.8rem, 3.4vw, 2.6rem);
+  --k-fs-h1: clamp(2rem, 4.6vw, 3.25rem); --k-fs-display: clamp(2.4rem, 5.6vw, 4.4rem);
+  --k-font-display: 'Inter', system-ui, sans-serif;
+}

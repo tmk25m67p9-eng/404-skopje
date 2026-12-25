@@ -1,0 +1,31 @@
+node_modules
+.venv/
+dist
+dist-*
+dist-testers/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Downloaded or generated, rebuilt by the commands in README.md
+kit/cache/
+kit/models/
+raw/
+# readable gazette editions and session transcripts name private individuals: not stored (regenerate with kit/ocr.py and kit/transcripts.py)
+public/towns/*/documents/glasnik-*/
+public/towns/*/transcripts/
+# Karpoš's readable documents stay on this computer until the project is hosted (decided 29 Nov 2026)
+public/towns/karpos/documents/
+docs/changelog.html
+__pycache__/
+*.pyc
+# Centar readable documents stay on this computer, like Karpoš
+public/towns/centar/documents/
+# Kisela Voda readable documents stay on this computer, like Karpoš
+public/towns/kiselavoda/documents/
+
+# unredacted copies of saved pages: they show private contact details
+evidence-originals/
+public/towns/cair/documents/
+*.tsbuildinfo

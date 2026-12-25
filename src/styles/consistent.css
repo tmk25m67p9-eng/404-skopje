@@ -1,0 +1,87 @@
+/*
+ * The look of docs/STYLE-GUIDE.md, set only here (with the sizes in ui/nl.tsx). Imported last.
+ * tests/style.mjs measures it on every page.
+ */
+
+/* 1. a large icon (size lg) heads a box, a tile or a note: the icon itself is the circle, wherever it is used.
+   A context that needs another colour sets --mark, never its own icon rule. */
+.voorbeeld-theme.k-theme svg.k-icon.k-icon--lg.k-icon--lg { box-sizing: border-box; justify-self: start; flex: none; inline-size: 40px; block-size: 40px; margin: 0; padding: 8px; border: 1px solid var(--k-border); border-radius: 50%; background: #fff; color: var(--mark, #0d0e12); }
+.voorbeeld-theme.k-theme :is(.bx__ico, .he-cards__icon) { display: flex; flex: none; inline-size: auto; block-size: auto; padding: 0; border: 0; background: none; box-shadow: none; }
+/* tiles are blue (decided 11 December 2026); red only marks something wrong */
+.voorbeeld-theme.k-theme :is(.he-cards__icon, .stat__in, .sm-needs, .k-card__icon, .four) { --mark: var(--sm-blue); }
+/* the first box on a finding's page: the tint and edge of the finding's importance (decided 23 December 2026) */
+.voorbeeld-theme.k-theme .bx--w1 { background: #fde8ea; border-color: #eb9aa2; }
+.voorbeeld-theme.k-theme .bx--w1 > .bx__h { --mark: var(--k-danger); }
+.voorbeeld-theme.k-theme .bx--w2 { background: #fff4d1; border-color: #e9c65a; }
+/* a status: the word and its icon, in the status's colour */
+.pstatus--ok { --mark: var(--k-success); }
+.pstatus--part { --mark: #c28b00; }
+/* the yellow of a mark is one yellow; the words beside it stay darker so that they can be read */
+.voorbeeld-theme.k-theme .pstatus--part .k-icon--sm { color: #c28b00; }
+.pstatus--no { --mark: var(--k-danger); }
+
+/* 2. notices (components/Notice.tsx): one frame; the tint says what skipping it would cost (docs/STYLE-GUIDE.md, 5) */
+.voorbeeld-theme.k-theme .notice { display: flex; align-items: flex-start; gap: .75rem; margin-block: 1.25rem; padding: 1.25rem 1.5rem; border: 1px solid var(--k-border); border-radius: 16px; background: #fff; color: #0d0e12; }
+.voorbeeld-theme.k-theme .notice--care { background: #fff4d1; border-color: #e9c65a; }
+.voorbeeld-theme.k-theme .notice--stop { background: #fde8ea; border-color: #eb9aa2; --mark: var(--k-danger); }
+.voorbeeld-theme.k-theme .notice__body { min-inline-size: 0; padding-block-start: .45rem; line-height: 1.55; }
+.voorbeeld-theme.k-theme .notice__body > * { margin: 0; color: #0d0e12; }
+.voorbeeld-theme.k-theme .notice__body > * + * { margin-block-start: .5rem; }
+.voorbeeld-theme.k-theme .notice__body p { max-inline-size: 70ch; }
+
+/* 2b. importance: one dot, one size, everywhere a level is shown */
+.voorbeeld-theme.k-theme :is(.pill--w1, .pill--w2, .pill--w3)::before { content: ""; display: inline-block; flex: none; margin: 0 !important; border-radius: 50%; }
+.voorbeeld-theme.k-theme .pill.pill--w1::before { background: var(--sm-red); }
+.voorbeeld-theme.k-theme .pill.pill--w2::before { background: var(--sm-yellow); }
+.voorbeeld-theme.k-theme .pill.pill--w3::before { background: var(--sm-black); }
+.voorbeeld-theme.k-theme :is(.pill--w1, .pill--w2, .pill--w3, .frow :is(h3, h4), .home__found h3 a, .home__docs strong, .sm-pills--found .sm-weight, .k-tagbar__row--weight .pill--toggle)::before, .voorbeeld-theme.k-theme main .page .impgroup > :is(h2, h3)::before, .voorbeeld-theme.k-theme .pill.pill::before, .app .pr-status::before { inline-size: 10px !important; block-size: 10px !important; }
+.voorbeeld-theme.k-theme main .page .impgroup--info > :is(h2, h3)::before { background: var(--sm-blue); }
+
+/* 2c. "published late" is something wrong: red icon, the same tag as other statuses */
+.voorbeeld-theme.k-theme .sm-late { background: #fff; border: 1px solid var(--k-border); color: #0d0e12; }
+.voorbeeld-theme.k-theme .sm-late .k-icon { color: var(--k-danger); }
+
+/* 3. opening and closing */
+.voorbeeld-theme.k-theme main :is(.fold, .sm-disc) > summary::after, .voorbeeld-theme.k-theme main .utrecht-accordion__button::after { content: "+"; flex: none; min-inline-size: 1.5rem; font-size: 1.5rem; font-weight: 400; line-height: 1; text-align: center; color: var(--k-primary); }
+.voorbeeld-theme.k-theme main :is(.fold, .sm-disc)[open] > summary::after, .voorbeeld-theme.k-theme main .utrecht-accordion__button[aria-expanded="true"]::after { content: "−"; }
+.voorbeeld-theme.k-theme main .sm-disc > summary { padding-inline: 1.25rem; }
+.voorbeeld-theme.k-theme main .utrecht-accordion__button { inline-size: 100%; max-inline-size: none; justify-content: space-between !important; text-align: start; }
+.voorbeeld-theme.k-theme main :is(.sm-disc > summary > i, .utrecht-accordion__button > svg) { display: none; }
+.voorbeeld-theme.k-theme :is(.bar > summary .bar__name, .rows summary .abar__name)::after { color: var(--k-primary, #3348f4); font-weight: 400; }
+.voorbeeld-theme.k-theme .story__ev[open] > summary .k-icon { transform: rotate(180deg); }
+
+/* A web address inside a text (src/text/mark.ts): set apart from the sentence, and free to break at the end of a line. The tint is
+   made from the text's own colour, so it works on white, black and blue. In a link, a button or a title it keeps their look. */
+.url { padding: .1em .35em; border-radius: 4px; background: rgb(20 21 26 / 9%); background: color-mix(in srgb, currentColor 9%, transparent); font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .875em; font-weight: 500; letter-spacing: 0; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+:is(h1, h2, h3, h4, summary, a, button) .url { padding: 0; background: none; font: inherit; letter-spacing: inherit; }
+
+/* A document, law, page or section called by its name inside a text (src/text/names.ts): heavier than the sentence, and never underlined or
+   coloured, because it cannot be pressed. Where the words around it are already heavy it keeps their look. */
+.k-theme .ref { font-weight: 650; }
+.k-theme :is(h1, h2, h3, h4, h5, h6, summary, strong, b, a, button, label, legend, th, dt) .ref { font-weight: inherit; }
+
+/* Words in quotation marks inside a text (src/text/quotes.ts): the tint of a web address, in the letters of the sentence. In a title, a link or
+   a button they keep its look. An address inside a quotation has no second tint. */
+.said { padding: .08em .15em; border-radius: 4px; background: rgb(20 21 26 / 9%); background: color-mix(in srgb, currentColor 9%, transparent); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+:is(h1, h2, h3, h4, h5, h6, summary, a, button) .said { padding: 0; background: none; }
+.said .url { padding: 0; background: none; }
+
+/* One main thing to press in a block; every other link is quieter. A link among the words of a sentence (src/text/mark.ts) keeps the colour
+   and weight of the sentence and shows only a thin underline. The class is repeated so that it wins over the look a block gives its links. */
+.k-theme a.intext.intext.intext { display: inline; min-block-size: 0; padding: 0; color: inherit; font-weight: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.k-theme a.legal.legal { font-weight: inherit; text-decoration-thickness: 1px; }
+@media (hover: hover) { .k-theme :is(a.intext.intext.intext, a.legal.legal):hover { text-decoration-thickness: 2px; } }
+/* a second link beside the main button */
+.k-theme .ah-top__act a:not(.sm-btn), .k-theme .he-feature a.he-feature__link { font-weight: 400; text-decoration-thickness: 1px; }
+
+/* Fixed findings (src/pages/Fixed.tsx): the list, the line that leads to it and the second link under the home page's findings. */
+.k-theme .page .fixedlist { max-inline-size: 62rem; margin: 0; padding: 0; list-style: none; }
+.k-theme .page .fixedlist li { margin: 0; padding-block: var(--k-space-5); border-block-end: 1px solid var(--k-border); }
+.k-theme .page .fixedlist h3 { margin: 0 0 var(--k-space-2); font-size: var(--k-fs-subtitle); }
+.k-theme .page .fixedlist p { margin: var(--k-space-2) 0 0; }
+.k-theme .page .fixedlink { display: flex; flex-wrap: wrap; align-items: center; gap: var(--k-space-2); margin-block: var(--k-space-5); }
+.k-theme .he-all:has(.he-all__more) { align-items: center; }
+.k-theme .he-all .he-all__more { color: inherit; font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+/* the group of fixed findings at the end of a list: green, not the colour of an importance it no longer has */
+.voorbeeld-theme.k-theme main .page .impgroup--fixed > :is(h2, h3)::before { background: var(--k-success); }
+.voorbeeld-theme.k-theme main .page .impgroup--fixed .frow :is(h3, h4)::before { background: var(--k-border-strong); }

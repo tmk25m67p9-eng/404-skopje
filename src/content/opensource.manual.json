@@ -1,0 +1,219 @@
+{
+  "foundations": [
+    {
+      "name": "NL Design System: Utrecht component library (CSS)",
+      "license": "EUPL-1.2",
+      "url": "https://github.com/nl-design-system/utrecht",
+      "what": {
+        "mk": "Копчиња, алерти, брадкрамб, табели, формулари, акордеон, линк за прескокнување до содржината и страничење. Пакет @utrecht/component-library-css.",
+        "en": "Buttons, alerts, breadcrumbs, tables, forms, accordion, skip link and pagination. Package @utrecht/component-library-css."
+      }
+    },
+    {
+      "name": "NL Design System: Voorbeeld design tokens",
+      "license": "EUPL-1.2",
+      "url": "https://github.com/nl-design-system/voorbeeld-design-tokens",
+      "what": {
+        "mk": "Отворените примерни токени (бои, растојание, фонт) на кои се потпира темата. Не го користиме @utrecht/design-tokens: тие датотеки му припаѓаат на Општина Утрехт. Пакет @nl-design-system-unstable/voorbeeld-design-tokens.",
+        "en": "The open example tokens (colour, spacing, type) the theme rests on. We do not use @utrecht/design-tokens: those files belong to Gemeente Utrecht. Package @nl-design-system-unstable/voorbeeld-design-tokens."
+      }
+    },
+    {
+      "name": "Lucide icons",
+      "license": "ISC",
+      "url": "https://github.com/lucide-icons/lucide",
+      "what": {
+        "mk": "Иконите на целиот сајт. Пакет lucide-react.",
+        "en": "The icons across the site. Package lucide-react."
+      }
+    },
+    {
+      "name": "Leaflet",
+      "license": "BSD-2-Clause",
+      "url": "https://github.com/Leaflet/Leaflet",
+      "what": {
+        "mk": "Картата во „Пријавете проблем“.",
+        "en": "The map in “Report a problem”."
+      }
+    },
+    {
+      "name": "Turf: boolean-point-in-polygon",
+      "license": "MIT",
+      "url": "https://github.com/Turfjs/turf",
+      "what": {
+        "mk": "Проверува дали означеното место е во општината.",
+        "en": "Checks whether a marked spot is inside the municipality."
+      }
+    },
+    {
+      "name": "OpenStreetMap",
+      "license": "ODbL",
+      "url": "https://www.openstreetmap.org/copyright",
+      "what": {
+        "mk": "Сликите на картата, земени од нивниот сервер.",
+        "en": "The map pictures, fetched from their server."
+      }
+    },
+    {
+      "name": "geoBoundaries (MKD ADM2)",
+      "license": "CC BY 4.0",
+      "url": "https://www.geoboundaries.org",
+      "what": {
+        "mk": "Границата на општината.",
+        "en": "The municipality’s outline."
+      }
+    }
+  ],
+  "typography": [
+    {
+      "name": "Inter",
+      "license": "SIL OFL 1.1",
+      "url": "https://github.com/rsms/inter",
+      "what": {
+        "mk": "Фонтот на целиот сајт. Покрива кирилица и латиница. Пакет @fontsource/inter.",
+        "en": "The font for the whole site. It covers Cyrillic and Latin. Package @fontsource/inter."
+      },
+      "note": {
+        "mk": "Се служи од нашиот сервер, не од Google, па ниту трета страна не ја гледа адресата на посетителот.",
+        "en": "Served from our own server, not Google, so no third party sees the visitor’s address."
+      }
+    }
+  ],
+  "tools": [
+    {
+      "name": "Vite",
+      "license": "MIT",
+      "url": "https://github.com/vitejs/vite",
+      "what": {
+        "mk": "Го гради и го служи сајтот.",
+        "en": "Builds and serves the site."
+      }
+    },
+    {
+      "name": "TypeScript",
+      "license": "Apache-2.0",
+      "url": "https://github.com/microsoft/TypeScript",
+      "what": {
+        "mk": "Проверка на типови.",
+        "en": "Type checking."
+      }
+    },
+    {
+      "name": "Node.js",
+      "license": "MIT",
+      "url": "https://github.com/nodejs/node",
+      "what": {
+        "mk": "Ги извршува скриптите за проверка (kit/*.mjs) и градењето.",
+        "en": "Runs the audit scripts (kit/*.mjs) and the build."
+      }
+    },
+    {
+      "name": "pypdf",
+      "license": "BSD-3-Clause",
+      "url": "https://github.com/py-pdf/pypdf",
+      "what": {
+        "mk": "Го вади текстот од PDF-ите на општината (буџет, гласник).",
+        "en": "Extracts text from the municipality’s PDFs (budget, gazette)."
+      }
+    },
+    {
+      "name": "nspell + dictionary-mk + dictionary-en-gb",
+      "license": "MIT; GPL-3.0 (mk); MIT AND BSD (en)",
+      "url": "https://github.com/wooorm/nspell",
+      "what": {
+        "mk": "Правопис за македонски и британски англиски. Само за проверка на текстот: не се дел од сајтот.",
+        "en": "Spell checking for Macedonian and British English. Used to check the text only: not part of the site."
+      }
+    },
+    {
+      "name": "Playwright",
+      "license": "Apache-2.0",
+      "url": "https://github.com/microsoft/playwright",
+      "what": {
+        "mk": "Го отвора браузерот за мерењата на употребливоста (најкраток пат). Дојдува со свој Chromium, не бара инсталиран Chrome.",
+        "en": "Opens the browser for the usability measurements (shortest path). It brings its own Chromium, so no installed Chrome is needed."
+      }
+    },
+    {
+      "name": "Tesseract OCR and its Macedonian model (tessdata_best)",
+      "license": "Apache-2.0",
+      "url": "https://github.com/tesseract-ocr/tessdata_best",
+      "what": {
+        "mk": "Ги чита скенираните документи на овој компјутер.",
+        "en": "Reads scanned documents on this computer."
+      }
+    },
+    {
+      "name": "PyMuPDF",
+      "license": "AGPL-3.0",
+      "url": "https://github.com/pymupdf/PyMuPDF",
+      "what": {
+        "mk": "Ги претвора скенираните страници во слики за читање. Само алатка; ништо од неа не е во сајтот.",
+        "en": "Turns scanned pages into pictures to be read. A tool only; nothing of it is in the site."
+      }
+    }
+  ],
+  "modelled": [
+    {
+      "name": "FixMyStreet (mySociety)",
+      "license": "AGPL-3.0+",
+      "url": "https://github.com/mysociety/fixmystreet",
+      "what": {
+        "mk": "Моделот за пријавување проблеми (алатката „Пријавете проблем“). Не користиме код.",
+        "en": "The model for reporting problems (the “Report a problem” tool). We use no code."
+      }
+    },
+    {
+      "name": "Alaveteli (mySociety)",
+      "license": "AGPL-3.0+",
+      "url": "https://github.com/mysociety/alaveteli",
+      "what": {
+        "mk": "Моделот за јавни барања за информации (алатката „Пратете барање“). Не користиме код.",
+        "en": "The model for public information requests (the “Send a request” tool). We use no code."
+      }
+    },
+    {
+      "name": "Decidim",
+      "license": "AGPL-3.0",
+      "url": "https://github.com/decidim/decidim",
+      "what": {
+        "mk": "Моделот за учесничко буџетирање (Проверка 3). Не користиме код.",
+        "en": "The model for participatory budgeting (Check 3). We use no code."
+      }
+    },
+    {
+      "name": "Open Contracting red flags (OCP)",
+      "license": "guidance; Cardinal is MIT",
+      "url": "https://github.com/open-contracting/cardinal-rs",
+      "what": {
+        "mk": "Основата за осумте индикатори за набавки. Методологија, не код.",
+        "en": "The basis for the eight procurement indicators. Methodology, not code."
+      }
+    }
+  ],
+  "related": [],
+  "notOpen": [
+    {
+      "name": "AI assistant",
+      "what": {
+        "mk": "Помошник со вештачка интелигенција. Сајтот е изграден со негова помош. Секој наод има извор и датум, за да може да се провери.",
+        "en": "The site was built with its help. Every finding has a source and a date, so that it can be checked."
+      }
+    },
+    {
+      "name": "Chromium-based browser",
+      "what": {
+        "mk": "За тестирање на изгледот и пристапноста.",
+        "en": "Used to test layout and accessibility."
+      }
+    }
+  ],
+  "data": {
+    "mk": "Бројките под „Денес“ се од јавните страници и документи на општината, со линк до изворот и датум. Не пакуваме лога или грбови на трети лица. Фотографиите се наведени под „Фотографии“, секоја со својата лиценца.",
+    "en": "Figures under “Today” come from the municipality’s public pages and documents, linked to their source and date. We bundle no third-party logos or crests. Photographs are listed under “Photographs”, each with its licence."
+  },
+  "ours": {
+    "mk": "Нашиот код е под лиценцата MIT. Текстовите и податоците напишани за овој проект се во јавен домен (CC0 1.0). Фотографиите, снимените службени страници и туѓите компоненти ги задржуваат своите услови.",
+    "en": "Our code is under the MIT licence. The texts and data written for this project are in the public domain (CC0 1.0). Photographs, captured official pages and third-party components keep their own terms."
+  }
+}

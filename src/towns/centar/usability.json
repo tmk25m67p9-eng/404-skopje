@@ -1,0 +1,522 @@
+{
+  "town": "centar",
+  "schema": 1,
+  "path": [],
+  "search": [],
+  "people": null,
+  "proxies": {
+    "measured": "2026-12-01",
+    "conditions": {
+      "phone": "375 x 812, touch",
+      "desktop": "1280 x 900",
+      "slowConnection": {
+        "latencyMs": 150,
+        "downKbps": 1600,
+        "upKbps": 750,
+        "timeoutMs": 60000
+      },
+      "userAgent": "404-kit/1.0"
+    },
+    "lix": "LIX = average words per sentence + share of words longer than six letters. Under 30 very easy, 30-40 easy, 40-50 medium, 50-60 hard, over 60 very hard. The bands were set for Swedish and Latin-script languages: for Macedonian read it as a comparison between pages, not as a grade. A page break between list items or headings counts as the end of a sentence.",
+    "pages": [
+      {
+        "version": "today",
+        "site": "opstina",
+        "url": "https://www.centar.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 88,
+          "smallTapTargets": 16,
+          "bodyTextPx": 16,
+          "mainTextPx": 12,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 13812,
+          "loadMs": 21160,
+          "timedOut": false,
+          "bytes": 3981738,
+          "requests": 165
+        },
+        "navigation": {
+          "topLevelItems": 8,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "gis",
+        "url": "https://gis.centar.gov.mk/NexusPublicPortal/PublicPortal/Map",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 5,
+          "smallTapTargets": 0,
+          "bodyTextPx": 14,
+          "mainTextPx": 15,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 15524,
+          "loadMs": 16797,
+          "timedOut": false,
+          "bytes": 5370741,
+          "requests": 227
+        },
+        "navigation": {
+          "topLevelItems": 4,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "twin",
+        "url": "https://twin.centar.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 388,
+          "tapTargets": 23,
+          "smallTapTargets": 9,
+          "bodyTextPx": 16,
+          "mainTextPx": 16,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 12920,
+          "loadMs": null,
+          "timedOut": true,
+          "bytes": 19192947,
+          "requests": 90
+        },
+        "navigation": {
+          "topLevelItems": 8,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-kiro-gligorov",
+        "url": "https://ooukirogligorov.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": false,
+          "layoutWidth": 981,
+          "tapTargets": 175,
+          "smallTapTargets": 81,
+          "bodyTextPx": 12,
+          "mainTextPx": null,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "on screen"
+        },
+        "load": {
+          "mainVisibleMs": 3284,
+          "loadMs": 15146,
+          "timedOut": false,
+          "bytes": 2917718,
+          "requests": 30
+        },
+        "navigation": {
+          "topLevelItems": null,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-goce-delcev",
+        "url": "https://www.gocedelcev.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 337,
+          "smallTapTargets": 67,
+          "bodyTextPx": 14,
+          "mainTextPx": 14,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 53796,
+          "loadMs": null,
+          "timedOut": true,
+          "bytes": 11156465,
+          "requests": 273
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-dimitar-miladinov",
+        "url": "https://ooudimitarmiladinov.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 44,
+          "smallTapTargets": 11,
+          "bodyTextPx": 14.4,
+          "mainTextPx": 14,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 5084,
+          "loadMs": 5642,
+          "timedOut": false,
+          "bytes": 895306,
+          "requests": 25
+        },
+        "navigation": {
+          "topLevelItems": 5,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-pestaloci",
+        "url": "http://ooupestaloci.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": false,
+          "layoutWidth": 981,
+          "tapTargets": 157,
+          "smallTapTargets": 73,
+          "bodyTextPx": 12,
+          "mainTextPx": null,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "on screen"
+        },
+        "load": {
+          "mainVisibleMs": 4708,
+          "loadMs": 39741,
+          "timedOut": false,
+          "bytes": 7835971,
+          "requests": 27
+        },
+        "navigation": {
+          "topLevelItems": null,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-11-oktomvri",
+        "url": "https://oou11oktomvricentar.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 33,
+          "smallTapTargets": 7,
+          "bodyTextPx": 16,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 41544,
+          "loadMs": 45790,
+          "timedOut": false,
+          "bytes": 8930642,
+          "requests": 171
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-kole-nedelkovski",
+        "url": "http://www.oukolenedelkovski.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": false,
+          "layoutWidth": 981,
+          "tapTargets": 271,
+          "smallTapTargets": 131,
+          "bodyTextPx": 12,
+          "mainTextPx": null,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "on screen"
+        },
+        "load": {
+          "mainVisibleMs": 3256,
+          "loadMs": null,
+          "timedOut": true,
+          "bytes": 11845028,
+          "requests": 111
+        },
+        "navigation": {
+          "topLevelItems": null,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      },
+      {
+        "version": "today",
+        "site": "oou-koco-racin",
+        "url": "https://kocoracin.edu.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 52,
+          "smallTapTargets": 22,
+          "bodyTextPx": 16,
+          "mainTextPx": 12,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 1760,
+          "loadMs": 8111,
+          "timedOut": false,
+          "bytes": 1413435,
+          "requests": 24
+        },
+        "navigation": {
+          "topLevelItems": 8,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "gradinka-13-noemvri",
+        "url": "https://13noemvri.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 75,
+          "smallTapTargets": 35,
+          "bodyTextPx": 15.6,
+          "mainTextPx": 15.6,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": null,
+          "loadMs": null,
+          "timedOut": true,
+          "bytes": 0,
+          "requests": 1
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "gradinka-koco-racin",
+        "url": "https://www.gradinkakocoracin.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 25,
+          "smallTapTargets": 6,
+          "bodyTextPx": 18,
+          "mainTextPx": 18,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 2360,
+          "loadMs": 4921,
+          "timedOut": false,
+          "bytes": 644238,
+          "requests": 25
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "gradinka-korcagin",
+        "url": "https://korcagin.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 66,
+          "smallTapTargets": 33,
+          "bodyTextPx": 15.6,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 3280,
+          "loadMs": 3934,
+          "timedOut": false,
+          "bytes": 681763,
+          "requests": 41
+        },
+        "navigation": {
+          "topLevelItems": 7,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "poc",
+        "url": "https://poc.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 62,
+          "smallTapTargets": 12,
+          "bodyTextPx": 13,
+          "mainTextPx": 13,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "could not be opened"
+        },
+        "load": {
+          "mainVisibleMs": 21948,
+          "loadMs": 34457,
+          "timedOut": false,
+          "bytes": 6736802,
+          "requests": 112
+        },
+        "navigation": {
+          "topLevelItems": 6,
+          "searchVisible": true,
+          "searchOffered": true
+        }
+      },
+      {
+        "version": "today",
+        "site": "jadro",
+        "url": "https://centarjadro.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-01",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 375,
+          "tapTargets": 30,
+          "smallTapTargets": 9,
+          "bodyTextPx": 16,
+          "mainTextPx": 16,
+          "scrollsSideways": false,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 11364,
+          "loadMs": 26275,
+          "timedOut": false,
+          "bytes": 5560239,
+          "requests": 111
+        },
+        "navigation": {
+          "topLevelItems": 10,
+          "searchVisible": false,
+          "searchOffered": true
+        }
+      }
+    ],
+    "consistency": {
+      "today": {
+        "sitesRead": 15,
+        "navigationLayouts": 12,
+        "searchBoxes": 10,
+        "sitesWithoutSearchBox": 4,
+        "phoneNumberFormats": 5,
+        "phoneFormats": [
+          "+999 99 999 999",
+          "+999 99 999999",
+          "999 999 999",
+          "999/ 999-999",
+          "999/999-999"
+        ],
+        "checked": "2026-12-01"
+      }
+    }
+  },
+  "updated": "2026-12-01"
+}

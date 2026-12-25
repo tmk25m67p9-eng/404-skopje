@@ -1,0 +1,22 @@
+{
+  "tries": {
+    "budget": ["skopje/1", "centar/1", "cair/22", "kiselavoda/12"],
+    "report": ["skopje/7"],
+    "hidden": ["gazibaba/1"],
+    "letters": ["aerodrom/14"],
+    "corruption": ["centar/32"],
+    "form": ["cair/10"],
+    "news": ["centar/99"],
+    "vote": ["gpetrov/40"],
+    "hearing": ["cair/52"]
+  },
+  "patterns": {
+    "budget": ["butel/13", "gpetrov/27", "skopje/1", "aerodrom/6", "cair/22", "centar/1", "gazibaba/15", "karpos/2", "kiselavoda/12", "saraj/1", "sutoorizari/1"],
+    "pictures": ["aerodrom/19", "sutoorizari/7", "skopje/10", "butel/17", "gazibaba/9", "gpetrov/12", "saraj/19", "karpos/26"],
+    "minutes": ["centar/15", "gazibaba/22", "kiselavoda/8", "saraj/7", "karpos/10"],
+    "noMinutes": ["centar/15", "gpetrov/40", "kiselavoda/8", "saraj/7"],
+    "gambling": ["gazibaba/1", "kiselavoda/1", "butel/1"],
+    "report": ["skopje/7", "karpos/18", "saraj/10"]
+  },
+  "labels": {"karpos": [-45, 0], "centar": [5, 28], "sutoorizari": [-10, -12]}
+}

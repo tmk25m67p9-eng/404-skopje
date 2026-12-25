@@ -1,0 +1,119 @@
+/* The home page of the list of places (src/pages/AreaHome.tsx and src/components/area/).
+   Six full-width bands in the site's own colours, each with one job: blue (what this is), black (what should be possible), sky (your place),
+   black (what was found), green (ask), white (use it). */
+.k-theme .areahome :is(h1, h2, h3) { margin: 0; font-weight: 900; letter-spacing: -.03em; text-wrap: balance; }
+.k-theme .areahome h2 { max-inline-size: 22ch; font-size: clamp(2rem, 4.4vw, 3.5rem); line-height: 1.08; }
+.k-theme .areahome p { margin: 0; }
+.areahome > section { padding-block: clamp(3rem, 7vw, 6rem); }
+.k-theme .areahome .ah-lead { max-inline-size: 44rem; margin-block-start: 1rem; font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.5; }
+
+/* ---------- 1. what the site is ---------- */
+.ah-top { background: var(--sm-blue); color: #fff; }
+.k-theme .areahome .ah-top h1 { max-inline-size: 24ch; font-size: clamp(2.375rem, 5.4vw, 4.5rem); line-height: 1.03; color: #fff; }
+.k-theme .areahome .ah-top__lead { max-inline-size: 42rem; margin-block-start: 1.25rem; font-size: clamp(1.125rem, 1.6vw, 1.3125rem); line-height: 1.5; }
+.k-theme .areahome .ah-top__act { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-block-start: 1.75rem; }
+.k-theme .ah-top__act a { display: inline-flex; align-items: center; gap: .35rem; min-block-size: 44px; color: #fff; }
+@media (max-width: 699px) {
+  .areahome > .ah-top { padding-block: 1.75rem 2.25rem; }
+  .k-theme .areahome .ah-top h1 { font-size: 2.125rem; }
+  .k-theme .areahome .ah-top__lead { margin-block-start: 1rem; font-size: 1.0625rem; }
+  .k-theme .areahome .ah-top__act { gap: .25rem 1.5rem; margin-block-start: 1.25rem; }
+  .k-theme .ah-top__act .sm-btn { inline-size: 100%; }
+}
+/* what should be possible: lines, not boxes, because the boxes on black further down are links and these are not */
+.ah-should { background: var(--sm-black); color: #fff; }
+.k-theme .areahome .ah-should h2 { max-inline-size: 30ch; color: #fff; }
+.k-theme .ah-should ul { list-style: none; display: grid; margin: clamp(1.5rem, 3.5vw, 2.75rem) 0 0; padding: 0; }
+.k-theme .ah-should li { display: flex; align-items: center; gap: 1rem; margin: 0; padding-block: 1rem; border-block-start: 2px solid rgb(255 255 255 / .3); color: #fff; font-size: 1.25rem; font-weight: 800; line-height: 1.2; letter-spacing: -.02em; }
+.ah-should li svg { flex: none; }
+.k-theme .areahome .ah-should__checked { margin-block-start: clamp(2rem, 5.5vw, 4rem); color: var(--sm-green); font-size: clamp(2rem, 4.4vw, 3.5rem); font-weight: 900; line-height: 1.08; letter-spacing: -.03em; text-wrap: balance; }
+@media (min-width: 640px) {
+  .k-theme .ah-should ul { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
+  .k-theme .ah-should li { flex-direction: column; align-items: flex-start; gap: 1.25rem; padding-block: 1.5rem 0; font-size: 1.625rem; }
+}
+@media (min-width: 1000px) { .k-theme .ah-should ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---------- 2. your place ---------- */
+.ah-where { background: var(--sm-sky); }
+.ah-where h2 { scroll-margin-block-start: 8rem; }
+.ah-places { display: grid; gap: 2rem; margin-block-start: 2rem; align-items: center; }
+.k-theme .ah-map { margin: 0; }
+.ah-map svg { display: block; inline-size: 100%; block-size: auto; }
+.ah-map__rest { fill: #b9cdea; }
+.ah-map__place { fill: #fff; stroke: var(--sm-sky); stroke-width: 6; stroke-linejoin: round; transition: fill .15s; }
+.ah-map__place.is-unchecked { fill: #d9dbe2; }
+.ah-map a { cursor: pointer; }
+.ah-map a.is-near .ah-map__place { fill: var(--sm-green); }
+.ah-map text { fill: var(--sm-black); font-size: 25px; font-weight: 800; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.ah-map a text { pointer-events: auto; }
+.k-theme .ah-map figcaption { margin-block-start: .5rem; font-size: .8125rem; color: var(--k-ink-soft); }
+.k-theme .ah-names { list-style: none; margin: 0; padding: 0; }
+.k-theme .ah-names li { margin: 0; border-block-end: 2px solid var(--sm-black); }
+.k-theme .ah-names a { display: flex; justify-content: space-between; align-items: center; gap: .5rem; min-block-size: 48px; padding: .3rem .5rem; color: var(--sm-black); font-size: 1.25rem; font-weight: 800; letter-spacing: -.015em; line-height: 1.2; text-decoration: none; }
+.k-theme .ah-names a.is-near { background: var(--sm-green); }
+@media (max-width: 699px) {
+  /* on a phone the names cannot be read on the map, so the list alone is shown */
+  .k-theme .ah-map { display: none; }
+  .k-theme .ah-names { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1rem; }
+  .k-theme .ah-names a { min-block-size: 56px; padding-inline: 0; font-size: 1.0625rem; }
+}
+@media (min-width: 1000px) { .ah-places--map { grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 4rem; } }
+
+/* ---------- 3. findings as cards ---------- */
+.ah-black { background: var(--sm-black); color: #fff; }
+.k-theme .ah-black :is(h2, h3) { color: #fff; }
+/* findings told in one line: the whole card is the link */
+.k-theme .ah-hooks { list-style: none; display: grid; gap: 1.25rem; margin: clamp(1.75rem, 4vw, 3rem) 0 0; padding: 0; }
+.k-theme .areahome .hook { position: relative; display: flex; flex-direction: column; margin: 0; padding: clamp(1.5rem, 2.4vw, 2rem); border-radius: var(--k-radius-lg); background: var(--sm-green); color: var(--sm-black); }
+/* four colours in turn: no card has a neighbour of its own colour, in one, two or three columns */
+.k-theme .areahome .hook:nth-child(4n + 2) { background: #fff; }
+.k-theme .areahome .hook:nth-child(4n + 3) { background: var(--sm-blue); color: #fff; }
+.k-theme .areahome .hook:nth-child(4n) { background: var(--sm-sky); }
+.k-theme .areahome .hook p { margin: 0; color: inherit; font-size: 1.0625rem; line-height: 1.5; }
+.k-theme .areahome .hook .hook__place { font-size: .9375rem; font-weight: 700; }
+.k-theme .areahome .hook h3 { margin: .75rem 0 1rem; color: inherit; font-size: clamp(1.75rem, 2.9vw, 2.375rem); font-weight: 900; line-height: 1.08; letter-spacing: -.03em; text-wrap: balance; }
+.k-theme .areahome .hook h3 a { color: inherit; text-decoration: none; }
+.hook h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--k-radius-lg); }
+.k-theme .areahome .hook h3 a:focus-visible { outline: none; }
+.k-theme .areahome .hook h3 a:focus-visible::after { outline: 3px solid #fff; outline-offset: 4px; }
+.k-theme .areahome .hook .hook__source { margin-block-start: .75rem; font-size: .8125rem; }
+.k-theme .areahome .hook .hook__go { margin-block-start: auto; padding-block-start: 1.5rem; font-weight: 800; }
+@media (hover: hover) { .hook:hover .hook__go { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } }
+@media (min-width: 640px) { .k-theme .ah-hooks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) {
+  .k-theme .ah-hooks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .k-theme .ah-hooks .hook--wide { grid-column: span 2; }
+  .k-theme .areahome .hook--wide h3 { font-size: clamp(2.5rem, 4.6vw, 3.75rem); line-height: 1.02; }
+  .k-theme .areahome .hook--wide p:not([class]) { max-inline-size: 38rem; font-size: 1.1875rem; }
+}
+
+/* ---------- 4. ask for what is missing ---------- */
+.ah-ask { background: var(--sm-green); color: var(--sm-black); }
+.k-theme .areahome .ah-ask h2 { max-inline-size: 30ch; }
+.ask { margin-block-start: clamp(1.75rem, 4vw, 3rem); }
+.k-theme .areahome .ask__line { max-inline-size: 60rem; font-size: clamp(1.5rem, 3.4vw, 2.5rem); font-weight: 800; line-height: 1.7; letter-spacing: -.025em; }
+/* the large word is drawn by .ask__word; the field over it has normal letters, because the browser gives the open list the letters of the field */
+.ask__pick { position: relative; display: inline-grid; max-inline-size: 100%; min-block-size: 1.45em; align-items: center; vertical-align: middle; padding: 0 1.5em 0 .35em; border-block-end: 4px solid var(--sm-black); border-radius: 8px 8px 0 0; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230d0e12' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right .35em center / .8em; line-height: 1.4; }
+.ask__word { grid-area: 1 / 1; min-inline-size: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; visibility: hidden; }
+.ask__word[data-on] { visibility: visible; }
+.k-theme .ask__line select { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; margin: 0; padding: 0 .75rem; border: 0; border-radius: inherit; background: transparent; color: transparent; font-family: inherit; font-size: 1.0625rem; font-weight: 500; line-height: 1.4; letter-spacing: normal; cursor: pointer; appearance: none; }
+.k-theme .ask__line option { background: #fff; color: var(--sm-black); }
+@media (forced-colors: active) { .ask__word[data-on] { visibility: hidden; } }
+.k-theme .areahome .ask__go { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.5rem; margin-block-start: 1.75rem; }
+.ask__go .sm-btn { min-block-size: 56px; padding-inline: 1.75rem; font-size: 1.125rem; }
+@media (hover: hover) { .k-theme .ask__go .sm-btn:hover { background: var(--sm-black); color: #fff; } }
+@media (max-width: 699px) { .ask__pick { display: grid; min-block-size: 56px; margin-block: .25rem .5rem; padding-inline-start: .75rem; font-size: 1.0625rem; letter-spacing: -.01em; } .ask__go .sm-btn { inline-size: 100%; } }
+
+/* ---------- 5. who else it is for ---------- */
+.ah-who__grid { display: grid; gap: 2rem; margin-block-start: clamp(1.5rem, 4vw, 3rem); }
+.ah-who__grid > div { padding-block-start: 1rem; border-block-start: 4px solid var(--sm-black); }
+.k-theme .areahome .ah-who h3 { font-size: 1.5rem; line-height: 1.2; }
+.k-theme .areahome .ah-who__grid p { margin-block-start: .75rem; }
+.k-theme .ah-who a { display: inline-flex; align-items: center; gap: .35rem; min-block-size: 44px; color: var(--sm-blue-dark); font-weight: 700; overflow-wrap: anywhere; }
+@media (min-width: 900px) { .ah-who__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3rem; } }
+
+/* ---------- focus and stillness ---------- */
+.k-theme .areahome .ah-top :is(button, a):focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.k-theme .areahome :is(.ah-names a, .ask select, .ask a, .ah-who a):focus-visible { outline: 3px solid var(--sm-black); outline-offset: 2px; }
+/* the note on who read the findings, under the lead */
+.ah-where .source { margin-top: 0.75rem; }

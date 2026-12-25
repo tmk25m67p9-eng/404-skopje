@@ -1,0 +1,129 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      13
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      13
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "problem",
+    "findings": [
+      12
+    ]
+  },
+  "news-figures": {
+    "answer": "problem",
+    "findings": [
+      29
+    ]
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      30
+    ]
+  },
+  "gazette-readable": {
+    "answer": "problem",
+    "findings": [
+      10
+    ]
+  },
+  "rules-readable": {
+    "answer": "problem",
+    "findings": [
+      11
+    ]
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      31
+    ]
+  },
+  "hearing-notice": {
+    "answer": "unchecked",
+    "note": "No notice of a public hearing was found among the posts of 2026 by title. Dates of the session invitations are inside files that were not opened.",
+    "findings": []
+  },
+  "decisions-announced": {
+    "answer": "unchecked",
+    "note": "The adoption of the 2026 budget has a post of its own (26 Dec 2025). No post on a 2026 revision was found, and whether there was one is not known. The other decisions with a large local effect (plans, fees, schools) were not listed and compared.",
+    "findings": []
+  },
+  "councillor-contact": {
+    "answer": "problem",
+    "findings": [
+      32
+    ]
+  },
+  "reporting-channel": {
+    "answer": "fine",
+    "note": "The integrity page names a person at the municipality and links to the State Commission for Prevention of Corruption.",
+    "date": "2026-12-22"
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      33
+    ],
+    "ratingWhy": "The officer and older reports are published; the newest report and the list are missing."
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      34
+    ]
+  },
+  "ask-answered": {
+    "answer": "na",
+    "note": "No form or page for putting a question to the municipality was found; the only form is for reporting a problem."
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "findings": [],
+    "note": "The minutes of sessions 13 to 16 of 2026 were read and no private person’s data was noticed. The gazettes of 2026 were not opened for this question."
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "The site links to the national electronic system for building permits, which counts as an online service. Nothing was submitted.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "problem",
+    "findings": [
+      35
+    ]
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      36
+    ],
+    "ratingWhy": "The form works without a code or account; only the follow-up is missing."
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      5
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      17
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      37
+    ]
+  }
+}

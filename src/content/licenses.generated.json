@@ -1,0 +1,280 @@
+{
+  "generated": "2026-12-25",
+  "direct": [
+    {
+      "name": "@fontsource/inter",
+      "version": "5.3.0",
+      "license": "OFL-1.1",
+      "repo": "https://github.com/fontsource/font-files",
+      "description": "Self-host the Inter font in a neatly bundled NPM package.",
+      "kind": "ships"
+    },
+    {
+      "name": "@nl-design-system-unstable/voorbeeld-design-tokens",
+      "version": "15.0.0",
+      "license": "EUPL-1.2",
+      "repo": "https://github.com/nl-design-system/themes",
+      "description": "NL Design System design tokens voor Voorbeeld thema",
+      "kind": "ships"
+    },
+    {
+      "name": "@turf/boolean-point-in-polygon",
+      "version": "7.4.0",
+      "license": "MIT",
+      "repo": "https://github.com/Turfjs/turf",
+      "description": "Checks if a point is inside an area, like a city boundary.",
+      "kind": "ships"
+    },
+    {
+      "name": "@utrecht/component-library-css",
+      "version": "9.0.16",
+      "license": "EUPL-1.2",
+      "repo": "https://github.com/nl-design-system/utrecht",
+      "description": "Component library bundle for the Municipality of Utrecht based on the NL Design System architecture",
+      "kind": "ships"
+    },
+    {
+      "name": "leaflet",
+      "version": "1.9.4",
+      "license": "BSD-2-Clause",
+      "repo": "https://github.com/Leaflet/Leaflet",
+      "description": "JavaScript library for mobile-friendly interactive maps",
+      "kind": "ships"
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.78.0",
+      "license": "ISC",
+      "repo": "https://github.com/lucide-icons/lucide",
+      "description": "A Lucide icon library package for React applications.",
+      "kind": "ships"
+    },
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "license": "MIT",
+      "repo": "https://github.com/facebook/react",
+      "description": "React is a JavaScript library for building user interfaces.",
+      "kind": "ships"
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "license": "MIT",
+      "repo": "https://github.com/facebook/react",
+      "description": "React package for working with the DOM.",
+      "kind": "ships"
+    },
+    {
+      "name": "@biomejs/biome",
+      "version": "2.6.11",
+      "license": "MIT OR Apache-2.0",
+      "repo": "https://github.com/biomejs/biome",
+      "description": "Biome is a toolchain for the web: formatter, linter and more",
+      "kind": "build"
+    },
+    {
+      "name": "@types/geojson",
+      "version": "7946.0.16",
+      "license": "MIT",
+      "repo": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+      "description": "TypeScript definitions for geojson",
+      "kind": "build"
+    },
+    {
+      "name": "@types/leaflet",
+      "version": "1.9.22",
+      "license": "MIT",
+      "repo": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+      "description": "TypeScript definitions for leaflet",
+      "kind": "build"
+    },
+    {
+      "name": "@types/react",
+      "version": "18.3.31",
+      "license": "MIT",
+      "repo": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+      "description": "TypeScript definitions for react",
+      "kind": "build"
+    },
+    {
+      "name": "@types/react-dom",
+      "version": "18.3.7",
+      "license": "MIT",
+      "repo": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+      "description": "TypeScript definitions for react-dom",
+      "kind": "build"
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "version": "6.4.0",
+      "license": "MIT",
+      "repo": "https://github.com/vitejs/vite-plugin-react",
+      "description": "The default Vite plugin for React projects",
+      "kind": "build"
+    },
+    {
+      "name": "axe-core",
+      "version": "4.14.1",
+      "license": "MPL-2.0",
+      "repo": "https://github.com/dequelabs/axe-core",
+      "description": "Accessibility engine for automated Web UI testing",
+      "kind": "build"
+    },
+    {
+      "name": "playwright",
+      "version": "1.65.1",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/microsoft/playwright",
+      "description": "A high-level API to automate web browsers",
+      "kind": "build"
+    },
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/microsoft/TypeScript",
+      "description": "TypeScript is a language for application scale JavaScript development",
+      "kind": "build"
+    },
+    {
+      "name": "vite",
+      "version": "8.4.5",
+      "license": "MIT",
+      "repo": "https://github.com/vitejs/vite",
+      "description": "Native-ESM powered web dev build tool",
+      "kind": "build"
+    }
+  ],
+  "shipped": [
+    {
+      "name": "@fontsource/inter",
+      "version": "5.3.0",
+      "license": "OFL-1.1",
+      "repo": "https://github.com/fontsource/font-files",
+      "description": "Self-host the Inter font in a neatly bundled NPM package."
+    },
+    {
+      "name": "@nl-design-system-unstable/voorbeeld-design-tokens",
+      "version": "15.0.0",
+      "license": "EUPL-1.2",
+      "repo": "https://github.com/nl-design-system/themes",
+      "description": "NL Design System design tokens voor Voorbeeld thema"
+    },
+    {
+      "name": "@turf/boolean-point-in-polygon",
+      "version": "7.4.0",
+      "license": "MIT",
+      "repo": "https://github.com/Turfjs/turf",
+      "description": "Checks if a point is inside an area, like a city boundary."
+    },
+    {
+      "name": "@turf/invariant",
+      "version": "7.4.0",
+      "license": "MIT",
+      "repo": "https://github.com/Turfjs/turf",
+      "description": "Lightweight utility for input validation and data extraction in Turf.js. Ensures GeoJSON inputs are in the correct format and extracts speci"
+    },
+    {
+      "name": "@utrecht/component-library-css",
+      "version": "9.0.16",
+      "license": "EUPL-1.2",
+      "repo": "https://github.com/nl-design-system/utrecht",
+      "description": "Component library bundle for the Municipality of Utrecht based on the NL Design System architecture"
+    },
+    {
+      "name": "leaflet",
+      "version": "1.9.4",
+      "license": "BSD-2-Clause",
+      "repo": "https://github.com/Leaflet/Leaflet",
+      "description": "JavaScript library for mobile-friendly interactive maps"
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.78.0",
+      "license": "ISC",
+      "repo": "https://github.com/lucide-icons/lucide",
+      "description": "A Lucide icon library package for React applications."
+    },
+    {
+      "name": "point-in-polygon-hao",
+      "version": "1.2.4",
+      "license": "MIT",
+      "repo": "https://github.com/rowanwins/point-in-polygon-hao",
+      "description": "A point in polygon based on the paper Optimal Reliable Point-in-Polygon Test and Differential Coding Boolean Operations on Polygons"
+    },
+    {
+      "name": "react",
+      "version": "18.3.1",
+      "license": "MIT",
+      "repo": "https://github.com/facebook/react",
+      "description": "React is a JavaScript library for building user interfaces."
+    },
+    {
+      "name": "react-dom",
+      "version": "18.3.1",
+      "license": "MIT",
+      "repo": "https://github.com/facebook/react",
+      "description": "React package for working with the DOM."
+    },
+    {
+      "name": "robust-predicates",
+      "version": "3.0.3",
+      "license": "Unlicense",
+      "repo": "https://github.com/mourner/robust-predicates",
+      "description": "Fast robust predicates for computational geometry"
+    },
+    {
+      "name": "scheduler",
+      "version": "0.23.2",
+      "license": "MIT",
+      "repo": "https://github.com/facebook/react",
+      "description": "Cooperative scheduler for the browser environment."
+    }
+  ],
+  "shipsCount": 12,
+  "shipsLicences": {
+    "MIT": 6,
+    "EUPL-1.2": 2,
+    "ISC": 1,
+    "BSD-2-Clause": 1,
+    "Unlicense": 1,
+    "OFL-1.1": 1
+  },
+  "allCount": 146,
+  "allLicences": {
+    "EUPL-1.2": 105,
+    "MIT": 27,
+    "Apache-2.0": 4,
+    "MPL-2.0": 2,
+    "ISC": 2,
+    "MIT OR Apache-2.0": 1,
+    "OFL-1.1": 1,
+    "BSD-2-Clause": 1,
+    "Unlicense": 1,
+    "BSD-3-Clause": 1,
+    "0BSD": 1
+  },
+  "review": [
+    {
+      "name": "@biomejs/biome",
+      "version": "2.6.11",
+      "license": "MIT OR Apache-2.0"
+    },
+    {
+      "name": "@fontsource/inter",
+      "version": "5.3.0",
+      "license": "OFL-1.1"
+    },
+    {
+      "name": "axe-core",
+      "version": "4.14.1",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "lightningcss",
+      "version": "1.33.0",
+      "license": "MPL-2.0"
+    }
+  ]
+}

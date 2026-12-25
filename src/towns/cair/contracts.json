@@ -1,0 +1,2649 @@
+{
+ "body": "Општина Чаир",
+ "source": "https://e-nabavki.gov.mk/PublicAccess/home.aspx#/contracts/0",
+ "fetched": "2026-12-22",
+ "terminatedChecked": "2026-12-24",
+ "note": "Contract value as shown by the portal, in denars; VAT treatment not checked. Category is assigned by keywords in the subject and may be wrong.",
+ "contracts": [
+  {
+   "n": "19993/2026",
+   "date": "2026-12-11",
+   "subject": "Mjete për mirëmbajtjen e pishinës së mbyllur/ Средства за одржување на затворен базен",
+   "supplier": "промет и услуги ФОБАС КОМПАНИ Скопје",
+   "reg": "6192564",
+   "estimated": 649000,
+   "value": 234525,
+   "category": "other"
+  },
+  {
+   "n": "18346/2026",
+   "date": "2026-12-11",
+   "subject": "Përpilimin e planit të detajuar urbanistik PJESA 1: “Hartimi i Planit të Detajuar Urbanistik për SSI 03 blloku 09, Komuna e Çairit” dhe PJESA 2: “Hartimi i Planit të Detajuar Urbanistik për SSI 03 blloku 10, Komuna e Çairit”/ Изработување на детален урбанистички планови ДЕЛ 1: “Изработување на детален урбанистички план за ССИ 03 блок 09, Општина Чаир „  и  ДЕЛ 2: “Изработување на детален урбанистички план за ССИ 03 блок 10, Општина Чаир „",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 3487302.38,
+   "value": 2253323.28,
+   "category": "design"
+  },
+  {
+   "n": "18346/2026",
+   "date": "2026-12-11",
+   "subject": "Përpilimin e planit të detajuar urbanistik PJESA 1: “Hartimi i Planit të Detajuar Urbanistik për SSI 03 blloku 09, Komuna e Çairit” dhe PJESA 2: “Hartimi i Planit të Detajuar Urbanistik për SSI 03 blloku 10, Komuna e Çairit”/ Изработување на детален урбанистички планови ДЕЛ 1: “Изработување на детален урбанистички план за ССИ 03 блок 09, Општина Чаир „  и  ДЕЛ 2: “Изработување на детален урбанистички план за ССИ 03 блок 10, Општина Чаир „",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 3487302.38,
+   "value": 1233979.1,
+   "category": "design"
+  },
+  {
+   "n": "20033/2026",
+   "date": "2026-12-09",
+   "subject": "Mirëmbajtja e fontanave në territorin e Komunës së Çairit  / Одржување на фонтани за потребите на  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 1802353.24,
+   "value": 832903,
+   "category": "public-space"
+  },
+  {
+   "n": "20033/2026",
+   "date": "2026-12-09",
+   "subject": "Mirëmbajtja e fontanave në territorin e Komunës së Çairit  / Одржување на фонтани за потребите на  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 1802353.24,
+   "value": 969450.24,
+   "category": "public-space"
+  },
+  {
+   "n": "19793/2026",
+   "date": "2026-12-04",
+   "subject": "Zbukurim dhe dekorim të territorit të Komunës së Çairit për pritje të Vitit të ri  / 2027 Украсување и декорирање на територијата на Општина Чаир по повод пречекот на Новата 2027година",
+   "supplier": "производство, трговија и услуги ЛИНК МЕДИА ПЛУС увоз-извоз Скопје",
+   "reg": "6037801",
+   "estimated": 1829000,
+   "value": 1642560,
+   "category": "events"
+  },
+  {
+   "n": "19124/2026",
+   "date": "2026-11-30",
+   "subject": "Поправка, санација и замена на врати и прозорци во ООУ „7 Марси“ во Општина Чаир / Riparimi, sanimi dhe zëvendësimi i dyerve dhe dritareve në SHFK „7 Marsi“, në Komunën e Çairit",
+   "supplier": "производство, трговија и услуги АРИФИ ГРОУП ГМБХ увоз-извоз Куманово",
+   "reg": "7708351",
+   "estimated": 2006000,
+   "value": 1649258.62,
+   "category": "buildings"
+  },
+  {
+   "n": "20237/2026",
+   "date": "2026-11-25",
+   "subject": "Organizimin e manifestimit – 20 vjet trashëgimi kulturore dhe arsimore/Организирање на настан 20 години културно и образовно наследство",
+   "supplier": "транспорт, туризам, изнајмување, трговија и услуги ДЕЛФИНА-ТУРС увоз-извоз Скопје",
+   "reg": "5649412",
+   "estimated": 708000,
+   "value": 708000,
+   "category": "events"
+  },
+  {
+   "n": "18491/2026",
+   "date": "2026-11-19",
+   "subject": "Kryerja e mbikëqyrjes profesionale për Rikonstruimi i rrugës “Remzi Hoxha (Çairska)- Komuna e Çairit” nga pika км 0+120,00 до км 0+371,00  /  Вршење на стручен надзор за Реконструкција на улица “Ремзи Хоџа (Чаирска)“ – Општина Чаир“од стационажа км 0+120,00 до км 0+371,00",
+   "supplier": "Завод за испитување на материјали и развој на нови технологии СКОПЈЕ АД Скопје",
+   "reg": "4067258",
+   "estimated": 177000,
+   "value": 15930,
+   "category": "roads"
+  },
+  {
+   "n": "18492/2026",
+   "date": "2026-11-19",
+   "subject": "Kryerja e mbikëqyrjes profesionale për Rikonstruimi i rrugës Petre Georgiev” Komuna e Çairit / Вршење на стручен надзор за Реконструкција на улица “Петре Георгиев“ – Општина Чаир",
+   "supplier": "градежништво и услуги УРБАН СТИЛ ИНЖЕНЕРИНГ Скопје",
+   "reg": "6038174",
+   "estimated": 295000,
+   "value": 12744,
+   "category": "roads"
+  },
+  {
+   "n": "18490/2026",
+   "date": "2026-11-19",
+   "subject": "Kryerja e mbikëqyrjes profesionale për Rikonstruimi i rrugës “Azem Hajdari”- Komuna e Çairit /  Вршење на стручен надзор за Реконструкција на улица “Азем Хајдари“ – Општина Чаир",
+   "supplier": "градежништво и услуги УРБАН СТИЛ ИНЖЕНЕРИНГ Скопје",
+   "reg": "6038174",
+   "estimated": 118000,
+   "value": 23364,
+   "category": "roads"
+  },
+  {
+   "n": "18493/2026",
+   "date": "2026-11-19",
+   "subject": "Kryerja e mbikëqyrjes profesionale për Rikonstruimi i rrugës “Ferid Zairi”- Komuna e Çairit / /  Вршење на стручен надзор за Реконструкција на улица “Ферид Заири“ – Општина Чаир",
+   "supplier": "градежништво и услуги УРБАН СТИЛ ИНЖЕНЕРИНГ Скопје",
+   "reg": "6038174",
+   "estimated": 236000,
+   "value": 1274.4,
+   "category": "roads"
+  },
+  {
+   "n": "18015/2026",
+   "date": "2026-11-16",
+   "subject": "Rikonstruimi i rrugës Petre Georgiev” Komuna e Çairit / Реконструкција на улица “Петре Георгиев“ – Општина Чаир",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 11787833.02,
+   "value": 11772364.4,
+   "category": "roads"
+  },
+  {
+   "n": "18003/2026",
+   "date": "2026-11-16",
+   "subject": "Rikonstruimi i rrugës “Azem Hajdari”- Komuna e Çairit / Реконструкција на улица “Азем Хајдари“ – Општина Чаир",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 5521755.72,
+   "value": 5507654.72,
+   "category": "roads"
+  },
+  {
+   "n": "18151/2026",
+   "date": "2026-11-16",
+   "subject": "Rikonstruimi i rrugës “Ferid Zairi”- Komuna e Çairit/ Реконструкција на улица “Ферид Заири“ – Општина Чаир",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 13314286.92,
+   "value": 13309109.08,
+   "category": "roads"
+  },
+  {
+   "n": "18036/2026",
+   "date": "2026-11-16",
+   "subject": "Rikonstruimi i rrugës “Remzi Hoxha (Çairska)- Komuna e Çairit” nga pika км 0+120,00 до км 0+371,00  / Реконструкција на улица “Ремзи Хоџа (Чаирска)“ – Општина Чаир“од стационажа км 0+120,00 до км 0+371,00",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 7357930.12,
+   "value": 7348933.8,
+   "category": "roads"
+  },
+  {
+   "n": "17838/2026",
+   "date": "2026-11-11",
+   "subject": "Përgatitje teknike për shënimin e manifestimeve (vendosje të binave, zërimit, ndriçimit e tjerë) Техничка припрема за одбележување на манифестации (поставување бини, озвучување, осветлување и друго)",
+   "supplier": "организирање, културно и забавни активности СПЕКТАКЛУМ Скопје",
+   "reg": "6639593",
+   "estimated": 3540000,
+   "value": 3540000,
+   "category": "events"
+  },
+  {
+   "n": "18171/2026",
+   "date": "2026-11-09",
+   "subject": "Certifikimi i Sistemit të Menaxhimit të Cilësisë në Komunën e Çairit sipas kërkesave të standardit ISO 9001:2015 / Сертификација на Системот за менаџмент со квалитет во Општина Чаир согласно барањата на Стандардот ISO 9001:2015",
+   "supplier": "услуги ИНТЕРЦЕРТ Скопје",
+   "reg": "6427251",
+   "estimated": 708000,
+   "value": 330400,
+   "category": "other"
+  },
+  {
+   "n": "18171/2026",
+   "date": "2026-11-09",
+   "subject": "Certifikimi i Sistemit të Menaxhimit të Cilësisë në Komunën e Çairit sipas kërkesave të standardit ISO 9001:2015 / Сертификација на Системот за менаџмент со квалитет во Општина Чаир согласно барањата на Стандардот ISO 9001:2015",
+   "supplier": "контрола на квалитет и квантитет на стоки и консалтинг МАККОНТРОЛ Скопје",
+   "reg": "5184100",
+   "estimated": 708000,
+   "value": 198240,
+   "category": "other"
+  },
+  {
+   "n": "16888/2026",
+   "date": "2026-10-22",
+   "subject": "shërbimeve të internetit për nevojat e Komunës së Çairit – Shkup интернет услуги за  потребите на Општина ЧАИР – Скопје",
+   "supplier": "телекомуникации,трговија и услуги ГОУ НЕТ Скопје",
+   "reg": "7096607",
+   "estimated": 708000,
+   "value": 237180,
+   "category": "it"
+  },
+  {
+   "n": "16315/2026",
+   "date": "2026-10-19",
+   "subject": "Riparim dhe servisim i kondicionerëve   / Поправка и сервисирање на клима уреди",
+   "supplier": "услуги и трговија АДИ-ИМПЕКС ИНЖЕНЕРИНГ Скопје",
+   "reg": "7042345",
+   "estimated": 660800,
+   "value": 486868,
+   "category": "fleet"
+  },
+  {
+   "n": "16916/2026",
+   "date": "2026-10-15",
+   "subject": "Servisim dhe mirëmbajtje e IT pajisjeve (kompjuterëve dhe e aparateve fotokopjuese) / Сервисирање и одржување на ИТ опрема (компјутери и фотокопирни апарати)",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 354000,
+   "value": 236000,
+   "category": "it"
+  },
+  {
+   "n": "16182/2026",
+   "date": "2026-10-15",
+   "subject": "Vendosje të pengesave për ngadalësimin e komunikacionit   / Поставување на пречка за забавување на сообраќајот",
+   "supplier": "трговија и услуги во сообраќајот ВИА СИГНАЛ Скопје",
+   "reg": "6006183",
+   "estimated": 354000,
+   "value": 212400,
+   "category": "roads"
+  },
+  {
+   "n": "14654/2026",
+   "date": "2026-10-14",
+   "subject": "Vendosjen e ashensorëve të rinj në objektet banesore kolektive në territorin e Komunës së Çairit / Поставување на нови лифтови во колективни станбени објекти на територијата на Општина Чаир",
+   "supplier": "градежништво, трговија, транспорт и други услуги БАЛКАН ЕЛЕВАТОР СОЛУТИОН увоз-извоз Скопје",
+   "reg": "7574231",
+   "estimated": 6828837,
+   "value": 6828837,
+   "category": "buildings"
+  },
+  {
+   "n": "13931/2026",
+   "date": "2026-10-14",
+   "subject": "Rikonstruimi dhe asfaltimi i rrugës Avram Pisevski (faza e parë)/ Реконструкција и асфалтирање на улица Аврам Писевски (прва фаза)",
+   "supplier": "градежништво, трговија и услуги ГАМА ГРАДБА Скопје",
+   "reg": "6182135",
+   "estimated": 6254000,
+   "value": 4737166.64,
+   "category": "roads"
+  },
+  {
+   "n": "13671/2026",
+   "date": "2026-09-16",
+   "subject": "Ndërtimi i ndriçimit të ri rrugor   Изградба на ново улично осветлување",
+   "supplier": "градежно занаетчиски работи,трговија и услуги ДИГИТАЛ EЛ с. Градошорци, Василево",
+   "reg": "4373120",
+   "estimated": 4044863,
+   "value": 4044863,
+   "category": "lighting"
+  },
+  {
+   "n": "13684/2026",
+   "date": "2026-09-16",
+   "subject": "Shpallja e shpalljeve, konkurseve, njoftimeve dhe të ngjashme në gazetat publike botuese – gazetat ditore, në maqedonisht dhe në shqip / Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "издавање и маркетинг ВЕЧЕР ПРЕС Скопје",
+   "reg": "5850797",
+   "estimated": 590000,
+   "value": 236000,
+   "category": "services"
+  },
+  {
+   "n": "13684/2026",
+   "date": "2026-09-16",
+   "subject": "Shpallja e shpalljeve, konkurseve, njoftimeve dhe të ngjashme në gazetat publike botuese – gazetat ditore, në maqedonisht dhe në shqip / Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "трговија,издаваштво и консалтинг АТВ МЕДИА КОМПАНИ увоз-извоз Скопје",
+   "reg": "6054528",
+   "estimated": 590000,
+   "value": 354000,
+   "category": "services"
+  },
+  {
+   "n": "13686/2026",
+   "date": "2026-09-16",
+   "subject": "Mirëmbajtja e shtyllave hidraulike / Одржување на хидраулични столбови",
+   "supplier": "производство трговија и услуги БЕНТЕН-ПАН увоз-извоз Скопје",
+   "reg": "5967520",
+   "estimated": 3540000,
+   "value": 3361053,
+   "category": "roads"
+  },
+  {
+   "n": "13075/2026",
+   "date": "2026-09-15",
+   "subject": "Shërbime nga agjencitë private për punësime të përkohshme  / Услуги од приватна агенција за привремени вработувања",
+   "supplier": "Приватна агенција за вработување МОТИВИ Скопје",
+   "reg": "6429971",
+   "estimated": 14750000,
+   "value": 14750000,
+   "category": "admin"
+  },
+  {
+   "n": "12043/2026",
+   "date": "2026-08-12",
+   "subject": "Furnizim të Inventar i imët  / Набавка на Ситен инвентар",
+   "supplier": "трговија и услуги ВЕЃО КОМЕРЦ експорт-импорт Новица и Добре Скопје",
+   "reg": "5156360",
+   "estimated": 236000,
+   "value": 203968.9,
+   "category": "supplies"
+  },
+  {
+   "n": "11390/2026",
+   "date": "2026-08-12",
+   "subject": "Përpilimin e planit të detajuar urbanistik për SSI 10 blloku 5, Komuna e Çairit / Изработување на детален урбанистички план за ССИ 10 блок 5, Општина Чаир",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 607271.57,
+   "value": 607271.57,
+   "category": "design"
+  },
+  {
+   "n": "11380/2026",
+   "date": "2026-07-29",
+   "subject": "Punë ndërtimore për realizim i rrjetit të ujësjellësit dhe kanalizimit fekale në territorin e Komunës së Çairit  Градежни работи за изведување на водоводна мрежа и фекална канализација на територијата на Општина Чаир",
+   "supplier": "градежништво, производство, трговија и услуги АТЕА ФЕМИЛИ Зелениково",
+   "reg": "7364962",
+   "estimated": 14160000,
+   "value": 13535780,
+   "category": "water"
+  },
+  {
+   "n": "11088/2026",
+   "date": "2026-07-20",
+   "subject": "Furnizim, transport dhe montim i ulëseve në park / Набавка транспорт и монтажа на парковски клупи",
+   "supplier": "производство, трговија и услуги ЉАМА ГРОУП Визбегово Скопје",
+   "reg": "7416814",
+   "estimated": 1298000,
+   "value": 1064360,
+   "category": "public-space"
+  },
+  {
+   "n": "10430/2026",
+   "date": "2026-07-16",
+   "subject": "Proekt bazë për rrjet të ujësjellsit në një pjesë të rr. Mentaz Alaibegu   / Основен проект за водоводна мрежа на дел од улица Ментаз Алаибегу",
+   "supplier": "проектирање,градежништво,трговија и услуги СТРУКТУРЕ експорт-импорт Тетово",
+   "reg": "6476660",
+   "estimated": 1200000,
+   "value": 1085600,
+   "category": "water"
+  },
+  {
+   "n": "10830/2026",
+   "date": "2026-07-14",
+   "subject": "Rregullim i sipërfaqeve të gjelbra, revitalizimi i atyre ekzistuese  /  Уредување на зелени површини ревитализација на постојните",
+   "supplier": "производство трговија и услуги АДМ-АЛ Патишка река Сопиште",
+   "reg": "7764154",
+   "estimated": 7080000,
+   "value": 6973800,
+   "category": "public-space"
+  },
+  {
+   "n": "11214/2026",
+   "date": "2026-07-14",
+   "subject": "Rikonstruimi i skenës ekzistuese dhe tribunave  në kuadër të Parkut të Çairit Реконструкција на постојна бина и трибини во рамки на парк-Чаир",
+   "supplier": "Производно услужно трговско друштво ДИЉО КОМЕРЦ увоз-извоз Кондово Скопје",
+   "reg": "5374391",
+   "estimated": 436600,
+   "value": 433178,
+   "category": "public-space"
+  },
+  {
+   "n": "10597/2026",
+   "date": "2026-07-09",
+   "subject": "Furnizim i shërbimeve për kryerjen e transportit të organizuar për nevojat e Komunës së Çairit  / Набавка на услуги за вршење на организиран превоз за потребите на Општина Чаир",
+   "supplier": "превоз и трговија БЕСТ ТРАВЕЛ Скопје",
+   "reg": "6667341",
+   "estimated": 4200000,
+   "value": 4200000,
+   "category": "transport"
+  },
+  {
+   "n": "09569/2026",
+   "date": "2026-06-29",
+   "subject": "Punët ndërtimore për rikonstrumin  e kulmit  Градежни работи за реконструкција на кров",
+   "supplier": "трговија и услуги ФИКС ТЕЦ ТООЛС Скопје",
+   "reg": "7730349",
+   "estimated": 8260000,
+   "value": 6253073.7,
+   "category": "buildings"
+  },
+  {
+   "n": "09569/2026",
+   "date": "2026-06-29",
+   "subject": "Punët ndërtimore për rikonstrumin  e kulmit  Градежни работи за реконструкција на кров",
+   "supplier": "трговија и услуги ФИКС ТЕЦ ТООЛС Скопје",
+   "reg": "7730349",
+   "estimated": 8260000,
+   "value": 1534000,
+   "category": "buildings"
+  },
+  {
+   "n": "09771/2026",
+   "date": "2026-06-23",
+   "subject": "Kryerja e punimeve të ndërtimit dhe tregtisë në ambientet e Komunës së Çairit / Изведување градежно занатски работи во просториите на Општина Чаир",
+   "supplier": "градежништво и трговија АГАМОНТ АГ ИНГ Скопје",
+   "reg": "7061021",
+   "estimated": 1416000,
+   "value": 1408920,
+   "category": "other"
+  },
+  {
+   "n": "09672/2026",
+   "date": "2026-06-18",
+   "subject": "qiramarrje të hapësirës reklamuese dhe materialit reklamues /закуп на рекламен простор и продукција на рекламен материјал",
+   "supplier": "маркетинг услуги И-ПОИНТ МАРКЕТИНГ EL Тетово, Shoqeri per sherbime marketingu I-POINT MARKETING SHPKNJP Tetove",
+   "reg": "7017863",
+   "estimated": 448400,
+   "value": 448400,
+   "category": "supplies"
+  },
+  {
+   "n": "07912/2026",
+   "date": "2026-06-05",
+   "subject": "Kontroll teknik dhe sigurimi i automjeteve motorike të Komunës së Çairit   / Технички преглед и осигурување на моторните возила на Општина Чаир",
+   "supplier": "Национална групација за осигурување АД ОСИГУРИТЕЛНА ПОЛИСА Скопје",
+   "reg": "5983681",
+   "estimated": 131073.22,
+   "value": 91079,
+   "category": "fleet"
+  },
+  {
+   "n": "07912/2026",
+   "date": "2026-06-05",
+   "subject": "Kontroll teknik dhe sigurimi i automjeteve motorike të Komunës së Çairit   / Технички преглед и осигурување на моторните возила на Општина Чаир",
+   "supplier": "одржување и поправка на моторни возила ПАУЕР СПОРТ СИСТЕМ Скопје",
+   "reg": "6202101",
+   "estimated": 131073.22,
+   "value": 14800.02,
+   "category": "fleet"
+  },
+  {
+   "n": "07835/2026",
+   "date": "2026-06-05",
+   "subject": "Furnizimi dhe shtypje të materialit reklamues dhe promotiv  /  Набавка и печатење на рекламен и промотивен материјал",
+   "supplier": "услуги и трговија ЊУ ВЕЈВ МАРКЕТИНГ И КОМУНИКАЦИИ Скопје",
+   "reg": "7340346",
+   "estimated": 3894000,
+   "value": 3892324.4,
+   "category": "supplies"
+  },
+  {
+   "n": "07615/2026",
+   "date": "2026-06-02",
+   "subject": "Arnimi i gropave në rrugë me asfalt  / Крпење Улични дупки со асфалт",
+   "supplier": "градежништво,трговија и услуги БАУЕР БГ Скопје",
+   "reg": "6059376",
+   "estimated": 8850000,
+   "value": 7750240,
+   "category": "roads"
+  },
+  {
+   "n": "07860/2026",
+   "date": "2026-06-01",
+   "subject": "Përpunim të suvenirëve për nevojat e komunës së Çairit  / Изработка на сувенири за потребите на Општина Чаир",
+   "supplier": "Трговско друштво за производство, трговија и услуги СКРИН ПРИНТ експорт-импорт Скопје",
+   "reg": "5104335",
+   "estimated": 236000,
+   "value": 220070,
+   "category": "other"
+  },
+  {
+   "n": "05761/2026",
+   "date": "2026-06-01",
+   "subject": "Përgatitja e plane urbanistike të detajuara për nevojat e Komunës së Çairit Изработување на детални урбанистички планови за потребите на Општина Чаир",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 6982109.38,
+   "value": 1468449.74,
+   "category": "design"
+  },
+  {
+   "n": "05761/2026",
+   "date": "2026-06-01",
+   "subject": "Përgatitja e plane urbanistike të detajuara për nevojat e Komunës së Çairit Изработување на детални урбанистички планови за потребите на Општина Чаир",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 6982109.38,
+   "value": 2571299.06,
+   "category": "design"
+  },
+  {
+   "n": "05761/2026",
+   "date": "2026-06-01",
+   "subject": "Përgatitja e plane urbanistike të detajuara për nevojat e Komunës së Çairit Изработување на детални урбанистички планови за потребите на Општина Чаир",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 6982109.38,
+   "value": 1421162.48,
+   "category": "design"
+  },
+  {
+   "n": "05761/2026",
+   "date": "2026-06-01",
+   "subject": "Përgatitja e plane urbanistike të detajuara për nevojat e Komunës së Çairit Изработување на детални урбанистички планови за потребите на Општина Чаир",
+   "supplier": "производство, трговија и услуги ИВАНОВ ИНЖЕНЕРИНГ Битола",
+   "reg": "5437415",
+   "estimated": 6982109.38,
+   "value": 1521197,
+   "category": "design"
+  },
+  {
+   "n": null,
+   "date": "2026-05-28",
+   "subject": "Организирање на настани за потребите на Општина Чаир",
+   "supplier": "превоз и трговија БЕСТ ТРАВЕЛ Скопје",
+   "reg": "6667341",
+   "estimated": 2360000,
+   "value": 2360000,
+   "category": "other"
+  },
+  {
+   "n": "07639/2026",
+   "date": "2026-05-22",
+   "subject": "vendosja e poçeve kursuese me efikasitetit energjetik në institucionet publike  / Поставување на енергетско ефикасни штедливи светилки во јавни институции",
+   "supplier": "градежништво и трговија АГАМОНТ АГ ИНГ Скопје",
+   "reg": "7061021",
+   "estimated": 288376.66,
+   "value": 283200,
+   "category": "lighting"
+  },
+  {
+   "n": "04597/2026",
+   "date": "2026-05-13",
+   "subject": "Kryerje të shërbimeve gjeodezike për nevojat e Komunës së Çairit /  Вршење на геодетски услуги за потребите на Општина Чаир",
+   "supplier": "Трговско друштво за геодетски работи ГЕО КОМ увоз-извоз Делчево",
+   "reg": "7645023",
+   "estimated": 354000,
+   "value": 354000,
+   "category": "services"
+  },
+  {
+   "n": "04216/2026",
+   "date": "2026-04-30",
+   "subject": "Furnizim i kompjuterëve (personalë dhe portativë) /  Набавка на компјутери (Персонални и преносни)",
+   "supplier": "комуникациски услуги А1 МАКЕДОНИЈА Скопје",
+   "reg": "7068310",
+   "estimated": 2625000,
+   "value": 1644300,
+   "category": "it"
+  },
+  {
+   "n": "04216/2026",
+   "date": "2026-04-30",
+   "subject": "Furnizim i kompjuterëve (personalë dhe portativë) /  Набавка на компјутери (Персонални и преносни)",
+   "supplier": "комуникациски услуги А1 МАКЕДОНИЈА Скопје",
+   "reg": "7068310",
+   "estimated": 2625000,
+   "value": 964320,
+   "category": "it"
+  },
+  {
+   "n": "02668/2026",
+   "date": "2026-04-29",
+   "subject": "Përpilimin e Projektit urbanistik për infrastrukturë për ndërtimin e rrjetit të ujësjellësit, kanalizimit fekal dhe atmosferik dhe projekti bazë për rrjetin e ujësjellësit, kanalizimit fekal dhe atmosferik të rrugëve ekzistuese me krahët e tyre në vendbanimin Serava, Sauk Çeshma 1&2/Изработка на Урбанистички проект за инфраструктура  за изградба на водоводна мрежа, фекална и атмосферска канализација и основен проект за водоводна мрежа, фекална и атмосферска канализација на постоечките улици со нивни краци во месноста Серава, Саук Чешма 1&2",
+   "supplier": "производство, трговија и услуги ПЕОЛЕО Скопје",
+   "reg": "6114903",
+   "estimated": 4484000,
+   "value": 4484000,
+   "category": "water"
+  },
+  {
+   "n": "01273/2026",
+   "date": "2026-04-29",
+   "subject": "Mirëmbajtje të ndriçimit rrugor e cila nuk është përfshirë me PPP në territorin e Komunës së Çairit / Одржување на улично осветлување што не е опфатено со ЈПП на територијата на Општина Чаир",
+   "supplier": "градежни работи, производство, трговија и услуги МИНТ-ИНЖЕНЕРИНГ с Батинци Скопје",
+   "reg": "6032397",
+   "estimated": 12980000,
+   "value": 12980000,
+   "category": "lighting"
+  },
+  {
+   "n": "04970/2026",
+   "date": "2026-04-17",
+   "subject": "Çmontim i sipërfaqeve të dyshemeve të vjetruara (tepihëve), furnizim dhe shtruarje e laminatit të ri  /   Демонтажа на дотраена подна површина (теписи), набавка и поставување на нов ламинат",
+   "supplier": "градежништво и услуги ЛСЦ ГРОУП увоз-извоз Куманово",
+   "reg": "7838450",
+   "estimated": 448400,
+   "value": 448105,
+   "category": "supplies"
+  },
+  {
+   "n": null,
+   "date": "2026-04-15",
+   "subject": "Kontrolle sistematike për të punësuarit në Komunën e Çairit dhe të punësuarit në shkollat fillore / Систематски преглед за вработените во Општина Чаир и вработените во основните училишта",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 747200,
+   "value": 747200,
+   "category": "buildings"
+  },
+  {
+   "n": "02307/2026",
+   "date": "2026-03-31",
+   "subject": "Furnizim të tonerëve /  Набавка на тонери",
+   "supplier": "Трговско друштво за промет и услуги БИРОТЕХНИКА-МА експорт-импорт Скопје",
+   "reg": "6097294",
+   "estimated": 82600,
+   "value": 55224,
+   "category": "admin"
+  },
+  {
+   "n": "02776/2026",
+   "date": "2026-03-31",
+   "subject": "Realizimi i deratizimit në territorin e Komunës së Çairit /  Вршење на дератизација на територијата на Општина Чаир",
+   "supplier": "Јавна здравствена установа ЦЕНТАР ЗА ЈАВНО ЗДРАВЈЕ-Скопје",
+   "reg": "4708032",
+   "estimated": 354000,
+   "value": 120000,
+   "category": "environment"
+  },
+  {
+   "n": "02762/2026",
+   "date": "2026-03-30",
+   "subject": "Furnizim të mjeteve higjienike /  Набавка на хигиенски средства",
+   "supplier": "Трговско друштво за производство, трговија и услуги МАКОТЕХНА увоз-извоз Битола",
+   "reg": "5308151",
+   "estimated": 94400,
+   "value": 79001,
+   "category": "admin"
+  },
+  {
+   "n": "24174/2025",
+   "date": "2026-03-25",
+   "subject": "Реконструкција на улица “Лазо Трпевски”",
+   "supplier": "градежништво,трговија и услуги БАУЕР БГ Скопје",
+   "reg": "6059376",
+   "estimated": 41862428.12,
+   "value": 27398394.45,
+   "category": "roads"
+  },
+  {
+   "n": "02729/2026",
+   "date": "2026-03-25",
+   "subject": "Shënim i rrugëve, parkingjeve dhe vendkalimeve për këmbësorë për nevojat e Komunës së Çairit  Обележување на улици паркинзи и пешачки премини за потребите на Општина Чаир",
+   "supplier": "трговија и услуги во сообраќајот ВИА СИГНАЛ Скопје",
+   "reg": "6006183",
+   "estimated": 1498600,
+   "value": 1392518,
+   "category": "roads"
+  },
+  {
+   "n": "02630/2026",
+   "date": "2026-03-25",
+   "subject": "Përpilim i Studimit të trafikut dhe dokumentacionit projektues për rikonstruksion të rr. Cvetan Dimov në Komunën e Çairit në Shkup / Изработка на Сообраќајна студија и проектна документација за реконструкција на ул. Цветан Димов во Општина Чаир во Скопје",
+   "supplier": "трговија и проектантски услуги 24 ИНГ увоз-извоз Битола",
+   "reg": "7113960",
+   "estimated": 2124000,
+   "value": 2124000,
+   "category": "roads"
+  },
+  {
+   "n": "02873/2026",
+   "date": "2026-03-06",
+   "subject": "Furnizim i luleve dhe aranzhime të luleve  /Набавка на цвеќе и цветни аранжмани",
+   "supplier": "производство, трговија и услуги БЛУМЕН ГАРТЕН БГ увоз-извоз с.Арнакија Скопје",
+   "reg": "6373283",
+   "estimated": 338660,
+   "value": 338660,
+   "category": "public-space"
+  },
+  {
+   "n": "24110/2025",
+   "date": "2026-03-04",
+   "subject": "Изработка на проекти за реконструкција на постоечки улици и тротоари и инфраструктурни проекти за подземни инсталации",
+   "supplier": "",
+   "reg": "",
+   "estimated": 9428200,
+   "value": 3540000,
+   "category": "roads"
+  },
+  {
+   "n": "24110/2025",
+   "date": "2026-03-04",
+   "subject": "Изработка на проекти за реконструкција на постоечки улици и тротоари и инфраструктурни проекти за подземни инсталации",
+   "supplier": "",
+   "reg": "",
+   "estimated": 9428200,
+   "value": 590000,
+   "category": "roads"
+  },
+  {
+   "n": "24110/2025",
+   "date": "2026-03-04",
+   "subject": "Изработка на проекти за реконструкција на постоечки улици и тротоари и инфраструктурни проекти за подземни инсталации",
+   "supplier": "",
+   "reg": "",
+   "estimated": 9428200,
+   "value": 1168200,
+   "category": "roads"
+  },
+  {
+   "n": "24110/2025",
+   "date": "2026-03-04",
+   "subject": "Изработка на проекти за реконструкција на постоечки улици и тротоари и инфраструктурни проекти за подземни инсталации",
+   "supplier": "",
+   "reg": "",
+   "estimated": 9428200,
+   "value": 590000,
+   "category": "roads"
+  },
+  {
+   "n": "23358/2025",
+   "date": "2026-03-04",
+   "subject": "Конзервација и рестарвација на калдрма во Стара Скопска Чаршија",
+   "supplier": "градежништво,трговија и услуги ЛЕНДИ ГРУП Скопје",
+   "reg": "6755500",
+   "estimated": 28841812.99,
+   "value": 30822477.8,
+   "category": "buildings"
+  },
+  {
+   "n": "24110/2025",
+   "date": "2026-03-04",
+   "subject": "Изработка на проекти за реконструкција на постоечки улици и тротоари и инфраструктурни проекти за подземни инсталации",
+   "supplier": "",
+   "reg": "",
+   "estimated": 9428200,
+   "value": 3540000,
+   "category": "roads"
+  },
+  {
+   "n": null,
+   "date": "2026-02-09",
+   "subject": "Организирање на настани за потребите на Општина Чаир",
+   "supplier": "превоз и трговија БЕСТ ТРАВЕЛ Скопје",
+   "reg": "6667341",
+   "estimated": 1498600,
+   "value": 1498600,
+   "category": "other"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 1534000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 1003000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 295000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 4720000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 767000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 778800,
+   "category": "lighting"
+  },
+  {
+   "n": "23356/2025",
+   "date": "2026-02-02",
+   "subject": "Пијалоци за потребите на Општина Чаир",
+   "supplier": "ДАУТИ КОМЕРЦ производство, промет и услуги увоз-извоз АД с.Бојане општина Сарај",
+   "reg": "4142144",
+   "estimated": 589429,
+   "value": 588975.95,
+   "category": "admin"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 9440000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 767000,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 849600,
+   "category": "lighting"
+  },
+  {
+   "n": "22092/2025",
+   "date": "2026-02-02",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "23266/2025",
+   "date": "2026-01-30",
+   "subject": "Набавка на нафтени деривати за потребите на Општина Чаир Еуро Дизел БС  (Д – Е V)  и Еуросупер БС.",
+   "supplier": "производство, трговија и услуги ПУЦКО ПЕТРОЛ увоз-извоз Пласница, Пласница",
+   "reg": "5312566",
+   "estimated": 1534000,
+   "value": 1534000,
+   "category": "supplies"
+  },
+  {
+   "n": "21417/2025",
+   "date": "2026-01-28",
+   "subject": "Изградба на училишен затворен спортски базен за ООУ “7 ми Марси”",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 61488722,
+   "value": 61138706.69,
+   "category": "buildings"
+  },
+  {
+   "n": "22348/2025",
+   "date": "2026-01-15",
+   "subject": "Масло за горење – екстра лесно ЕЛ – 1 за потребите на основните училишта и детските градинки на територијата на Општина Чаир за грејната сезона 2025/2026",
+   "supplier": "производство, трговија и услуги ПУЦКО ПЕТРОЛ увоз-извоз Пласница, Пласница",
+   "reg": "5312566",
+   "estimated": 12980000,
+   "value": 12980000,
+   "category": "buildings"
+  },
+  {
+   "n": "22696/2025",
+   "date": "2026-01-14",
+   "subject": "Поставување подземни контејнери со димензии 4.60m x 1.95m x 2.20m",
+   "supplier": "трговија и услуги МАКОТЕРМ Скопје",
+   "reg": "5098823",
+   "estimated": 2124000,
+   "value": 2107412.74,
+   "category": "environment"
+  },
+  {
+   "n": "22647/2025",
+   "date": "2026-01-09",
+   "subject": "Квалитативна и квантитативна контрола на нафтени деривати",
+   "supplier": "контрола на квалитет и квантитет на стоки МАКИНСПЕКТ Скопје",
+   "reg": "4902475",
+   "estimated": 118000,
+   "value": 118000,
+   "category": "services"
+  },
+  {
+   "n": "22484/2025",
+   "date": "2026-01-05",
+   "subject": "Зимско одржување на улиците на територијата на Општина Чаир за зимската сезона 2025/2026",
+   "supplier": "Акционерско друштво за проектирање и изведување градежно-занаетчиски работи ЕНЕРГОМОНТ Скопје",
+   "reg": "4227557",
+   "estimated": 1180000,
+   "value": 1180000,
+   "category": "roads"
+  },
+  {
+   "n": "18726/2025",
+   "date": "2025-12-31",
+   "subject": "Реконструкција на улица “Дижонска-Чаир”",
+   "supplier": "градежништво,трговија и услуги БАУЕР БГ Скопје",
+   "reg": "6059376",
+   "estimated": 8481391.6,
+   "value": 8473375.86,
+   "category": "roads"
+  },
+  {
+   "n": "19807/2025",
+   "date": "2025-12-31",
+   "subject": "Реконструкција на ул. “Петре Георгиев”",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 5476415.4,
+   "value": 5312173.56,
+   "category": "roads"
+  },
+  {
+   "n": "19649/2025",
+   "date": "2025-12-29",
+   "subject": "Реконструкција на водоводна мрежа, фекална и атмосферска мрежа за локалитет на Дуќанџик",
+   "supplier": "градежништво, трговија и услуги ЛУКС ИНЖЕНЕРИНГ 25 Визбегово Скопје",
+   "reg": "7479778",
+   "estimated": 68516580.58,
+   "value": 62647744.63,
+   "category": "water"
+  },
+  {
+   "n": "18731/2025",
+   "date": "2025-12-11",
+   "subject": "Реконструкција на ул. “Фан Ноли” -Чаир",
+   "supplier": "градежништво,трговија и услуги ЛЕНДИ ГРУП Скопје",
+   "reg": "6755500",
+   "estimated": 1004829,
+   "value": 1401901.36,
+   "category": "roads"
+  },
+  {
+   "n": "21395/2025",
+   "date": "2025-12-11",
+   "subject": "Украсување и декорирање на територијата на Општина Чаир по повод пречекот на Новата 2026година",
+   "supplier": "производство, трговија и услуги ЛИНК МЕДИА ПЛУС увоз-извоз Скопје",
+   "reg": "6037801",
+   "estimated": 3540000,
+   "value": 3536460,
+   "category": "events"
+  },
+  {
+   "n": "16927/2025",
+   "date": "2025-12-09",
+   "subject": "Надворешно улично осветлување за населба “Топанско Поле”",
+   "supplier": "производство, промет, градежништво, транспорт и услуги КОП-ИНЖЕНЕРИНГ увоз-извоз Скопје",
+   "reg": "5912300",
+   "estimated": 8288556,
+   "value": 7860522.68,
+   "category": "lighting"
+  },
+  {
+   "n": "17050/2025",
+   "date": "2025-11-21",
+   "subject": "Надворешно улично осветлување на ул.“Архиепископ Доситеј”, “Крсте Асенов”, ул. “Емин Дураку”",
+   "supplier": "превоз,градежништво,трговија и услуги ФАТИ ТРАНС-АГ с.Желино,,Желино",
+   "reg": "6185096",
+   "estimated": 7264121.01,
+   "value": 5900031.67,
+   "category": "lighting"
+  },
+  {
+   "n": "17704/2025",
+   "date": "2025-11-17",
+   "subject": "Реконструкција на водоводна мрежа на улица 210 и краци",
+   "supplier": "Акционерско друштво за проектирање и изведување градежно-занаетчиски работи ЕНЕРГОМОНТ Скопје",
+   "reg": "4227557",
+   "estimated": 2376405.54,
+   "value": 2531783.69,
+   "category": "water"
+  },
+  {
+   "n": "17713/2025",
+   "date": "2025-11-17",
+   "subject": "Набавка на Урбана опрема  на територија на Општина Чаир",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 4130000,
+   "value": 3520412,
+   "category": "public-space"
+  },
+  {
+   "n": "16970/2025",
+   "date": "2025-11-07",
+   "subject": "Водоснабдување на дел од ул. Менделеева,  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 7221600,
+   "value": 5533745.33,
+   "category": "roads"
+  },
+  {
+   "n": "15985/2025",
+   "date": "2025-11-03",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "производство трговија транспорт градежништво и услуги ЛЕВ ГРОУП увоз-извоз Гостивар",
+   "reg": "7331762",
+   "estimated": 342200,
+   "value": 60862.04,
+   "category": "admin"
+  },
+  {
+   "n": "15985/2025",
+   "date": "2025-11-03",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "внатрешна и надворешна трговија ТОЗ-МК Скопје",
+   "reg": "5774969",
+   "estimated": 342200,
+   "value": 9676,
+   "category": "admin"
+  },
+  {
+   "n": "15985/2025",
+   "date": "2025-11-03",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "производство трговија транспорт градежништво и услуги ЛЕВ ГРОУП увоз-извоз Гостивар",
+   "reg": "7331762",
+   "estimated": 342200,
+   "value": 93689.64,
+   "category": "admin"
+  },
+  {
+   "n": "15985/2025",
+   "date": "2025-11-03",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "внатрешна и надворешна трговија ТОЗ-МК Скопје",
+   "reg": "5774969",
+   "estimated": 342200,
+   "value": 16366.6,
+   "category": "admin"
+  },
+  {
+   "n": "15598/2025",
+   "date": "2025-10-17",
+   "subject": "Вршење на стручен надзор за градежни работи",
+   "supplier": "градежништво и услуги УРБАН СТИЛ ИНЖЕНЕРИНГ Скопје",
+   "reg": "6038174",
+   "estimated": 3540000,
+   "value": 3540000,
+   "category": "buildings"
+  },
+  {
+   "n": "16638/2025",
+   "date": "2025-10-16",
+   "subject": "Реконструкција на улици во Тенеќе Маало",
+   "supplier": "производство трговија и услуги ЕСКАВАТОРИ-МК увоз-извоз-Скопје",
+   "reg": "6202799",
+   "estimated": 16755740.4,
+   "value": 17634854.62,
+   "category": "roads"
+  },
+  {
+   "n": "14526/2025",
+   "date": "2025-09-22",
+   "subject": "Реконструкција на улици во “Топанско Поле”",
+   "supplier": "производство трговија и услуги ЕСКАВАТОРИ-МК увоз-извоз-Скопје",
+   "reg": "6202799",
+   "estimated": 39675859.8,
+   "value": 42034252.88,
+   "category": "roads"
+  },
+  {
+   "n": "13605/2025",
+   "date": "2025-09-15",
+   "subject": "Реконструкција на улици во Стар Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 30366887,
+   "value": 28983023.45,
+   "category": "roads"
+  },
+  {
+   "n": "14931/2025",
+   "date": "2025-09-15",
+   "subject": "Реконструкција на улица “Банатска”",
+   "supplier": "производство трговија и услуги ЕСКАВАТОРИ-МК увоз-извоз-Скопје",
+   "reg": "6202799",
+   "estimated": 2702181.12,
+   "value": 3213969,
+   "category": "roads"
+  },
+  {
+   "n": "15370/2025",
+   "date": "2025-09-15",
+   "subject": "Реконструкција на улица “Панче Неделковски”",
+   "supplier": "градежништво,трговија и услуги БАУЕР БГ Скопје",
+   "reg": "6059376",
+   "estimated": 4704900.72,
+   "value": 5171840.88,
+   "category": "roads"
+  },
+  {
+   "n": "14163/2025",
+   "date": "2025-09-15",
+   "subject": "Реконструкција на ул. “Стојна Стевкова”",
+   "supplier": "градежништво,трговија и услуги БАУЕР БГ Скопје",
+   "reg": "6059376",
+   "estimated": 2698979.78,
+   "value": 2522917.88,
+   "category": "roads"
+  },
+  {
+   "n": "12923/2025",
+   "date": "2025-08-29",
+   "subject": "Услуги од приватна агенција за привремени вработувања",
+   "supplier": "Приватна агенција за вработување СПИД,Скопје",
+   "reg": "6177980",
+   "estimated": 17700000,
+   "value": 21240000,
+   "category": "admin"
+  },
+  {
+   "n": "13495/2025",
+   "date": "2025-08-29",
+   "subject": "Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "новинско издавачка дејност, трговија и услуги КОХА ПРОДУЦТИОН Скопје",
+   "reg": "6334067",
+   "estimated": 590000,
+   "value": 354000,
+   "category": "services"
+  },
+  {
+   "n": "13495/2025",
+   "date": "2025-08-29",
+   "subject": "Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "производство, промет и услуги РЕПРО ПРИНТ увоз-извоз Скопје",
+   "reg": "6123163",
+   "estimated": 590000,
+   "value": 236000,
+   "category": "services"
+  },
+  {
+   "n": "13702/2025",
+   "date": "2025-08-26",
+   "subject": "Основен проект за водоводна мрежа на дел од улица Менделеева",
+   "supplier": "геолошки истражувања, проектирање и инженеринг ГЕОС-М Скопје",
+   "reg": "6328849",
+   "estimated": 1500000.66,
+   "value": 1404200,
+   "category": "water"
+  },
+  {
+   "n": "13493/2025",
+   "date": "2025-08-22",
+   "subject": "Пренасочување на фекална канализација од постоечки атмосферски колектор по ул.155, општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 6947902,
+   "value": 6808271.79,
+   "category": "water"
+  },
+  {
+   "n": "13905/2025",
+   "date": "2025-08-22",
+   "subject": "Реконструкција на ул. “Максут Садик”",
+   "supplier": "производство трговија и услуги ЕСКАВАТОРИ-МК увоз-извоз-Скопје",
+   "reg": "6202799",
+   "estimated": 13501794.82,
+   "value": 9973952.9,
+   "category": "roads"
+  },
+  {
+   "n": "13060/2025",
+   "date": "2025-08-22",
+   "subject": "Одржување на фонтани за потребите на  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 2950000,
+   "value": 1180000,
+   "category": "public-space"
+  },
+  {
+   "n": "13060/2025",
+   "date": "2025-08-22",
+   "subject": "Одржување на фонтани за потребите на  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 2950000,
+   "value": 1770000,
+   "category": "public-space"
+  },
+  {
+   "n": "13827/2025",
+   "date": "2025-08-22",
+   "subject": "Реконструкција на ул. 157 заедно со Водоводна мрежа, фекална, атмосферска канализација и улично осветлување, Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 8253146.86,
+   "value": 8044154.57,
+   "category": "water"
+  },
+  {
+   "n": "13392/2025",
+   "date": "2025-08-14",
+   "subject": "Реконструкција на водоводна мрежа по дел од ул. Аврам Писевски, Општина Чаир",
+   "supplier": "Акционерско друштво за проектирање и изведување градежно-занаетчиски работи ЕНЕРГОМОНТ Скопје",
+   "reg": "4227557",
+   "estimated": 4966000,
+   "value": 4185575.23,
+   "category": "water"
+  },
+  {
+   "n": "10088/2025",
+   "date": "2025-08-05",
+   "subject": "Изработка на проектна документација за поставување на системи за греење топлински пумпи во јавните институции (училишта и градинки) во територија на Општина Чаир\"",
+   "supplier": "геолошки истражувања, проектирање и инженеринг ГЕОС-М Скопје",
+   "reg": "6328849",
+   "estimated": 2667234.24,
+   "value": 2240000,
+   "category": "buildings"
+  },
+  {
+   "n": "09069/2025",
+   "date": "2025-07-04",
+   "subject": "Реконструкција на Стадионот Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 21701794.5,
+   "value": 21593966.23,
+   "category": "sport"
+  },
+  {
+   "n": "07728/2025",
+   "date": "2025-06-04",
+   "subject": "Градежни работи за изведување на водоводна мрежа и фекална канализација на територијата на Општина Чаир",
+   "supplier": "превоз,градежништво,трговија и услуги ФАТИ ТРАНС-АГ с.Желино,,Желино",
+   "reg": "6185096",
+   "estimated": 6490000,
+   "value": 6490000,
+   "category": "water"
+  },
+  {
+   "n": "06511/2025",
+   "date": "2025-05-14",
+   "subject": "Крпење Улични дупки со асфалт",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 10620000,
+   "value": 12707450.68,
+   "category": "roads"
+  },
+  {
+   "n": "06627/2025",
+   "date": "2025-05-13",
+   "subject": "Приклучоци на водоводни шахти и реконструкција на фекални и атмосферски канализациони шахти и сливници на територија на Општина Чаир",
+   "supplier": "градежништво, трговија и услуги ЕЛИН-БИЛД КОМПАНИ Скопје",
+   "reg": "6067549",
+   "estimated": 1770000,
+   "value": 2104364.8,
+   "category": "water"
+  },
+  {
+   "n": "06774/2025",
+   "date": "2025-05-13",
+   "subject": "Технички преглед и осигурување на моторните возила на Општина Чаир",
+   "supplier": "Национална групација за осигурување АД ОСИГУРИТЕЛНА ПОЛИСА Скопје",
+   "reg": "5983681",
+   "estimated": 123900,
+   "value": 57716.16,
+   "category": "fleet"
+  },
+  {
+   "n": "06774/2025",
+   "date": "2025-05-13",
+   "subject": "Технички преглед и осигурување на моторните возила на Општина Чаир",
+   "supplier": "одржување и поправка на моторни возила ПАУЕР СПОРТ СИСТЕМ Скопје",
+   "reg": "6202101",
+   "estimated": 123900,
+   "value": 12399.99,
+   "category": "fleet"
+  },
+  {
+   "n": "06831/2025",
+   "date": "2025-05-13",
+   "subject": "Одржување на пешачки патеки и јавни пешачки површини со павер елементи",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 28320000,
+   "value": 28316778.6,
+   "category": "roads"
+  },
+  {
+   "n": "04191/2025",
+   "date": "2025-05-07",
+   "subject": "Одржување на улично осветлување што не е опфатено со ЈПП на територијата на Општина Чаир",
+   "supplier": "градежни работи, производство, трговија и услуги МИНТ-ИНЖЕНЕРИНГ с Батинци Скопје",
+   "reg": "6032397",
+   "estimated": 5900000,
+   "value": 5900000,
+   "category": "lighting"
+  },
+  {
+   "n": "01169/2025",
+   "date": "2025-04-15",
+   "subject": "Реконструкција на водоводен систем и фекална канализација во населба Дижонска Општина Чаир",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 88433315.99,
+   "value": 94616515.84,
+   "category": "water"
+  },
+  {
+   "n": "01160/2025",
+   "date": "2025-04-08",
+   "subject": "Реконструкција на водоводен систем, атмосферска и  фекална канализација  во населба Сахат Кула, Општина Чаир",
+   "supplier": "градежништво, трговија и услуги НУМ КОНСТРАКШН ЛТД Скопје",
+   "reg": "7480954",
+   "estimated": 60664936.99,
+   "value": 66334945.9,
+   "category": "water"
+  },
+  {
+   "n": "04345/2025",
+   "date": "2025-04-07",
+   "subject": "Вршење на дератизација  на територијата на Општина Чаир",
+   "supplier": "трговија и услуги ЗОТОКС Скопје",
+   "reg": "5732603",
+   "estimated": 354000,
+   "value": 339840,
+   "category": "environment"
+  },
+  {
+   "n": "02981/2025",
+   "date": "2025-04-01",
+   "subject": "Урбанистички проект со план за парцелација за градежна парцела Г.П.2.1 на КП 1135/1 КО Чаир, Општина Чаир",
+   "supplier": "ИН-ПУМА Институт за урбанизам, сообраќај и екологија Скопје",
+   "reg": "4237447",
+   "estimated": 538080,
+   "value": 432776.8,
+   "category": "design"
+  },
+  {
+   "n": "02894/2025",
+   "date": "2025-03-24",
+   "subject": "Демонтажа на дотраена подна површина (теписи), набавка и поставување на нов ламинат",
+   "supplier": "проектирање, градежништво, надзор, изведба, трговија, производство и услуги ЛИНЕ & СПАСЕ увоз-извоз Куманово",
+   "reg": "7298196",
+   "estimated": 295000,
+   "value": 291943.8,
+   "category": "supplies"
+  },
+  {
+   "n": "02672/2025",
+   "date": "2025-03-24",
+   "subject": "Набавка на Ситен инвентар",
+   "supplier": "трговија и услуги ВЕЃО КОМЕРЦ експорт-импорт Новица и Добре Скопје",
+   "reg": "5156360",
+   "estimated": 200865.5,
+   "value": 200865.5,
+   "category": "supplies"
+  },
+  {
+   "n": "00905/2025",
+   "date": "2025-03-14",
+   "subject": "Воведување на еднонасочен сообраќајна дел од уличната мрежа во населба Гази Баба, Општина Чаир",
+   "supplier": "трговија и услуги во сообраќајот ВИА СИГНАЛ Скопје",
+   "reg": "6006183",
+   "estimated": 1416000,
+   "value": 816104.52,
+   "category": "roads"
+  },
+  {
+   "n": "01333/2025",
+   "date": "2025-03-10",
+   "subject": "Изработка на Основен проект за  затворен училишен пливачки базен за ОOУ ''7 Марси'', Општина Чаир, Скопје",
+   "supplier": "инженеринг,производство,промет и услуги ВЕЛАРТ увоз-извоз Скопје",
+   "reg": "5911818",
+   "estimated": 679916,
+   "value": 679680,
+   "category": "buildings"
+  },
+  {
+   "n": "02237/2025",
+   "date": "2025-03-10",
+   "subject": "Набавка на хигиенски средства",
+   "supplier": "производство,трговија и услуги РИКИ-ЈУНИОР увоз-извоз Кочани",
+   "reg": "5540232",
+   "estimated": 94400,
+   "value": 63672.8,
+   "category": "admin"
+  },
+  {
+   "n": "22503/2024",
+   "date": "2025-02-07",
+   "subject": "Изградба на ново улично осветлување",
+   "supplier": "превоз,градежништво,трговија и услуги ФАТИ ТРАНС-АГ с.Желино,,Желино",
+   "reg": "6185096",
+   "estimated": 3540000,
+   "value": 2786227.8,
+   "category": "lighting"
+  },
+  {
+   "n": "20976/2024",
+   "date": "2025-02-04",
+   "subject": "Изработка на проектна документација за објекти од високоградба",
+   "supplier": "проектирање,градежништво,трговија и услуги СТРУКТУРЕ експорт-импорт Тетово",
+   "reg": "6476660",
+   "estimated": 7080000,
+   "value": 7080000,
+   "category": "design"
+  },
+  {
+   "n": "02730/2025",
+   "date": "2025-02-04",
+   "subject": "Набавка на тонери",
+   "supplier": "Трговско друштво за промет и услуги БИРОТЕХНИКА-МА експорт-импорт Скопје",
+   "reg": "6097294",
+   "estimated": 70800,
+   "value": 36462,
+   "category": "admin"
+  },
+  {
+   "n": "21207/2024",
+   "date": "2025-01-27",
+   "subject": "Реконструкција на водоводна мрежа, фекална и атмосферка канализација на ул.Ковачка, населба Саук Чешма, Општина Чаир",
+   "supplier": "градежни работи, производство, трговија и услуги МИНТ-ИНЖЕНЕРИНГ с Батинци Скопје",
+   "reg": "6032397",
+   "estimated": 9117282,
+   "value": 10932297.92,
+   "category": "water"
+  },
+  {
+   "n": "21916/2024",
+   "date": "2025-01-23",
+   "subject": "Набавка на телекомуникациски услуги за мобилна и фиксна телефонија",
+   "supplier": "комуникациски услуги А1 МАКЕДОНИЈА Скопје",
+   "reg": "7068310",
+   "estimated": 4720000,
+   "value": 4366000,
+   "category": "services"
+  },
+  {
+   "n": "21916/2024",
+   "date": "2025-01-23",
+   "subject": "Набавка на телекомуникациски услуги за мобилна и фиксна телефонија",
+   "supplier": "комуникациски услуги А1 МАКЕДОНИЈА Скопје",
+   "reg": "7068310",
+   "estimated": 4720000,
+   "value": 354000,
+   "category": "services"
+  },
+  {
+   "n": "20954/2024",
+   "date": "2025-01-22",
+   "subject": "Реконструкција на водоводна мрежа, атмосферска и фекална канализација на ул.Дижонска бр.15 Општина Чаир",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 7802144,
+   "value": 7464509.02,
+   "category": "water"
+  },
+  {
+   "n": "21031/2024",
+   "date": "2025-01-22",
+   "subject": "Реконструкција  на водоводна мрежа, атмосферска и фекална канализација на ул.Дижонска бр.17, Општина Чаир",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 6984637.99,
+   "value": 8051052.68,
+   "category": "water"
+  },
+  {
+   "n": "20782/2024",
+   "date": "2025-01-08",
+   "subject": "Урбанистички проект за инфраструктура за Е2.1 - Згради и комплекси на патниот сообраќај - Катна гаража на дел КП 2054/1, КО Центар-1 Општина Чаир",
+   "supplier": "ИН-ПУМА Институт за урбанизам, сообраќај и екологија Скопје",
+   "reg": "4237447",
+   "estimated": 236000,
+   "value": 200600,
+   "category": "roads"
+  },
+  {
+   "n": "21379/2024",
+   "date": "2025-01-08",
+   "subject": "Храна и пијалоци за потребите на Општина Чаир",
+   "supplier": "ДАУТИ КОМЕРЦ производство, промет и услуги увоз-извоз АД с.Бојане општина Сарај",
+   "reg": "4142144",
+   "estimated": 590000,
+   "value": 542399,
+   "category": "admin"
+  },
+  {
+   "n": "18655/2024",
+   "date": "2025-01-02",
+   "subject": "Масло за горење – екстра лесно ЕЛ – 1 за потребите на основните училишта и детските градинки на територијата на Општина Чаир за грејната сезона 2024/2025",
+   "supplier": "производство, трговија и услуги ПАЦИФИК ПЕТРОЛЕУМ увоз – извоз Скопје",
+   "reg": "7322240",
+   "estimated": 12980000,
+   "value": 12980000,
+   "category": "buildings"
+  },
+  {
+   "n": "19371/2024",
+   "date": "2024-12-20",
+   "subject": "Зимско одржување на улиците на територијата на Општина Чаир за зимската сезона 2024/2025",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 708000,
+   "value": 708000,
+   "category": "roads"
+  },
+  {
+   "n": "20107/2024",
+   "date": "2024-12-17",
+   "subject": "Аранжирање на свежо цвеќе",
+   "supplier": "производство, трговија и услуги БЛУМЕН ГАРТЕН БГ увоз-извоз с.Арнакија Скопје",
+   "reg": "6373283",
+   "estimated": 236000,
+   "value": 233050,
+   "category": "other"
+  },
+  {
+   "n": "18876/2024",
+   "date": "2024-12-13",
+   "subject": "Поставување на сијалици во должина на кабел по техничка спецификација",
+   "supplier": "градежни работи, производство, трговија и услуги МИНТ-ИНЖЕНЕРИНГ с Батинци Скопје",
+   "reg": "6032397",
+   "estimated": 2242000,
+   "value": 2190080,
+   "category": "other"
+  },
+  {
+   "n": "20191/2024",
+   "date": "2024-12-12",
+   "subject": "Украсување и декорирање на територијата на Општина Чаир по повод пречекот на Новата 2025 година",
+   "supplier": "производство, трговија и услуги ЛИНК МЕДИА ПЛУС увоз-извоз Скопје",
+   "reg": "6037801",
+   "estimated": 1180000,
+   "value": 1180000,
+   "category": "events"
+  },
+  {
+   "n": "18872/2024",
+   "date": "2024-12-04",
+   "subject": "Квалитативна и квантитативна контрола на нафтени деривати",
+   "supplier": "контрола на квалитет и квантитет на стоки МАКИНСПЕКТ Скопје",
+   "reg": "4902475",
+   "estimated": 141600,
+   "value": 141600,
+   "category": "services"
+  },
+  {
+   "n": "17939/2024",
+   "date": "2024-12-03",
+   "subject": "Уредување на зелени површини ревитализација на постојните",
+   "supplier": "производство,трговија и услуги РОЗЕН ЦЕНТЕР експорт-импорт с.Стримница,Желино",
+   "reg": "5594782",
+   "estimated": 6018000,
+   "value": 6018000,
+   "category": "public-space"
+  },
+  {
+   "n": "17061/2024",
+   "date": "2024-11-26",
+   "subject": "Набавка на ИТ опрема (компјутери)",
+   "supplier": "производство, услуги и трговија БОКИ-КОМПЈУТЕРИ увоз-извоз Струмица",
+   "reg": "5896690",
+   "estimated": 457000.95,
+   "value": 275667,
+   "category": "it"
+  },
+  {
+   "n": "15645/2024",
+   "date": "2024-11-25",
+   "subject": "Набавка и печатење на рекламен и промотивен материјал",
+   "supplier": "Трговско друштво за производство, трговија и услуги СКРИН ПРИНТ експорт-импорт Скопје",
+   "reg": "5104335",
+   "estimated": 5900000,
+   "value": 5854806,
+   "category": "supplies"
+  },
+  {
+   "n": "17005/2024",
+   "date": "2024-11-13",
+   "subject": "Изградба на водоводна мрежа на ул. „Ќемал Сејфула„",
+   "supplier": "Акционерско друштво за проектирање и изведување градежно-занаетчиски работи ЕНЕРГОМОНТ Скопје",
+   "reg": "4227557",
+   "estimated": 2360000,
+   "value": 2294553.19,
+   "category": "water"
+  },
+  {
+   "n": "11780/2024",
+   "date": "2024-11-08",
+   "subject": "Реконструкција на спортска сала Партизан",
+   "supplier": "Заштитно друштво за трговија производство и услуги ИГНАЦИЈА ФМ увоз-извоз Битола",
+   "reg": "6980678",
+   "estimated": 100160952.34,
+   "value": 100160952.13,
+   "category": "sport"
+  },
+  {
+   "n": "16469/2024",
+   "date": "2024-10-31",
+   "subject": "Изработка на сувенири за потребите на Општина Чаир",
+   "supplier": "Трговско друштво за производство, трговија и услуги СКРИН ПРИНТ експорт-импорт Скопје",
+   "reg": "5104335",
+   "estimated": 236000,
+   "value": 233994,
+   "category": "other"
+  },
+  {
+   "n": "14191/2024",
+   "date": "2024-10-14",
+   "subject": "Градежни работи за изведување на водоводна мрежа и фекална канализација на територијата на Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 5074000,
+   "value": 6081130,
+   "category": "water"
+  },
+  {
+   "n": "14136/2024",
+   "date": "2024-10-07",
+   "subject": "Набавка на нафтени деривати за потребите на Општина Чаир Еуро Дизел БС  (Д – Е V)  и Еуросупер БС.",
+   "supplier": "производство, трговија и услуги ПУЦКО ПЕТРОЛ увоз-извоз Пласница, Пласница",
+   "reg": "5312566",
+   "estimated": 1534000,
+   "value": 1534000,
+   "category": "supplies"
+  },
+  {
+   "n": "14199/2024",
+   "date": "2024-10-01",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 1298000,
+   "value": 295000,
+   "category": "lighting"
+  },
+  {
+   "n": "14199/2024",
+   "date": "2024-10-01",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 1298000,
+   "value": 1003000,
+   "category": "lighting"
+  },
+  {
+   "n": "13018/2024",
+   "date": "2024-09-30",
+   "subject": "Техничка припрема за одбележување на манифестации (поставување бини, озвучување, осветлување и друго)",
+   "supplier": "трговија и услуги КОНФЕРЕНЦИСКИ СОЛУЦИИ Скопје",
+   "reg": "6573185",
+   "estimated": 7670000,
+   "value": 8309156.44,
+   "category": "events"
+  },
+  {
+   "n": "12874/2024",
+   "date": "2024-09-17",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "внатрешна и надворешна трговија ТОЗ-МК Скопје",
+   "reg": "5774969",
+   "estimated": 366791.2,
+   "value": 113280,
+   "category": "admin"
+  },
+  {
+   "n": "12874/2024",
+   "date": "2024-09-17",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "внатрешна и надворешна трговија ТОЗ-МК Скопје",
+   "reg": "5774969",
+   "estimated": 366791.2,
+   "value": 12213,
+   "category": "admin"
+  },
+  {
+   "n": "12874/2024",
+   "date": "2024-09-17",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "внатрешна и надворешна трговија ТОЗ-МК Скопје",
+   "reg": "5774969",
+   "estimated": 366791.2,
+   "value": 83178.2,
+   "category": "admin"
+  },
+  {
+   "n": "12874/2024",
+   "date": "2024-09-17",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "внатрешна и надворешна трговија ТОЗ-МК Скопје",
+   "reg": "5774969",
+   "estimated": 366791.2,
+   "value": 37312.78,
+   "category": "admin"
+  },
+  {
+   "n": "13051/2024",
+   "date": "2024-09-05",
+   "subject": "Вршење на геодетски услуги за потребите на Општина Чаир",
+   "supplier": "производство трговија и услуги АЛФА - ГЕОДЕТ експорт-импорт Скопје",
+   "reg": "6130410",
+   "estimated": 708000,
+   "value": 708000,
+   "category": "services"
+  },
+  {
+   "n": "13082/2024",
+   "date": "2024-09-02",
+   "subject": "Интернет Услуги",
+   "supplier": "комуникациски услуги А1 МАКЕДОНИЈА Скопје",
+   "reg": "7068310",
+   "estimated": 778800,
+   "value": 932200,
+   "category": "it"
+  },
+  {
+   "n": "12939/2024",
+   "date": "2024-08-30",
+   "subject": "Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "производство, промет и услуги РЕПРО ПРИНТ увоз-извоз Скопје",
+   "reg": "6123163",
+   "estimated": 590000,
+   "value": 236000,
+   "category": "services"
+  },
+  {
+   "n": "12939/2024",
+   "date": "2024-08-30",
+   "subject": "Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "новинско издавачка дејност, трговија и услуги КОХА ПРОДУЦТИОН Скопје",
+   "reg": "6334067",
+   "estimated": 590000,
+   "value": 354000,
+   "category": "services"
+  },
+  {
+   "n": "11385/2024",
+   "date": "2024-08-30",
+   "subject": "Услуги од приватна агенција за привремени вработувања",
+   "supplier": "Приватна агенција за вработување СПИД,Скопје",
+   "reg": "6177980",
+   "estimated": 16520000,
+   "value": 16520000,
+   "category": "admin"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 767000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 9440000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 767000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 4720000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 778800,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 1534000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "10031/2024",
+   "date": "2024-08-13",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "производство, трговија и услуги СБП ЕНЕРЏИ ПРОДАКШН Струмица",
+   "reg": "7494408",
+   "estimated": 22278400,
+   "value": 849600,
+   "category": "lighting"
+  },
+  {
+   "n": "11399/2024",
+   "date": "2024-08-07",
+   "subject": "Вршење на стручен надзор за градежни работи",
+   "supplier": "градежништво и услуги УРБАН СТИЛ ИНЖЕНЕРИНГ Скопје",
+   "reg": "6038174",
+   "estimated": 2360000,
+   "value": 2360000,
+   "category": "buildings"
+  },
+  {
+   "n": "10587/2024",
+   "date": "2024-07-30",
+   "subject": "Одржување на фонтани за потребите на  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 1498600,
+   "value": 672600,
+   "category": "public-space"
+  },
+  {
+   "n": "10587/2024",
+   "date": "2024-07-30",
+   "subject": "Одржување на фонтани за потребите на  Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 1498600,
+   "value": 826000,
+   "category": "public-space"
+  },
+  {
+   "n": "10232/2024",
+   "date": "2024-07-18",
+   "subject": "Изработка на проекти за реконструкција на постоечки улици и тротоари и инфраструктурни проекти за подземни инсталации",
+   "supplier": "градежништво,трговија и услуги ЕУРО РОАД ДИЗАЈН ГРУП увоз-извоз Скопје",
+   "reg": "6717918",
+   "estimated": 3009000,
+   "value": 3592481.68,
+   "category": "roads"
+  },
+  {
+   "n": "10141/2024",
+   "date": "2024-07-17",
+   "subject": "Крпење Улични дупки со асфалт",
+   "supplier": "производство, трговија и услуги ЕНЕРГОИНВЕСТ ТРЕЈД Глигор и др. извоз-увоз Скопје",
+   "reg": "5107962",
+   "estimated": 5900000,
+   "value": 7077984.56,
+   "category": "roads"
+  },
+  {
+   "n": "09869/2024",
+   "date": "2024-07-17",
+   "subject": "Изградба на ул. „Архиепископ Доситеј„",
+   "supplier": "производство, градежништво, трговија, транспорт и услуги ФИЛИП ИНЖЕНЕРИНГ увоз-извоз с.Бразда, Чучер-Сандево",
+   "reg": "5885353",
+   "estimated": 1540997.4,
+   "value": 1215187.6,
+   "category": "roads"
+  },
+  {
+   "n": "08502/2024",
+   "date": "2024-07-08",
+   "subject": "Одржување на улично осветлување што не е опфатено со ЈПП на територија на Општина Чаир",
+   "supplier": "превоз,градежништво,трговија и услуги ФАТИ ТРАНС-АГ с.Желино,,Желино",
+   "reg": "6185096",
+   "estimated": 5900000,
+   "value": 5900000,
+   "category": "lighting"
+  },
+  {
+   "n": "08463/2024",
+   "date": "2024-07-01",
+   "subject": "Патролно и физичко обезбедување за потребите на Општина Чаир",
+   "supplier": "активности на истрага и обезбедување АГЕНЦИЈА ШПАТА Скопје",
+   "reg": "5779537",
+   "estimated": 2501600,
+   "value": 2501600,
+   "category": "admin"
+  },
+  {
+   "n": "06282/2024",
+   "date": "2024-05-20",
+   "subject": "Технички преглед и осигурување на моторните возила на Општина Чаир",
+   "supplier": "Национална групација за осигурување АД ОСИГУРИТЕЛНА ПОЛИСА Скопје",
+   "reg": "5983681",
+   "estimated": 121540,
+   "value": 81833,
+   "category": "fleet"
+  },
+  {
+   "n": "06282/2024",
+   "date": "2024-05-20",
+   "subject": "Технички преглед и осигурување на моторните возила на Општина Чаир",
+   "supplier": "одржување и поправка на моторни возила ПАУЕР СПОРТ СИСТЕМ Скопје",
+   "reg": "6202101",
+   "estimated": 121540,
+   "value": 23943.92,
+   "category": "fleet"
+  },
+  {
+   "n": "06954/2024",
+   "date": "2024-05-14",
+   "subject": "Набавка на хигиенски средства",
+   "supplier": "производство,трговија и услуги РИКИ-ЈУНИОР увоз-извоз Кочани",
+   "reg": "5540232",
+   "estimated": 94400,
+   "value": 56569.2,
+   "category": "admin"
+  },
+  {
+   "n": "06416/2024",
+   "date": "2024-05-13",
+   "subject": "Одржување на пешачки патеки и јавни пешачки површини со павер елементи",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 12980000,
+   "value": 12932139.2,
+   "category": "roads"
+  },
+  {
+   "n": "05050/2024",
+   "date": "2024-04-05",
+   "subject": "Набавка на Ситен инвентар",
+   "supplier": "трговија и услуги ВЕЃО КОМЕРЦ експорт-импорт Новица и Добре Скопје",
+   "reg": "5156360",
+   "estimated": 200600,
+   "value": 200600,
+   "category": "supplies"
+  },
+  {
+   "n": "03739/2024",
+   "date": "2024-03-28",
+   "subject": "Вршење на дератизација на територијата на Општина Чаир",
+   "supplier": "трговија и услуги ЗОТОКС Скопје",
+   "reg": "5732603",
+   "estimated": 354000,
+   "value": 339840,
+   "category": "environment"
+  },
+  {
+   "n": "03797/2024",
+   "date": "2024-03-28",
+   "subject": "Набавка на тонери",
+   "supplier": "производство, промет, трговија и услуги ТРИНИКС Скопје",
+   "reg": "6210864",
+   "estimated": 236000,
+   "value": 190688,
+   "category": "admin"
+  },
+  {
+   "n": "23339/2023",
+   "date": "2024-01-31",
+   "subject": "Изградба на ново улично осветлување",
+   "supplier": "градежни работи, производство, трговија и услуги МИНТ-ИНЖЕНЕРИНГ с Батинци Скопје",
+   "reg": "6032397",
+   "estimated": 4000200,
+   "value": 3554502.2,
+   "category": "lighting"
+  },
+  {
+   "n": "19899/2023",
+   "date": "2023-12-29",
+   "subject": "Масло за горење – екстра лесно ЕЛ – 1 за потребите на основните училишта и детските градинки на територијата на Општина Чаир за грејната сезона 2023/2043",
+   "supplier": "производство, трговија и услуги ПУЦКО ПЕТРОЛ увоз-извоз Пласница, Пласница",
+   "reg": "5312566",
+   "estimated": 11800000,
+   "value": 11800000,
+   "category": "buildings"
+  },
+  {
+   "n": "20446/2023",
+   "date": "2023-12-21",
+   "subject": "Зимско одржување на улиците на територијата на Општина Чаир за зимската сезона 2023/2024",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 708000,
+   "value": 708000,
+   "category": "roads"
+  },
+  {
+   "n": "20443/2023",
+   "date": "2023-12-20",
+   "subject": "Аранжирање на свежо цвеќе",
+   "supplier": "производство, трговија и услуги БЛУМЕН ГАРТЕН БГ увоз-извоз с.Арнакија Скопје",
+   "reg": "6373283",
+   "estimated": 177000,
+   "value": 176056,
+   "category": "other"
+  },
+  {
+   "n": "21224/2023",
+   "date": "2023-12-12",
+   "subject": "Украсување и декорирање на територијата на Општина Чаир по повод пречекот на Новата 2024 година",
+   "supplier": "производство, трговија и услуги ЛИНК МЕДИА ПЛУС увоз-извоз Скопје",
+   "reg": "6037801",
+   "estimated": 1180000,
+   "value": 1180000,
+   "category": "events"
+  },
+  {
+   "n": "20448/2023",
+   "date": "2023-12-07",
+   "subject": "Квалитативна и квантитативна контрола на нафтени деривати",
+   "supplier": "контрола на квалитет и квантитет на стоки МАКИНСПЕКТ Скопје",
+   "reg": "4902475",
+   "estimated": 141600,
+   "value": 141600,
+   "category": "services"
+  },
+  {
+   "n": "17502/2023",
+   "date": "2023-12-07",
+   "subject": "Реконструкција на водоводна мрежа, атмосферска и фекална канализација во населба Саат Кула,, (ул. 374)",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 5963720,
+   "value": 5963639.76,
+   "category": "water"
+  },
+  {
+   "n": "19570/2023",
+   "date": "2023-12-06",
+   "subject": "Храна и пијалоци за потребите на Општина Чаир",
+   "supplier": "производство и трговија на големо и мало ЛИБРА 96 увоз-извоз Скопје",
+   "reg": "5124255",
+   "estimated": 552405.2,
+   "value": 552405.2,
+   "category": "admin"
+  },
+  {
+   "n": "14694/2023",
+   "date": "2023-11-28",
+   "subject": "Изградба на училишен затворен базен",
+   "supplier": "градежништво, трговија и услуги ЕАКОМ Тетово",
+   "reg": "6630294",
+   "estimated": 54772402.2,
+   "value": 54772401.7,
+   "category": "other"
+  },
+  {
+   "n": "16809/2023",
+   "date": "2023-11-07",
+   "subject": "Вршење на стручен надзор за градежни работи",
+   "supplier": "градежништво и услуги УРБАН СТИЛ ИНЖЕНЕРИНГ Скопје",
+   "reg": "6038174",
+   "estimated": 1003000,
+   "value": 1203600,
+   "category": "buildings"
+  },
+  {
+   "n": "15121/2023",
+   "date": "2023-10-10",
+   "subject": "Одржување на пешачки патеки и јавни пешачки површини со павер елементи",
+   "supplier": "градежништво,производство,трговија и услуги ЌАНУ-КОМПАНИ увоз-извоз Скопје",
+   "reg": "6087612",
+   "estimated": 12980000,
+   "value": 12963244,
+   "category": "roads"
+  },
+  {
+   "n": "15793/2023",
+   "date": "2023-10-06",
+   "subject": "Изработка на сувенири за потребите на Општина Чаир",
+   "supplier": "услуги и трговија ЊУ ВЕЈВ МАРКЕТИНГ И КОМУНИКАЦИИ Скопје",
+   "reg": "7340346",
+   "estimated": 236000,
+   "value": 233286,
+   "category": "other"
+  },
+  {
+   "n": "15772/2023",
+   "date": "2023-09-28",
+   "subject": "Набавка на нафтени деривати за потребите на Општина Чаир Еуро Дизел БС  (Д – Е V)  и Еуросупер БС.",
+   "supplier": "производство, трговија и услуги ПУЦКО ПЕТРОЛ увоз-извоз Пласница, Пласница",
+   "reg": "5312566",
+   "estimated": 1770000,
+   "value": 1770000,
+   "category": "supplies"
+  },
+  {
+   "n": "13015/2023",
+   "date": "2023-09-25",
+   "subject": "Набавка и печатење на рекламен и промотивен материјал",
+   "supplier": "Трговско друштво за производство, трговија и услуги СКРИН ПРИНТ експорт-импорт Скопје",
+   "reg": "5104335",
+   "estimated": 5900000,
+   "value": 5878288,
+   "category": "supplies"
+  },
+  {
+   "n": "13466/2023",
+   "date": "2023-09-04",
+   "subject": "Вршење на геодетски услуги за потребите на Општина Чаир",
+   "supplier": "производство трговија и услуги АЛФА - ГЕОДЕТ експорт-импорт Скопје",
+   "reg": "6130410",
+   "estimated": 708000,
+   "value": 708000,
+   "category": "services"
+  },
+  {
+   "n": "13218/2023",
+   "date": "2023-08-31",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "проектирање, производство, трговија и услуги ТРАФИК ТИМ увоз-извоз Кичево",
+   "reg": "7664990",
+   "estimated": 342200,
+   "value": 37577.1,
+   "category": "admin"
+  },
+  {
+   "n": "13218/2023",
+   "date": "2023-08-31",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "проектирање, производство, трговија и услуги ТРАФИК ТИМ увоз-извоз Кичево",
+   "reg": "7664990",
+   "estimated": 342200,
+   "value": 208523.7,
+   "category": "admin"
+  },
+  {
+   "n": "13218/2023",
+   "date": "2023-08-31",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "проектирање, производство, трговија и услуги ТРАФИК ТИМ увоз-извоз Кичево",
+   "reg": "7664990",
+   "estimated": 342200,
+   "value": 48734,
+   "category": "admin"
+  },
+  {
+   "n": "13218/2023",
+   "date": "2023-08-31",
+   "subject": "Набавка на канцелариски материјали",
+   "supplier": "проектирање, производство, трговија и услуги ТРАФИК ТИМ увоз-извоз Кичево",
+   "reg": "7664990",
+   "estimated": 342200,
+   "value": 11759.88,
+   "category": "admin"
+  },
+  {
+   "n": "13503/2023",
+   "date": "2023-08-31",
+   "subject": "Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "новинско издавачка дејност, трговија и услуги КОХА ПРОДУЦТИОН Скопје",
+   "reg": "6334067",
+   "estimated": 590000,
+   "value": 354000,
+   "category": "services"
+  },
+  {
+   "n": "13503/2023",
+   "date": "2023-08-31",
+   "subject": "Објава на огласи, конкурси, известувања и слично во печатени јавни гласила – дневен печат, на македонски и албански јазик",
+   "supplier": "производство, промет и услуги РЕПРО ПРИНТ увоз-извоз Скопје",
+   "reg": "6123163",
+   "estimated": 590000,
+   "value": 236000,
+   "category": "services"
+  },
+  {
+   "n": "13009/2023",
+   "date": "2023-08-25",
+   "subject": "Поставување на сијалици во должина на кабел по техничка спецификација",
+   "supplier": "Трговско друштво за производство трговија и услуги ИНСТАЛАЦИЈА увоз-извоз Исмаил с. Д. Дол Зајас",
+   "reg": "5354323",
+   "estimated": 2360000,
+   "value": 1025420,
+   "category": "other"
+  },
+  {
+   "n": "13469/2023",
+   "date": "2023-08-15",
+   "subject": "Набавка транспорт и монтажа на клима уреди",
+   "supplier": "Трговско друштво за вработување на инвалидни лица-заштитно друштво за производство,трговија и услуги ФИЛАДЕЛФИЈА Кочани",
+   "reg": "4551931",
+   "estimated": 75520,
+   "value": 75520,
+   "category": "supplies"
+  },
+  {
+   "n": "11517/2023",
+   "date": "2023-08-14",
+   "subject": "Услуги од приватна агенција за привремени вработувања",
+   "supplier": "Приватна агенција за вработување СПИД,Скопје",
+   "reg": "6177980",
+   "estimated": 11800000,
+   "value": 11800000,
+   "category": "admin"
+  },
+  {
+   "n": "11448/2023",
+   "date": "2023-08-09",
+   "subject": "Набавка  на фотокопирни апарати за потребите на Општина Чаир",
+   "supplier": "инфраструктура и решенија за информатичка технологија ТЕССА ТЕК Скопје",
+   "reg": "7123990",
+   "estimated": 157500,
+   "value": 156240,
+   "category": "supplies"
+  },
+  {
+   "n": "10444/2023",
+   "date": "2023-08-04",
+   "subject": "Изведба на армирано-бетонска подлога, О.O.У. Јашар Беј Шкупи",
+   "supplier": "производство трговија услуги и градежништво ШАРР ИНВЕСТ експорт-импорт Тетово",
+   "reg": "7510225",
+   "estimated": 1445500,
+   "value": 1400945.56,
+   "category": "other"
+  },
+  {
+   "n": "10382/2023",
+   "date": "2023-08-01",
+   "subject": "Одржување на улично осветлување што не е опфатено со ЈПП на територијата на Општина Чаир",
+   "supplier": "превоз,градежништво,трговија и услуги ФАТИ ТРАНС-АГ с.Желино,,Желино",
+   "reg": "6185096",
+   "estimated": 4720000,
+   "value": 4720000,
+   "category": "lighting"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 72800,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 86400,
+   "category": "services"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 767000,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 1534000,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 1003000,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 8260000,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 767000,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 295000,
+   "category": "lighting"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 103200,
+   "category": "services"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 778800,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 56800,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 74400,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 65600,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 76800,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 67900,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 123200,
+   "category": "services"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 91200,
+   "category": "services"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 10620000,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 849600,
+   "category": "lighting"
+  },
+  {
+   "n": "08008/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на електрична енергија",
+   "supplier": "трговија и услуги ЕНЕРЏИ ДЕЛИВЕРИ СОЛУШНС АД Скопје",
+   "reg": "6822380",
+   "estimated": 26998400,
+   "value": 708000,
+   "category": "lighting"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 72000,
+   "category": "services"
+  },
+  {
+   "n": "09675/2023",
+   "date": "2023-07-19",
+   "subject": "Набавка на услуги за систематски преглед",
+   "supplier": "Физичко лице или самостоен вршител (името не се чува)",
+   "reg": "",
+   "estimated": 930300,
+   "value": 40000,
+   "category": "services"
+  },
+  {
+   "n": "10558/2023",
+   "date": "2023-07-04",
+   "subject": "Набавка на ИТ опрема (компјутери)",
+   "supplier": "производство, трговија и услуги АРЦ ЛТД ДОO Скопје",
+   "reg": "7355653",
+   "estimated": 57330,
+   "value": 57330,
+   "category": "it"
+  },
+  {
+   "n": "07840/2023",
+   "date": "2023-06-13",
+   "subject": "Реконструкција на фекална канализација по ул.Стојко Јовановски",
+   "supplier": "градежништво, трговија и услуги ЕАКОМ Тетово",
+   "reg": "6630294",
+   "estimated": 4720000,
+   "value": 4720000,
+   "category": "water"
+  },
+  {
+   "n": "05954/2023",
+   "date": "2023-05-29",
+   "subject": "Крпење Улични дупки со асфалт",
+   "supplier": "градежништво,производство трговија и услуги увоз-извоз БИТЕМ Скопје",
+   "reg": "7112297",
+   "estimated": 5900000,
+   "value": 5900000,
+   "category": "roads"
+  },
+  {
+   "n": "04907/2023",
+   "date": "2023-05-05",
+   "subject": "Изведување на градежно занатски работи за потребите на Општина Чаир",
+   "supplier": "ФЛУИД ПРОЕКТ производство, промет и увоз-извоз Скопје",
+   "reg": "4387244",
+   "estimated": 1616600,
+   "value": 1611038.66,
+   "category": "other"
+  },
+  {
+   "n": "04843/2023",
+   "date": "2023-04-26",
+   "subject": "Патролно и физичко обезбедување за потребите на Општина Чаир",
+   "supplier": "активности на истрага и обезбедување АГЕНЦИЈА ШПАТА Скопје",
+   "reg": "5779537",
+   "estimated": 2501600,
+   "value": 2500656,
+   "category": "admin"
+  },
+  {
+   "n": "04527/2023",
+   "date": "2023-04-19",
+   "subject": "Вршење на дератизација, дезинсекција и дезинфекција на територијата на Општина Чаир",
+   "supplier": "трговија и услуги ЗОТОКС Скопје",
+   "reg": "5732603",
+   "estimated": 339840,
+   "value": 339840,
+   "category": "environment"
+  },
+  {
+   "n": "01713/2023",
+   "date": "2023-04-13",
+   "subject": "Набавка на хигиенски средства",
+   "supplier": "производство,трговија и услуги РИКИ-ЈУНИОР увоз-извоз Кочани",
+   "reg": "5540232",
+   "estimated": 118000,
+   "value": 62280.4,
+   "category": "admin"
+  },
+  {
+   "n": "01656/2023",
+   "date": "2023-03-03",
+   "subject": "Набавка на тонери",
+   "supplier": "Трговско друштво за промет и услуги БИРОТЕХНИКА-МА експорт-импорт Скопје",
+   "reg": "6097294",
+   "estimated": 271400,
+   "value": 247741,
+   "category": "admin"
+  },
+  {
+   "n": "01744/2023",
+   "date": "2023-03-02",
+   "subject": "Набавка на Ситен инвентар",
+   "supplier": "трговија и услуги ВЕЃО КОМЕРЦ експорт-импорт Новица и Добре Скопје",
+   "reg": "5156360",
+   "estimated": 118000,
+   "value": 65377.9,
+   "category": "supplies"
+  },
+  {
+   "n": "01661/2023",
+   "date": "2023-02-28",
+   "subject": "Набавка транспорт и монтажа на клима уреди",
+   "supplier": "производство, промет и услуги ФЕРОЕЛЕКТРО Скопје",
+   "reg": "4357558",
+   "estimated": 295000,
+   "value": 295000,
+   "category": "supplies"
+  }
+ ]
+}

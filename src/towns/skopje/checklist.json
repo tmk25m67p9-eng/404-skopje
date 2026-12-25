@@ -1,0 +1,124 @@
+{
+  "budget-readable": {
+    "answer": "problem",
+    "findings": [
+      1
+    ]
+  },
+  "accounts-readable": {
+    "answer": "problem",
+    "findings": [
+      2
+    ]
+  },
+  "quarterly-reports": {
+    "answer": "fine",
+    "note": "The reports are listed up to the third quarter of 2026, and the one counted has text on 20 of 22 pages.",
+    "date": "2026-12-22"
+  },
+  "news-figures": {
+    "answer": "unchecked",
+    "note": "The City’s news posts about the budget were not compared with the documents; the budgets and the three 2026 amendments are scans.",
+    "findings": []
+  },
+  "open-data": {
+    "answer": "problem",
+    "findings": [
+      20
+    ]
+  },
+  "gazette-readable": {
+    "answer": "unchecked",
+    "note": "The gazette is at a separate address that asks for a sign-in (401), and its secure address is closed to programs. No 2026 number was read (see finding 14).",
+    "findings": []
+  },
+  "rules-readable": {
+    "answer": "unchecked",
+    "note": "No Statute or rules of procedure were found on the pages read. They may be in the gazette, which could not be read.",
+    "findings": []
+  },
+  "session-record": {
+    "answer": "problem",
+    "findings": [
+      5
+    ]
+  },
+  "hearing-notice": {
+    "answer": "problem",
+    "findings": [
+      5
+    ]
+  },
+  "decisions-announced": {
+    "answer": "unchecked",
+    "note": "The three amendments of the 2026 budget are published as files. Whether each was announced in the news was not checked: only the first news page was read.",
+    "findings": []
+  },
+  "councillor-contact": {
+    "answer": "fine",
+    "note": "Every address on the Council page is at skopje.gov.mk. No message was sent.",
+    "date": "2026-12-22"
+  },
+  "reporting-channel": {
+    "answer": "problem",
+    "findings": [
+      22
+    ]
+  },
+  "info-page": {
+    "answer": "problem",
+    "findings": [
+      21
+    ]
+  },
+  "school-reporting": {
+    "answer": "problem",
+    "findings": [
+      23
+    ]
+  },
+  "ask-answered": {
+    "answer": "fine",
+    "note": "A page of questions with published answers is linked from the site, with a form for asking. Its date was not found.",
+    "date": "2026-12-22"
+  },
+  "private-data": {
+    "answer": "unchecked",
+    "note": "Not answered: this needs the current year’s gazettes and decisions searched for private people’s data, and those files need the download permission.",
+    "findings": []
+  },
+  "online-services": {
+    "answer": "fine",
+    "note": "Property tax can be looked up in the City’s online tax system after signing in. Signing in was not tried.",
+    "date": "2026-12-22"
+  },
+  "paper-forms": {
+    "answer": "unchecked",
+    "note": "The service pages were read, but they do not say plainly how a request is handed in, and no file was opened.",
+    "findings": []
+  },
+  "report-problem": {
+    "answer": "problem",
+    "findings": [
+      7
+    ]
+  },
+  "home-links": {
+    "answer": "problem",
+    "findings": [
+      9
+    ]
+  },
+  "image-descriptions": {
+    "answer": "problem",
+    "findings": [
+      10
+    ]
+  },
+  "safety-info": {
+    "answer": "problem",
+    "findings": [
+      6
+    ]
+  }
+}

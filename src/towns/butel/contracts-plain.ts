@@ -1,0 +1,23 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. Written by an unattended run on 18 Dec 2026, NOT reviewed. */
+export const PLAIN_EN: Record<string, string> = {
+  '23787/2025': 'Building a new polyclinic in Butel',
+  '01868/2024': 'Rebuilding the “11 Oktomvri Butel 2” kindergarten',
+  '15086/2025': 'Building a covered swimming pool at the Aco Šopov primary school',
+  '10277/2023': 'Arranging and protecting the Serava river’s water regime',
+  '13184/2026': 'Building a kindergarten at the Sv. Kliment Ohridski school, phase 2',
+  '15098/2025': 'Rebuilding Boro Menkov Street with a car park',
+  '03445/2025': 'Temporary employment (agency staff)',
+  '03467/2026': 'Temporary employment (agency staff)',
+  '21731/2025': 'Electricity for the municipality and the public company',
+  '18046/2024': 'Electricity for the municipality and the public company (group purchase)',
+  '17036/2025': 'Rebuilding the façades of two primary schools',
+  '01559/2024': 'Temporary employment services (agency staff)',
+  '14507/2023': 'Electricity for the municipality and the waste public company',
+  '01997/2025': 'Building a public square and footpath in Radišani',
+  '02077/2023': 'Temporary employment (agency staff)',
+  '17033/2025': 'Rebuilding streets in Vizbegovo',
+  '15232/2025': 'Rebuilding Boro Kralevski Street and a side street in Radišani',
+  '21781/2024': 'Study and basic design for arranging part of the Serava river bed',
+  '07503/2025': 'Rebuilding streets in the municipality',
+  '15059/2025': 'Rebuilding two bridges in Radišani',
+}

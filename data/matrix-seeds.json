@@ -1,0 +1,274 @@
+{
+ "note": "Where each earlier finding, legal duty, school duty and checklist question belongs in the matrix. For moving to the matrix; a town answered with the matrix does not need it.",
+ "findings": {
+  "karpos": {
+   "1": "DOC-03",
+   "2": "DOC-01",
+   "3": "DOC-02",
+   "4": "DOC-04",
+   "5": "RTK-05",
+   "6": "DOC-06",
+   "7": "MON-01",
+   "8": "MON-06",
+   "9": "DEC-02",
+   "10": "DEC-03",
+   "11": "CON-03",
+   "12": "DEC-03",
+   "13": "ACT-01",
+   "14": "SRV-05",
+   "15": "BAS-01",
+   "16": "BAS-01",
+   "17": "BAS-03",
+   "18": "SRV-04",
+   "19": "SEC-01",
+   "20": "BAS-07",
+   "21": "BAS-05",
+   "22": "BAS-05",
+   "23": "BAS-02",
+   "24": "RTK-04",
+   "25": "RTK-02",
+   "26": "ACC-02",
+   "27": "ACC-01",
+   "28": "CON-02",
+   "29": "PRV-02",
+   "30": "PRV-03",
+   "31": "SEC-02",
+   "32": "SEC-04",
+   "33": "REC-01",
+   "34": "MON-03",
+   "35": "MON-02",
+   "36": "MON-03",
+   "37": "MON-02",
+   "38": "MON-02",
+   "39": "ORG-01",
+   "40": "BAS-03",
+   "41": "DEC-04",
+   "42": "SCH-02",
+   "43": "ACT-04",
+   "44": "ACT-04",
+   "45": "RTK-05",
+   "46": "RTK-04",
+   "47": "RTK-03",
+   "48": "SCH-01",
+   "49": "MON-01",
+   "50": "SRV-05",
+   "51": "ACT-02",
+   "52": "CON-03",
+   "53": "ACC-01",
+   "54": "ACC-03",
+   "55": "ACC-04",
+   "56": "SEC-01",
+   "57": "DOC-05",
+   "58": "DOC-02",
+   "59": "DEC-04",
+   "60": "ACT-03",
+   "62": "SRV-02",
+   "63": "DEC-05", "64": "ACC-06", "65": "ACC-05", "66": "MON-06", "67": "MON-06", "68": "MON-06", "69": "MON-06", "70": "MON-06", "71": "MON-06", "72": "MON-06", "73": "MON-06", "74": "MON-06", "75": "MON-06", "76": "MON-06", "77": "MON-06", "78": "MON-06"
+  },
+  "centar": {
+   "1": "DOC-01",
+   "2": "DOC-02",
+   "3": "DOC-05",
+   "4": "DOC-03",
+   "5": "DOC-04",
+   "6": "MON-02",
+   "7": "MON-15",
+   "8": "MON-14",
+   "9": "MON-08",
+   "10": "MON-05",
+   "11": "MON-06",
+   "12": "OPD-02",
+   "13": "RTK-06",
+   "14": "DEC-05",
+   "15": "DEC-03",
+   "16": "DEC-04",
+   "17": "CON-03",
+   "18": "BAS-02",
+   "19": "BAS-03",
+   "20": "BAS-05",
+   "21": "ACC-01",
+   "22": "ACC-04",
+   "23": "BAS-06",
+   "24": "INC-01",
+   "25": "CON-02",
+   "26": "SEC-01",
+   "27": "SEC-02",
+   "28": "SEC-04",
+   "29": "PRV-02",
+   "30": "PRV-03",
+   "31": "WHO-01",
+   "32": "ACT-03",
+   "33": "SAF-01",
+   "34": "SRV-04",
+   "35": "ACT-05",
+   "36": "ACT-06",
+   "37": "ACC-05",
+   "38": "ACT-01",
+   "39": "DEC-07",
+   "40": "DEC-10",
+   "41": "SRV-03",
+   "42": "MON-07",
+   "43": "MON-10",
+   "44": "DEC-11",
+   "45": "ACT-07",
+   "46": "RTK-02",
+   "47": "RTK-10",
+   "48": "ACC-07",
+   "49": "ACC-08",
+   "50": "CTY-02",
+   "51": "CON-03",
+   "52": "BAS-01",
+   "53": "BAS-02",
+   "54": "BAS-04",
+   "55": "BAS-05",
+   "56": "BAS-06",
+   "57": "SEC-01",
+   "58": "SEC-02",
+   "59": "SEC-03",
+   "60": "SEC-04",
+   "61": "PRV-02",
+   "62": "PRV-03",
+   "63": "ACC-01",
+   "64": "ACC-03",
+   "65": "ACC-05",
+   "66": "CON-02",
+   "67": "ACT-02",
+   "68": "SAF-01",
+   "69": "SRV-05",
+   "70": "RTK-04",
+   "71": "RTK-05",
+   "72": "ACT-04",
+   "73": "MON-01",
+   "74": "COM-01",
+   "75": "MON-05",
+   "76": "SCH-02",
+   "77": "SCH-03",
+   "78": "RTK-03",
+   "79": "SCH-01",
+   "80": "DOC-05",
+   "81": "DOC-02",
+   "82": "DOC-01",
+   "83": "DOC-02",
+   "84": "DOC-04",
+   "98": "SRV-02", "99": "ACC-02", "85": "DOC-06", "86": "ACC-06", "87": "MON-06", "88": "MON-06", "89": "MON-06", "90": "MON-06", "91": "MON-06", "92": "MON-06", "93": "MON-06", "94": "MON-06", "95": "MON-06", "96": "MON-06", "97": "MON-06"
+  }
+ },
+ "duties": {
+  "competences": "RTK-01",
+  "contact": "RTK-01",
+  "officials": "RTK-02",
+  "organigram": "RTK-02",
+  "officer": "RTK-04",
+  "whistle": "ACT-04",
+  "staff": "RTK-03",
+  "laws": "RTK-08",
+  "supervision": "RTK-08",
+  "statistics": "RTK-08",
+  "bylaws": "DEC-08",
+  "strategies": "DEC-09",
+  "programmes": "DEC-09",
+  "budget": "MON-01",
+  "quarterly": "MON-02",
+  "audit": "MON-04",
+  "services": "SRV-03",
+  "tariffs": "MON-07",
+  "howto": "RTK-07",
+  "procurement": "MON-05",
+  "gazette": "DEC-01",
+  "list": "RTK-05",
+  "annual": "RTK-06",
+  "opendata": "OPD-01",
+  "update": "OPD-02",
+  "stopnotice": "OPD-03",
+  "notice": "DEC-05"
+ },
+ "schoolDuties": {
+  "contact": "RTK-01",
+  "staff": "RTK-03",
+  "officer": "RTK-04",
+  "list": "RTK-05",
+  "whistle": "ACT-04",
+  "programme": "SCH-01",
+  "parents": "SCH-01",
+  "selfeval": "SCH-02",
+  "extra": "SCH-03",
+  "accounts": "MON-01",
+  "muni": "SCH-04",
+  "privacy": "PRV-03"
+ },
+ "questions": {
+  "budget-readable": [
+   "DOC-01"
+  ],
+  "accounts-readable": [
+   "DOC-02"
+  ],
+  "quarterly-reports": [
+   "MON-02",
+   "DOC-05"
+  ],
+  "news-figures": [
+   "MON-03"
+  ],
+  "open-data": [
+   "OPD-01",
+   "OPD-02"
+  ],
+  "gazette-readable": [
+   "DOC-03"
+  ],
+  "rules-readable": [
+   "DOC-04"
+  ],
+  "session-record": [
+   "DEC-02",
+   "DEC-03",
+   "DEC-04"
+  ],
+  "hearing-notice": [
+   "DEC-05",
+   "DEC-06"
+  ],
+  "decisions-announced": [
+   "DEC-07"
+  ],
+  "councillor-contact": [
+   "ACT-01"
+  ],
+  "reporting-channel": [
+   "ACT-03"
+  ],
+  "info-page": [
+   "RTK-04",
+   "RTK-05",
+   "RTK-06"
+  ],
+  "school-reporting": [
+   "ACT-04"
+  ],
+  "ask-answered": [
+   "ACT-05"
+  ],
+  "private-data": [
+   "PRV-01"
+  ],
+  "online-services": [
+   "SRV-01"
+  ],
+  "paper-forms": [
+   "SRV-02"
+  ],
+  "report-problem": [
+   "SRV-04"
+  ],
+  "home-links": [
+   "BAS-01"
+  ],
+  "image-descriptions": [
+   "ACC-02"
+  ],
+  "safety-info": [
+   "SAF-01"
+  ]
+ }
+}

@@ -1,0 +1,1918 @@
+{
+ "note": "One answer per check and kind of organisation. Second stage, 1 Dec 2026, NOT reviewed. Tested by npm run matrix. “held” means a problem held back; “not-tried” is not an outcome under the draft matrix.",
+ "matrix": "0.12",
+ "checked": "2026-12-01",
+ "answers": {
+  "ACC-01": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      21
+     ]
+    ],
+    "W": [
+     "fail",
+     [
+      21
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      63
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      63
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      63
+     ]
+    ]
+   }
+  },
+  "ACC-02": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "Judgement check: needs two independent answers."
+  },
+  "ACC-03": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "W": [
+     "open"
+    ],
+    "S": [
+     "fail",
+     [
+      64
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      64
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      64
+     ]
+    ]
+   },
+   "note": "The map portal is marked as English; not decided for the municipality’s other sites."
+  },
+  "ACC-04": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      22
+     ]
+    ],
+    "W": [
+     "open"
+    ],
+    "S": [
+     "pass"
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "pass"
+    ]
+   },
+   "note": "No tested school, kindergarten or company page was wider than a phone screen."
+  },
+  "ACC-05": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      37
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      65
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      65
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      65
+     ]
+    ]
+   }
+  },
+  "ACC-06": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      86
+     ]
+    ]
+   },
+   "note": "Keyboard alone, 19 Dec 2026, by script; menu, document and form fail. Not reviewed."
+  },
+  "ACC-07": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      48
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "BAS-01": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      52
+     ]
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "fail",
+     [
+      52
+     ]
+    ]
+   }
+  },
+  "BAS-02": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      18
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      53
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      53
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      53
+     ]
+    ]
+   }
+  },
+  "BAS-03": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      19
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "Outside links of the organisations’ sites were not checked."
+  },
+  "BAS-04": {
+   "outcomes": {
+    "S": [
+     "fail",
+     [
+      54
+     ]
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "fail",
+     [
+      54
+     ]
+    ]
+   },
+   "note": "One school’s site answered “403” once and was not asked again."
+  },
+  "BAS-05": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      20
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      55
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      55
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      55
+     ]
+    ]
+   }
+  },
+  "BAS-06": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      23
+     ]
+    ],
+    "W": [
+     "open"
+    ],
+    "S": [
+     "fail",
+     [
+      56
+     ]
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "fail",
+     [
+      56
+     ]
+    ]
+   },
+   "note": "The kindergartens’ home pages are under 1 MB."
+  },
+  "BAS-07": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "BAS-08": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "The municipality’s search address is closed to automated programs; a person has to search."
+  },
+  "BAS-09": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "could-not-check"
+    ],
+    "S": [
+     "pass"
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "pass"
+    ]
+   },
+   "note": "19 Dec 2026: home page, up to 12 linked pages and, where offered, the newest posts and pages read as code; nothing hidden or inserted seen. Two of the other sites (gis, mojbudzet) answered 403 and were not read."
+  },
+  "INC-01": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      24
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "INC-02": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "Left out on the decision to leave Albanian aside."
+  },
+  "CON-01": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "CON-02": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      25
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      66
+     ]
+    ],
+    "K": [
+     "open"
+    ],
+    "C": [
+     "fail",
+     [
+      66
+     ]
+    ]
+   },
+   "note": "Two kindergarten sites show the word “Search”; not decided."
+  },
+  "CON-03": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      17,
+      51
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "fail",
+     [
+      51
+     ]
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "CON-04": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "DOC-01": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      1
+     ]
+    ],
+    "S": [
+     "open"
+    ],
+    "K": [
+     "open"
+    ],
+    "C": [
+     "fail",
+     [
+      82
+     ]
+    ]
+   },
+   "note": "No school or kindergarten financial plan was found to open."
+  },
+  "DOC-02": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      2
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      81
+     ]
+    ],
+    "K": [
+     "could-not-check"
+    ],
+    "C": [
+     "fail",
+     [
+      83
+     ]
+    ]
+   },
+   "note": "The kindergartens’ accounts are on Google Drive or were not downloaded."
+  },
+  "DOC-03": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      4
+     ]
+    ]
+   }
+  },
+  "DOC-04": {
+   "outcomes": {
+    "M": [
+     "pass",
+     [
+      5
+     ]
+    ],
+    "S": [
+     "could-not-check"
+    ],
+    "K": [
+     "could-not-check"
+    ],
+    "C": [
+     "fail",
+     [
+      84
+     ]
+    ]
+   },
+   "note": "The parking company’s statute is a scan; school and kindergarten statutes were not assessed."
+  },
+  "DOC-05": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      3,
+      80
+     ]
+    ],
+    "S": [
+     "could-not-check"
+    ],
+    "K": [
+     "could-not-check"
+    ],
+    "C": [
+     "could-not-check"
+    ]
+   },
+   "note": "The 2024 reports were read after the others. The organisations’ periodic reports were not downloaded."
+  },
+  "DOC-06": {
+   "outcomes": {
+    "M": [
+     "could-not-check"
+    ],
+    "W": [
+     "could-not-check"
+    ],
+    "S": [
+     "fail",
+     [
+      85
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      85
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      85
+     ]
+    ]
+   },
+   "note": "A chosen set of files was read, not the 50 newest per site."
+  },
+  "MON-01": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "fail",
+     [
+      73
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      73
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      73
+     ]
+    ]
+   }
+  },
+  "MON-02": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      6
+     ]
+    ]
+   }
+  },
+  "MON-03": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ]
+   },
+   "note": "The amounts in news posts were not compared with the documents."
+  },
+  "MON-04": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "The site links to the audit office’s list for the municipality."
+  },
+  "MON-05": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      10
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "fail",
+     [
+      75
+     ]
+    ]
+   }
+  },
+  "MON-06": {
+   "outcomes": {
+    "M": [
+     "record",
+     [
+      11,
+     87,
+     88,
+     89,
+     90,
+     91,
+     92,
+     93,
+     94,
+     95,
+     96,
+     97
+     ]
+    ]
+   }
+  },
+  "MON-07": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      42
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "MON-08": {
+   "outcomes": {
+    "M": [
+     "open",
+     [
+      9
+     ]
+    ]
+   }
+  },
+  "MON-09": {
+   "outcomes": {
+    "M": [
+     "open"
+    ]
+   },
+   "note": "Calls are published; results with amounts were not searched to the end."
+  },
+  "MON-10": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      43
+     ]
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "MON-11": {
+   "outcomes": {
+    "M": [
+     "open"
+    ]
+   },
+   "note": "A rental auction of 2026 was found; whether its result is published was not settled."
+  },
+  "MON-12": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "Debt tables are in the quarterly reports."
+  },
+  "MON-13": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "Accepted donations are published as decisions in the gazette."
+  },
+  "MON-14": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      8
+     ]
+    ]
+   }
+  },
+  "MON-15": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      7
+     ]
+    ]
+   }
+  },
+  "OPD-01": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "One spreadsheet is offered; the national open-data portal was not searched."
+  },
+  "OPD-02": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      12
+     ]
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "OPD-03": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "No dataset was identified as stopped."
+  },
+  "DEC-01": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "Gazettes 1 to 13 of 2026 are all there."
+  },
+  "DEC-02": {
+   "outcomes": {
+    "M": [
+     "open"
+    ]
+   },
+   "note": "The agenda page’s older entries were not matched to every session."
+  },
+  "DEC-03": {
+   "outcomes": {
+    "M": [
+     "open",
+     [
+      15
+     ]
+    ]
+   }
+  },
+  "DEC-04": {
+   "outcomes": {
+    "M": [
+     "pass",
+     [
+      16
+     ]
+    ]
+   }
+  },
+  "DEC-05": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      14
+     ]
+    ]
+   }
+  },
+  "DEC-06": {
+   "outcomes": {
+    "M": [
+     "could-not-check"
+    ]
+   },
+   "note": "A public presentation of 3 September was announced in the news the day before; the official survey notice, a file not downloaded, may be earlier."
+  },
+  "DEC-07": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      39
+     ]
+    ]
+   }
+  },
+  "DEC-08": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "Programmes and rulebooks of the year are published."
+  },
+  "DEC-09": {
+   "outcomes": {
+    "M": [
+     "could-not-check"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   },
+   "note": "The strategy files’ contents were not read."
+  },
+  "DEC-10": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      40
+     ]
+    ]
+   }
+  },
+  "DEC-11": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      44
+     ]
+    ],
+    "C": [
+     "partly",
+     [
+      44
+     ]
+    ]
+   }
+  },
+  "DEC-12": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "All sessions of the last 12 months were streamed."
+  },
+  "DEC-13": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "Committees are listed with their members."
+  },
+  "COM-01": {
+   "outcomes": {
+    "C": [
+     "fail",
+     [
+      74
+     ]
+    ]
+   }
+  },
+  "REG-01": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ]
+   }
+  },
+  "REG-02": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ]
+   }
+  },
+  "SRV-08": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "Public calls state conditions and how to apply; two were read."
+  },
+  "ACC-08": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      49
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      49
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      49
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      49
+     ]
+    ]
+   },
+   "note": "The parking company publishes a contact; the other two companies do not."
+  },
+  "RTK-11": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "open"
+    ]
+   }
+  },
+  "URB-01": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ]
+   },
+   "note": "Needs ten addresses tried on the map portal."
+  },
+  "URB-02": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ]
+   },
+   "note": "The survey and two public presentations carry dates and a way to object."
+  },
+  "CTY-01": {
+   "outcomes": {
+    "C": [
+     "not-applicable"
+    ]
+   },
+   "note": "None of the three companies runs public transport."
+  },
+  "CTY-02": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      50
+     ]
+    ],
+    "C": [
+     "not-applicable"
+    ]
+   }
+  },
+  "CTY-03": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "KDG-01": {
+   "outcomes": {
+    "K": [
+     "open"
+    ]
+   },
+   "note": "Rules and fee rulebooks are there; whether places and fees are this year’s was not settled."
+  },
+  "RTK-01": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "pass"
+    ],
+    "K": [
+     "open"
+    ],
+    "C": [
+     "open"
+    ]
+   },
+   "note": "One kindergarten’s own contact page gives no e-mail; not decided."
+  },
+  "RTK-02": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      46
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "RTK-03": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "partly",
+     [
+      78
+     ]
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "RTK-04": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "fail",
+     [
+      70
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      70
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      70
+     ]
+    ]
+   }
+  },
+  "RTK-05": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "S": [
+     "fail",
+     [
+      71
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      71
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      71
+     ]
+    ]
+   }
+  },
+  "RTK-06": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      13
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "RTK-07": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "RTK-08": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "RTK-09": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "RTK-10": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      47
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "ACT-01": {
+   "outcomes": {
+    "M": [
+     "pass",
+     [
+      38
+     ]
+    ]
+   }
+  },
+  "ACT-02": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      67
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      67
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      67
+     ]
+    ]
+   }
+  },
+  "ACT-03": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      32
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "ACT-04": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "fail",
+     [
+      72
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      72
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      72
+     ]
+    ]
+   },
+   "note": "Found at one kindergarten only."
+  },
+  "ACT-05": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      35
+     ]
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "ACT-06": {
+   "outcomes": {
+    "M": [
+     "open",
+     [
+      36
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "ACT-07": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      45
+     ]
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "SRV-01": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "pass"
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "pass"
+    ]
+   },
+   "note": "National e-permits, online school enrolment, online kindergarten requests, the parking company’s portal. Nothing was submitted."
+  },
+  "SRV-02": {
+   "outcomes": {
+    "M": [
+     "could-not-check"
+    ],
+    "S": [
+     "could-not-check"
+    ],
+    "K": [
+     "could-not-check"
+    ],
+    "C": [
+     "could-not-check"
+    ]
+   },
+   "note": "The request forms are files."
+  },
+  "SRV-03": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      41
+     ]
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "SRV-04": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      34
+     ]
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "SRV-05": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "open"
+    ],
+    "K": [
+     "fail",
+     [
+      69
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      69
+     ]
+    ]
+   }
+  },
+  "SRV-06": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "SRV-07": {
+   "outcomes": {
+    "M": [
+     "open"
+    ]
+   },
+   "note": "Payment details were found for one charge."
+  },
+  "PRV-01": {
+   "outcomes": {
+    "M": [
+     "held"
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "held"
+    ],
+    "K": [
+     "open"
+    ],
+    "C": [
+     "open"
+    ]
+   },
+   "note": "Held back for the municipality and the schools; details are not written in the project. 39 files of the organisations were searched with fixed patterns and only some hits were opened."
+  },
+  "PRV-02": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      29
+     ]
+    ],
+    "W": [
+     "partly",
+     [
+      29
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      61
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      61
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      61
+     ]
+    ]
+   }
+  },
+  "PRV-03": {
+   "outcomes": {
+    "M": [
+     "open",
+     [
+      30
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      62
+     ]
+    ],
+    "K": [
+     "open"
+    ],
+    "C": [
+     "fail",
+     [
+      62
+     ]
+    ]
+   }
+  },
+  "PRV-04": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "S": [
+     "not-tried"
+    ],
+    "K": [
+     "not-tried"
+    ],
+    "C": [
+     "not-tried"
+    ]
+   }
+  },
+  "SEC-01": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "fail",
+     [
+      26
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      57
+     ]
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "pass"
+    ]
+   }
+  },
+  "SEC-02": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      27
+     ]
+    ],
+    "W": [
+     "fail",
+     [
+      27
+     ]
+    ],
+    "S": [
+     "fail",
+     [
+      58
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      58
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      58
+     ]
+    ]
+   }
+  },
+  "SEC-03": {
+   "outcomes": {
+    "M": [
+     "pass"
+    ],
+    "W": [
+     "pass"
+    ],
+    "S": [
+     "fail",
+     [
+      59
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      59
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      59
+     ]
+    ]
+   }
+  },
+  "SEC-04": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      28
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      60
+     ]
+    ],
+    "K": [
+     "pass"
+    ],
+    "C": [
+     "fail",
+     [
+      60
+     ]
+    ]
+   }
+  },
+  "SAF-01": {
+   "outcomes": {
+    "M": [
+     "fail",
+     [
+      33
+     ]
+    ],
+    "W": [
+     "not-tried"
+    ],
+    "S": [
+     "fail",
+     [
+      68
+     ]
+    ],
+    "K": [
+     "fail",
+     [
+      68
+     ]
+    ],
+    "C": [
+     "fail",
+     [
+      68
+     ]
+    ]
+   }
+  },
+  "SAF-02": {
+   "outcomes": {
+    "M": [
+     "open"
+    ],
+    "C": [
+     "open"
+    ]
+   },
+   "note": "Judgement check: first answer for the municipality is “passes” (heatwave stands, storm damage aid, a drinking-water notice); the second answer is missing."
+  },
+  "SCH-01": {
+   "outcomes": {
+    "S": [
+     "pass",
+     [
+      79
+     ]
+    ]
+   }
+  },
+  "SCH-02": {
+   "outcomes": {
+    "M": [
+     "partly",
+     [
+      76
+     ]
+    ],
+    "S": [
+     "partly",
+     [
+      76
+     ]
+    ]
+   }
+  },
+  "SCH-03": {
+   "outcomes": {
+    "S": [
+     "fail",
+     [
+      77
+     ]
+    ]
+   }
+  },
+  "SCH-04": {
+   "outcomes": {
+    "M": [
+     "open"
+    ]
+   },
+   "note": "Not found in the contents of the 2026 gazettes; scanned pages were not read for it."
+  },
+  "ORG-01": {
+   "outcomes": {
+    "M": [
+     "record"
+    ]
+   },
+   "note": "Listed on the municipality’s pages: 8 primary schools, 3 kindergartens, 3 companies."
+  },
+  "WHO-01": {
+   "outcomes": {
+    "M": [
+     "record",
+     [
+      31
+     ]
+    ]
+   }
+  },
+  "REC-01": {
+   "outcomes": {
+    "M": [
+     "not-tried"
+    ]
+   }
+  }
+ }
+}

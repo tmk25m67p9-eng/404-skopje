@@ -1,0 +1,23 @@
+/** Short English for the twenty biggest contracts, by notice number; the Macedonian subject is shown beneath. NOT yet reviewed. */
+export const PLAIN_EN: Record<string, string> = {
+  "08442/2026": "Building a boulevard, phase 2",
+  "22715/2025": "Designing, supplying and installing equipment for an amusement park, with landscaping and related buildings",
+  "13647/2024": "Electricity supply for the City for one year",
+  "08524/2023": "Electricity supply for the City for one year",
+  "16141/2026": "Technical documents, supply and installation of modular parking structures at a clinical centre",
+  "03053/2025": "Routine maintenance of the secondary school buildings",
+  "05840/2021": "Building, rebuilding and maintaining a street from a junction to a roundabout before a bridge over a river, phase 2",
+  "03415/2026": "Building, rebuilding and maintaining a street from a junction to a roundabout before a bridge over a river, phase 2",
+  "03048/2026": "Building a boulevard (in phases)",
+  "23621/2025": "Electricity for the city administration and public lighting",
+  "09759/2026": "Building a street, in phases",
+  "03054/2026": "Supply and installation of street furniture and children’s and sports equipment",
+  "20442/2025": "Rebuilding a boulevard, phase 1",
+  "08519/2024": "Routine and investment maintenance of the secondary school buildings",
+  "13400/2025": "Hiring special vehicles for winter maintenance of roads",
+  "18188/2023": "Hiring special vehicles for winter maintenance of roads",
+  "14926/2026": "Urban-planning projects and documents, their review and design",
+  "15763/2023": "Building a street",
+  "07469/2025": "Building outdoor classrooms at the secondary schools",
+  "18444/2023": "Rebuilding a boulevard, phase 1",
+}

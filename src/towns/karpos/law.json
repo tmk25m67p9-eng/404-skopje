@@ -1,0 +1,49 @@
+{
+ "note": "This place’s rows in the accessibility law block (src/components/AccessLaw.tsx). A row lists the findings behind “problem found”; “none” is a test that found nothing; an absent row reads “not checked”. “left”: failed results kept out of a row, with why. Filled and worded by the assistant; marked reviewed on 19 December 2026 without being read. Tested by tests/law.test.mjs.",
+ "rows": {
+  "pictures": {
+   "found": [
+    26
+   ]
+  },
+  "keyboard": {
+   "none": true,
+   "note": {
+    "mk": "Менито, пребарувањето, документот, формуларот и известувањето за колачиња поминаа на 24.12.2026.",
+    "en": "The menu, the search, the document, the form and the cookie notice passed on 24 December 2026."
+   }
+  },
+  "documents": {
+   "found": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    57
+   ]
+  },
+  "language": {
+   "found": [
+    54
+   ]
+  },
+  "auto": {
+   "found": [
+    27
+   ]
+  },
+  "statement": {
+   "none": true,
+   "note": {
+    "mk": "Изјавата е објавена, со датум 20.12.2026. Точноста на описот не е проверена.",
+    "en": "A statement is published, dated 20 December 2026. Whether its description is right was not checked."
+   }
+  }
+ },
+ "left": {
+  "53": "schools and kindergartens: exempt from the law’s general conditions unless needed for teaching",
+  "58": "schools: exempt from the law’s general conditions unless needed for teaching"
+ },
+ "earlierMethod": true
+}

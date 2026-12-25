@@ -1,0 +1,23 @@
+{
+ "fetched": "2026-12-20",
+ "source": "https://e-nabavki.gov.mk/PublicAccess/home.aspx#/notifications-for-accp-change",
+ "notices": 16,
+ "rows": [
+  {
+   "id": "b440455c-dfd0-4aee-8754-b89cbebc4674",
+   "n": "13670/2024",
+   "subject": "Одржување на јавно осветлување",
+   "published": "2025-04-22",
+   "before": 6999999.54,
+   "after": 8399998.74
+  },
+  {
+   "id": "43c3bcf1-e705-41f0-8f0c-153835103367",
+   "n": "08519/2024",
+   "subject": "Тековно и инвестиционо одржување на објектите на средните училишта на Град Скопје",
+   "published": "2024-12-18",
+   "before": 56999997.94,
+   "after": 68091997.94
+  }
+ ]
+}

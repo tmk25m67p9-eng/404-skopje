@@ -1,0 +1,450 @@
+[
+ {
+  "kind": "finding",
+  "n": 2,
+  "claim": "The newest final account on the site is for 2023. We found none for 2024, which was due to be adopted in 2025. The entry for 2021 has no file.",
+  "certainty": 88,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 3,
+  "claim": "The newest published final account, for 2023, is a scan: none of its 36 pages has text. The four quarterly reports for 2023 are scans too (17 pages).",
+  "certainty": 90,
+  "how_checked": "the file downloaded from the site and counted, 21 Dec 2026",
+  "double_check": "2026-12-22: changed. Looked at again on 22 Dec 2026; the text was extended or corrected."
+ },
+ {
+  "kind": "finding",
+  "n": 4,
+  "claim": "The only quarterly financial reports we found are the four for 2023. There is none for 2024, 2025 or 2026.",
+  "certainty": 90,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 15,
+  "claim": "The “Public procurement” page has nothing newer than 25 October 2024, although the procurement portal records contracts of the municipality as late as December ",
+  "certainty": 92,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 16,
+  "claim": "We found no citizens’ budget (a budget explained in plain words) for 2025 or 2026. There is an entry for 2024, but it offers no file: the file is in the site’s ",
+  "certainty": 90,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: changed. Looked at again on 22 Dec 2026; the text was extended or corrected."
+ },
+ {
+  "kind": "finding",
+  "n": 21,
+  "claim": "The procurement portal shows 264 contracts of the municipality since 2023, about 1,286 million denars in all.",
+  "certainty": 92,
+  "how_checked": "e-nabavki.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 22,
+  "claim": "The 2026 budget is published as a scanned picture: none of its 42 pages has text, in either the Macedonian or the Albanian file.",
+  "certainty": 97,
+  "how_checked": "both files downloaded from the site and counted, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 51,
+  "claim": "Several entries among the financial documents offer no file, although the file is in the site’s media library. These are the budgets for 2022 and 2024 and the f",
+  "certainty": 92,
+  "how_checked": "the data the site itself gives out and the entries opened in a browser, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 53,
+  "claim": "The news post about the adopted 2026 budget says the grants for kindergartens are 271,912,000 denars. In the adopted budget the grants for kindergartens are 162",
+  "certainty": 92,
+  "how_checked": "the post of 25 Dec 2025 and pages 3, 6 and 40 of the 2026 budget, compared on 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 1,
+  "claim": "The official gazette on the site has large gaps. There is a category for 2024 with no issue in it. For 2023 the issues 1 to 8 are listed (16 to 20 in earlier ye",
+  "certainty": 92,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 5,
+  "claim": "The council page lists the councillors by name, with no e-mail or telephone for any of them.",
+  "certainty": 92,
+  "how_checked": "checked on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 6,
+  "claim": "We found no page with agendas and materials for the council’s sessions.",
+  "certainty": 80,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 7,
+  "claim": "We found no minutes of council sessions and no summary of the decisions session by session.",
+  "certainty": 80,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 52,
+  "claim": "The public consultation on the Local Development Plan 2025–2029 was announced on the site on 24 November 2025 and set for the next day, a Tuesday, at 12:00. The",
+  "certainty": 90,
+  "how_checked": "the date and text of the post on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 8,
+  "claim": "The page “Information of public character”, linked at the top of every page, has a title and nothing else. We found an information officer named, with telephone",
+  "certainty": 90,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: changed. Corrected on 22 Dec 2026: the officer is named in the 2022 report."
+ },
+ {
+  "kind": "finding",
+  "n": 9,
+  "claim": "We found no list of the information the municipality holds.",
+  "certainty": 80,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 54,
+  "claim": "We found no page that says how to report corruption or other wrongdoing, or which body outside the municipality takes such reports. An authorised person, with t",
+  "certainty": 82,
+  "how_checked": "the pages, news, entries and file names of cair.gov.mk were searched, 22 Dec 2026",
+  "double_check": "2026-12-22: changed. Corrected on 22 Dec 2026: an authorised person is named in the 2022 report."
+ },
+ {
+  "kind": "finding",
+  "n": 56,
+  "claim": "On the sites of the schools “Imri Elezi”, “Vasil Glavinov”, “Hasan Prishtina” and “Jashar Bej Shkupi” and of the kindergarten “Fidani” we did not find who takes",
+  "certainty": 80,
+  "how_checked": "the menus and pages of five sites, 126 pages searched on 22 Dec 2026",
+  "double_check": "2026-12-22: not. Written on 22 Dec 2026; not checked a second time."
+ },
+ {
+  "kind": "finding",
+  "n": 10,
+  "claim": "On the contact page, where the message form should be, the code “[contact-form-7 id=\"6\" title=\"Contact form 1\"]” is shown. No message can be sent. The Albanian ",
+  "certainty": 97,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 11,
+  "claim": "The pages “Secretary of the municipality” and “Information of public character”, both in the main menu, have a title and nothing else.",
+  "certainty": 95,
+  "how_checked": "checked on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 12,
+  "claim": "On the home page the link “Show all sectors” leads to a page that does not exist (404).",
+  "certainty": 97,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 13,
+  "claim": "On the Macedonian version, the headings and labels of the contact page are in Albanian, the 404 error page is in English, and the footer of every page shows a l",
+  "certainty": 95,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: changed. Looked at again on 22 Dec 2026; the text was extended or corrected."
+ },
+ {
+  "kind": "finding",
+  "n": 14,
+  "claim": "Article 14 of the Statute says the Statute, decisions and other rules are published in Macedonian, Albanian and Turkish. The site has Macedonian and Albanian ve",
+  "certainty": 80,
+  "how_checked": "checked on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: changed. Looked at again on 22 Dec 2026; the text was extended or corrected."
+ },
+ {
+  "kind": "finding",
+  "n": 17,
+  "claim": "The home page does not show the emergency number 112.",
+  "certainty": 92,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 18,
+  "claim": "The site sends no HSTS, Content-Security-Policy, X-Content-Type-Options or X-Frame-Options header.",
+  "certainty": 90,
+  "how_checked": "the site’s response headers, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 19,
+  "claim": "Before the visitor chooses anything, the home page calls Cloudflare’s visitor measurement (static.cloudflareinsights.com) and fonts from Google.",
+  "certainty": 80,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 20,
+  "claim": "We found no accessibility statement.",
+  "certainty": 80,
+  "how_checked": "the data the site itself gives out (its list of entries and files), 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 55,
+  "claim": "A public test page (“AIPage”) is still on the site, with headings “Template 1” to “Template 4” and English text from the template. The news also has a demonstra",
+  "certainty": 95,
+  "how_checked": "checked in a browser on cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: same. Looked at again on 22 Dec 2026: the same result."
+ },
+ {
+  "kind": "finding",
+  "n": 23,
+  "claim": "Contract 23358/2025 (cobbles in the Old Bazaar, concluded on 4 Mar 2026) was increased by an annex from 28,750,591 to 30,822,478 denars: 7% more, and above the ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 24,
+  "claim": "Contract 16638/2025 (streets in Teneke Maalo, concluded on 16 Oct 2025) was increased by an annex from 16,737,933 to 17,634,855 denars: 5% more, and above the e",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 25,
+  "claim": "Contract 17704/2025 (water main on Street 210, concluded on 17 Nov 2025) was increased by an annex from 2,374,915 to 2,531,784 denars: 7% more, and above the es",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 26,
+  "claim": "Contract 01169/2025 (water and sewer system, one settlement, concluded on 15 Apr 2025) was increased by an annex from 88,433,316 to 94,616,516 denars: 7% more, ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 27,
+  "claim": "Contract 14526/2025 (streets in Topansko Pole, concluded on 22 Sep 2025) was increased by an annex from 39,673,476 to 42,034,253 denars: 6% more, and above the ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 28,
+  "claim": "Contract 01160/2025 (water and sewer (April 2025), concluded on 8 Apr 2025) was amended by annexes: from 59,861,572 to 62,417,513, then to 66,453,231, then to 6",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 29,
+  "claim": "Contract 19649/2025 (water and sewer (December 2025), concluded on 29 Dec 2025) was first increased from 68,516,580 to 70,909,881 denars (3% more, above the est",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 30,
+  "claim": "Contract 13018/2024 (stages for events, concluded on 30 Sep 2024) was increased by an annex from 7,669,991 to 8,309,156 denars: 8% more, and above the estimated",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 31,
+  "claim": "Contract 13082/2024 (internet services, concluded on 2 Sep 2024) was increased by an annex from 778,800 to 932,200 denars: 20% more, and above the estimated val",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 32,
+  "claim": "Contract 12923/2025 (temporary staff agency, concluded on 29 Aug 2025) was increased by an annex from 17,700,000 to 21,240,000 denars: 20% more, and above the e",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 33,
+  "claim": "Contract 13827/2025 (Street 157, concluded on 22 Aug 2025) was increased by an annex from 7,862,031 to 8,044,155 denars: 2% more. The amendment notice is dated ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 34,
+  "claim": "Contract 18731/2025 (Fan Noli Street, concluded on 11 Dec 2025) was increased by an annex from 1,004,829 to 1,401,901 denars: 40% more, and above the estimated ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 24 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: changed. Read a second time on the portal on 24 Dec 2026. The text is corrected."
+ },
+ {
+  "kind": "finding",
+  "n": 35,
+  "claim": "Contract 20954/2024 (water and sewer works, concluded on 22 Jan 2025) was increased by an annex from 6,844,301 to 7,464,509 denars: 9% more. The amendment notic",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 36,
+  "claim": "Contract 13392/2025 (water main on Avram Pisevski Street, concluded on 14 Aug 2025) was increased by an annex from 3,690,590 to 4,185,575 denars: 13% more. The ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 37,
+  "claim": "Contract 06627/2025 (shafts and sewers, concluded on 13 May 2025) was increased by an annex from 1,770,000 to 2,104,365 denars: 19% more, and above the estimate",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 38,
+  "claim": "Contract 15370/2025 (Panche Nedelkovski Street, concluded on 15 Sep 2025) was increased by an annex from 4,704,901 to 5,171,841 denars: 10% more, and above the ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 39,
+  "claim": "Contract 14163/2025 (Stojna Stevkova Street, concluded on 15 Sep 2025) was increased by an annex from 2,326,889 to 2,522,918 denars: 8% more. The amendment noti",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 40,
+  "claim": "Contract 14931/2025 (Banatska Street, concluded on 15 Sep 2025) was increased by an annex from 2,679,830 to 3,214,207 denars, then adjusted to 3,213,969 denars:",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 41,
+  "claim": "Contract 06511/2025 (pothole repair (2025), concluded on 14 May 2025) was increased by an annex from 10,620,000 to 12,707,451 denars: 20% more, and above the es",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 42,
+  "claim": "Contract 17005/2024 (water main on Kemal Sejfula Street, concluded on 13 Nov 2024) was increased by an annex from 1,958,553 to 2,294,553 denars: 17% more. The a",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 43,
+  "claim": "Contract 21031/2024 (water and sewer (2025), concluded on 22 Jan 2025) was increased by an annex from 6,977,593 to 8,051,053 denars: 15% more, and above the est",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 44,
+  "claim": "Contract 20782/2024 (urban design project, concluded on 8 Jan 2025) was increased by an annex from 171,100 to 200,600 denars: 17% more. The amendment notice is ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 45,
+  "claim": "Contract 21207/2024 (water and sewer (January 2025), concluded on 27 Jan 2025) was increased by an annex from 9,116,999 to 10,932,298 denars: 20% more, and abov",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 46,
+  "claim": "Contract 10232/2024 (street designs, concluded on 18 Jul 2024) was increased by an annex from 3,009,000 to 3,592,482 denars: 19% more, and above the estimated v",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 47,
+  "claim": "Contract 10141/2024 (pothole repair (2024), concluded on 17 Jul 2024) was increased by an annex from 5,900,000 to 7,077,985 denars: 20% more, and above the esti",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 48,
+  "claim": "Contract 14191/2024 (water mains and sewer, concluded on 14 Oct 2024) was increased by an annex from 5,074,000 to 6,081,130 denars: 20% more, and above the esti",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 49,
+  "claim": "Contract 10587/2024 (the fountains (two parts), concluded on 30 Jul 2024) (both parts together) was increased by annexes from 408,516 to 1,498,600 denars: 267% ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal; read once."
+ },
+ {
+  "kind": "finding",
+  "n": 50,
+  "claim": "Contract 16809/2023 (site supervision, concluded on 7 Nov 2023) was increased by an annex from 1,003,000 to 1,203,600 denars: 20% more, and above the estimated ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and cair.gov.mk, 22 Dec 2026",
+  "double_check": "2026-12-22: not. Added on 22 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ }
+]

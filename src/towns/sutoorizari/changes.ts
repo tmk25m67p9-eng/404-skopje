@@ -1,0 +1,15 @@
+import type { Changes } from '../../town/types'
+
+/**
+ * What changed since the findings were first written. Nothing has changed yet: the findings were written and looked at a second time on 18 Dec 2026.
+ * Written by an unattended run; NOT approved.
+ */
+export const CHANGES: Changes = {
+  findings: [],
+  method: [
+    { date: '2026-12-25', text: { mk: 'Кај 3 наоди е додадено што тие не значат или што не е проверено.', en: '3 findings now say what they do not mean, or what was not checked.' }, findings: [6, 9, 12] },
+    { date: '2026-12-24', text: { mk: 'Наод 27 е исправен: измената е само за еден дел од набавката (изработка на планот), а проценетата вредност е за сите делови заедно. Тоа не пишуваше.', en: 'Finding 27 is corrected: the amendment is for one part of the procurement only (drawing up the plan), and the estimated value is for all the parts together. The finding did not say so.' }, findings: [27], wrong: { findings: [27], as: 'corrected', by: 'us' } },
+    { date: '2026-12-24', text: { mk: 'Наод 6 сега кажува и дека порталот еден договор го означува како раскинат.', en: 'Finding 6 now also says that the portal marks one contract as terminated.' }, findings: [6] },
+    { date: '2026-12-18', text: { mk: 'Првите 16 наоди се напишани и проверени повторно истиот ден (14 од нив: исти; 1 сменет, 1 непроверен повторно).', en: 'The first 16 findings were written and looked at again the same day (14 of them: same; 1 changed; 1 not re-checked).' } },
+  ],
+}

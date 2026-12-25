@@ -1,0 +1,45 @@
+{
+  "town": "kiselavoda",
+  "schema": 1,
+  "path": [],
+  "search": [],
+  "people": null,
+  "proxies": {
+    "measured": "2026-12-20",
+    "conditions": {
+      "phone": "375 x 812, touch",
+      "desktop": "1280 x 900",
+      "slowConnection": {
+        "latencyMs": 150,
+        "downKbps": 1600,
+        "upKbps": 750,
+        "timeoutMs": 60000
+      },
+      "userAgent": "404-kit/1.0"
+    },
+    "lix": "LIX = average words per sentence + share of words longer than six letters. Under 30 very easy, 30-40 easy, 40-50 medium, 50-60 hard, over 60 very hard. The bands were set for Swedish and Latin-script languages: for Macedonian read it as a comparison between pages, not as a grade. A page break between list items or headings counts as the end of a sentence.",
+    "pages": [
+      {
+        "version": "today",
+        "site": "opstina",
+        "url": "https://opstinakiselavoda.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-20",
+        "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://opstinakiselavoda.gov.mk/\", waiting until \"load\"\n"
+      }
+    ],
+    "consistency": {
+      "today": {
+        "sitesRead": 0,
+        "navigationLayouts": 0,
+        "searchBoxes": 0,
+        "sitesWithoutSearchBox": 0,
+        "phoneNumberFormats": 0,
+        "phoneFormats": [],
+        "checked": "2026-12-20"
+      }
+    }
+  },
+  "updated": "2026-12-20"
+}

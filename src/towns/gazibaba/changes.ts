@@ -1,0 +1,15 @@
+import type { Changes } from '../../town/types'
+
+/**
+ * What changed in Gazi Baba's findings, newest first. `launched`: the day the site is published (ISO). Until it is set, the pages say “since publication”.
+ */
+export const CHANGES: Changes = { findings: [], method: [
+    { date: '2026-12-25', text: { mk: 'Наодите 38 и 39 се исправени: броевите на деловите беа заменети. Анексот од 20% е за водоводот и канализацијата, а тој од 13% за самите улици. Наод 42 сега кажува дека измената е за дел 1 од набавката.', en: 'Findings 38 and 39 are corrected: the part numbers were swapped. The 20% annex is for the water mains and sewers, the 13% one for the streets themselves. Finding 42 now says that the amendment is for part 1 of the procurement.' }, findings: [38, 39, 42], wrong: { findings: [38, 39, 42], as: 'corrected', by: 'us' } },
+    { date: '2026-12-25', text: { mk: 'Наод 40 повеќе не зборува за зголемување: договорот бил внесен со погрешен износ и анексот го менува. Наодите 35, 39, 41, 47 и 55 ги наведуваат и измените што не ја менуваат вредноста.', en: 'Finding 40 no longer speaks of an increase: the contract was entered with a wrong amount and the annex changes it. Findings 35, 39, 41, 47 and 55 also list the amendments that do not change the value.' }, findings: [35, 40, 41, 47, 55] },
+    { date: '2026-12-25', text: { mk: 'Кај 11 наоди е додадено што тие не значат или што не е проверено.', en: '11 findings now say what they do not mean, or what was not checked.' }, findings: [3, 4, 12, 13, 16, 19, 23, 24, 25, 27, 29] },
+    { date: '2026-12-24', text: { mk: 'Наод 14 е исправен: сега пишува кои полиња се задолжителни и кој член од законот бара известување.', en: 'Finding 14 is corrected: it now says which fields are required and which article of the law asks for a notice.' }, findings: [14], wrong: { findings: [14], as: 'corrected', by: 'us' } },
+    { date: '2026-12-24', text: { mk: 'Наод 28 (фирмата што го развила сајтот) е повлечен: податоците се точни, но не покажуваат проблем. Бројот не се користи повторно.', en: 'Finding 28 (the company that built the site) is withdrawn: its facts are accurate, but they show no problem. The number is not used again.' }, wrong: { findings: [28], as: 'withdrawn', by: 'us' } },
+    { date: '2026-12-24', text: { mk: 'Наод 51 е исправен: измената е само за еден дел од набавката (нова улица 8 во Керамидница), а проценетата вредност е за сите делови заедно. Тоа не пишуваше.', en: 'Finding 51 is corrected: the amendment is for one part of the procurement only (new Street 8 in Keramidnica), and the estimated value is for all the parts together. The finding did not say so.' }, findings: [51], wrong: { findings: [51], as: 'corrected', by: 'us' } },
+    { date: '2026-12-24', text: { mk: 'Наод 19 сега кажува и колку договори порталот ги означува како раскинати.', en: 'Finding 19 now also says how many contracts the portal marks as terminated.' }, findings: [19] },
+    { date: '2026-12-03', text: { mk: "За доцнење се смета само она чиј рок е запишан во наведен извор.", en: "Something counts as late only when its deadline is written in a cited source." } },
+  ] }

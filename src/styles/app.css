@@ -1,0 +1,209 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--sa-surface); color: var(--sa-ink); font-family: var(--utrecht-typography-sans-serif-font-family); line-height: 1.5; }
+img { max-width: 100%; }
+
+.stack > * { margin-block: 0; }
+.stack > * + * { margin-block-start: 16px; }
+.stack-sm > * { margin-block: 0; }
+.stack-sm > * + * { margin-block-start: 8px; }
+.muted { color: var(--sa-ink-muted); }
+.small { font-size: 0.9rem; }
+.utrecht-heading-1 { font-size: clamp(1.9rem, 1.4rem + 2.4vw, 3rem); line-height: 1.1; margin: 0; font-weight: 800; letter-spacing: -0.01em; }
+.utrecht-heading-2 { font-size: 1.4rem; margin: 0; line-height: 1.25; }
+.utrecht-heading-3 { font-size: 1.1rem; margin: 0; line-height: 1.3; }
+.utrecht-paragraph { margin: 0; line-height: 1.55; }
+.utrecht-button-group { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.skip { position: absolute; left: -9999px; top: 0; background: var(--sa-sun); color: var(--sa-ink); padding: 12px 16px; z-index: 10; font-weight: 700; }
+.skip:focus { left: 8px; top: 8px; }
+
+/* Unofficial strip and masthead */
+
+.site-main { padding-block-end: 64px; min-height: 60vh; }
+
+/* Home */
+
+/* Station layout */
+.after { margin-block-start: 24px; }
+
+/* Facts */
+.fact { border-left: 4px solid var(--sa-today); padding-left: 14px; }
+.fact__big { font-size: clamp(1.6rem, 1.3rem + 1vw, 2.1rem); font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.fact__label { margin-top: 4px; }
+.fact__source { margin: 4px 0 0; font-size: 0.85rem; color: var(--sa-ink-muted); }
+.fact__source .utrecht-link { color: var(--sa-ink-2); }
+
+.note { border-radius: var(--sa-radius); padding: 12px 14px; font-size: 0.95rem; }
+.note > * { margin: 0; }
+.note > * + * { margin-top: 6px; }
+
+.chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 700; background: var(--sa-brand-90); color: var(--sa-brand-30); }
+
+.card { background: var(--sa-raised); border: 1px solid var(--sa-line); border-radius: var(--sa-radius); padding: 16px; }
+
+/* Forms */
+.field { display: grid; gap: 6px; }
+.field label, .field legend { font-weight: 700; }
+.utrecht-textbox, .utrecht-textarea, .utrecht-select { width: 100%; max-width: 100%; font: inherit; }
+
+
+
+/* Station 1: embedded device and QR */
+.steps { margin: 0; padding-inline-start: 1.4em; display: grid; gap: 6px; font-weight: 600; }
+.device { border: 10px solid var(--sa-ink); border-radius: 28px; overflow: hidden; width: 100%; max-width: 380px; aspect-ratio: 9 / 16; margin-inline: auto; background: #fff; }
+
+/* Station 2: paper trail and phone flow */
+.trail { list-style: none; margin: 0; padding: 0; counter-reset: trail; display: grid; gap: 8px; }
+.phone { border: 2px solid var(--sa-ink); border-radius: 20px; overflow: hidden; max-width: 420px; background: var(--sa-raised); }
+.dl { margin: 0; display: grid; gap: 8px; }
+.dl > div { display: grid; gap: 2px; }
+.dl dt { font-weight: 700; font-size: 0.9rem; color: var(--sa-ink-muted); }
+.dl dd { margin: 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.field .radio, .radio { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 400; }
+.radio input { width: 22px; height: 22px; accent-color: var(--sa-ink); }
+.log { width: 100%; border-collapse: collapse; }
+.log th, .log td { border: 1px solid var(--sa-line); padding: 12px; text-align: start; vertical-align: top; }
+.log th { width: 55%; font-weight: 600; }
+.log td { min-height: 44px; }
+
+/* Station 3: bars (single series: one hue, value labels, no legend) */
+.garble { font-family: ui-monospace, Menlo, monospace; font-size: 0.8em; background: var(--sa-raised); padding: 2px 8px; border-radius: 6px; }
+.bar > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'name value' 'track track'; gap: 4px 12px; align-items: center; padding: 8px 4px; border-radius: 6px; }
+.bar > summary { cursor: pointer; list-style: none; }
+.bar > summary::-webkit-details-marker { display: none; }
+@media (hover: hover) { .bar > summary:hover { background: var(--sa-brand-90); } }
+.bar > summary:focus-visible { outline: 3px solid var(--sa-ink); outline-offset: 1px; }
+.num { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 700; }
+.proposals { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .proposals { grid-template-columns: 1fr 1fr; } }
+.proposal { appearance: none; width: 100%; text-align: start; font: inherit; display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 14px; border: 2px solid var(--sa-line); border-radius: var(--sa-radius); background: var(--sa-raised); color: var(--sa-ink); cursor: pointer; min-height: 64px; }
+.proposal[aria-pressed='true'] { border-color: var(--sa-ink); background: var(--sa-sun-95); }
+.proposal:disabled { opacity: 0.55; cursor: not-allowed; }
+.proposal:focus-visible { outline: 3px solid var(--sa-ink); outline-offset: 2px; }
+
+/* Station 4: decisions */
+.decisions { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.decision { border: 1px solid var(--sa-line); border-radius: var(--sa-radius); padding: 14px; display: grid; gap: 8px; justify-items: start; }
+.decision__plain { margin: 0; font-weight: 700; font-size: 1.05rem; }
+.decision__you { margin: 0; background: var(--sm-sky, #e3f1ff); padding: .6rem .9rem; border-radius: .5rem; }
+
+/* Station 5: FOI */
+.starters { display: grid; gap: 8px; }
+.starter { appearance: none; font: inherit; text-align: start; padding: 10px 12px; border: 1px dashed var(--sa-ink-muted); background: var(--sa-surface); border-radius: 8px; cursor: pointer; color: var(--sa-ink); }
+@media (hover: hover) { .starter:hover { border-style: solid; } }
+.letter { white-space: pre-wrap; font-family: inherit; background: var(--sa-surface); border: 1px solid var(--sa-line); border-radius: 8px; padding: 14px; margin: 0; font-size: 0.95rem; }
+.foi { border: 1px solid var(--sa-line); border-radius: var(--sa-radius); padding: 14px; display: grid; gap: 6px; }
+.deadline { height: 8px; background: var(--sa-line); border-radius: 4px; overflow: hidden; }
+.deadline span { display: block; height: 100%; background: var(--sa-brand-40); }
+.deadline span.is-late { background: var(--sa-warn); }
+
+/* Station 6: notices and rumour */
+.notices { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.notice { border: 1px solid var(--sa-line); border-left: 6px solid var(--sa-brand-40); border-radius: 8px; padding: 12px 14px; display: grid; gap: 4px; }
+.notice--urgent { border-left-color: var(--sa-sun); }
+.notice > p { margin: 0; }
+.rumour { border-radius: var(--sa-radius); padding: 14px; display: grid; gap: 6px; }
+.rumour > p { margin: 0; }
+.checklist { margin: 0; padding-inline-start: 1.4em; display: grid; gap: 8px; font-size: 1.05rem; }
+
+/* Station 7: grades and screen reader */
+.grades { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.grade { display: grid; grid-template-columns: auto 1fr; gap: 10px; background: var(--sa-raised); border-radius: 8px; padding: 10px 12px; }
+
+/* Station 8: visitor page */
+.cats { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 600px) { .cats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.cats li { border: 1px solid var(--sa-line); border-radius: 8px; padding: 10px; display: grid; gap: 2px; }
+.places { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.places li { display: grid; gap: 2px; padding-bottom: 8px; border-bottom: 1px solid var(--sa-line); }
+
+/* About */
+.prose { max-width: 760px; }
+.prose ul { padding-inline-start: 1.2em; display: grid; gap: 6px; margin: 0; }
+
+/* Posters */
+@media print {
+  body { background: #fff; }
+}
+
+/* Fork kit: unfinished stations (dev only) */
+.missing { border: 2px dashed var(--sa-warn); background: var(--sa-warn-bg); color: hsl(28 80% 18%); border-radius: var(--sa-radius); padding: 14px; }
+
+/* Findings page */
+.finding { background: var(--sa-raised); border: 1px solid var(--sa-line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 6px; }
+.finding > p { margin: 0; }
+.walk { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.plain-list { margin: 0; padding-inline-start: 1.2em; display: grid; gap: 8px; }
+
+/* Watchdog identity: finding labels, tally, pillars, roles, indicators */
+.lead { font-size: 1.2rem; max-width: 60ch; color: var(--sa-ink-2); }
+
+.roles { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .roles { grid-template-columns: 1fr 1fr; } }
+.roles .card { display: grid; gap: 4px; }
+.kind { display: grid; gap: 6px; border-left-width: 6px; }
+
+/* ===== Layout QA fixes ===== */
+
+/* Vertical rhythm. The .utrecht-* margin resets are later in the file and had equal specificity, so they silently
+   cancelled every .stack gap; the doubled class wins regardless of order. */
+.stack.stack > * { margin-block: 0; }
+.stack.stack > * + * { margin-block-start: 16px; }
+.stack-sm.stack-sm > * { margin-block: 0; }
+.stack-sm.stack-sm > * + * { margin-block-start: 8px; }
+/* A heading sits close to what it introduces and further from what came before. */
+.stack.stack > :is(h1, h2, h3, h4) + *, .stack-sm.stack-sm > :is(h1, h2, h3, h4) + * { margin-block-start: 12px; }
+.stack.stack > * + :is(h2, h3), .stack-sm.stack-sm > * + :is(h2, h3) { margin-block-start: 28px; }
+
+/* Text wrapping: no single-word last lines. Progressive enhancement; older browsers wrap as before. */
+:is(h1, h2, h3, h4, .hero__title, .poster__title, .key-card__title, .station-card__title, .logo) { text-wrap: balance; }
+:is(p, li, dd, .fact__label, .finding__what, .decision__plain, .station-card__q, .poster__q) { text-wrap: pretty; }
+
+/* Reading width: findings and long copy stay near 70 characters per line even on wide screens. */
+.decision__plain, .fact__label { max-width: 72ch; }
+
+/* Touch targets: at least 44px where a finger lands on its own. */
+.bar > summary { min-height: 44px; }
+.fact__source a, a.utrecht-link.small { display: inline-block; padding-block: 11px; }
+
+/* Open source page */
+.oss { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
+@media (min-width: 800px) { .oss { grid-template-columns: 1fr 1fr; } }
+.oss__item { display: grid; gap: 6px; align-content: start; }
+.oss__item > p { margin: 0; }
+.oss__name { font-weight: 700; display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
+.table-wrap { overflow-x: auto; }
+.table-wrap .log th, .table-wrap .log td { padding: 10px 12px; }
+.table-wrap .log thead th { background: var(--sa-brand-90); }
+.table-wrap .log th[scope='row'] { width: auto; font-weight: 600; }
+.table-wrap .log td { white-space: nowrap; }
+
+/* Ask the municipality: working proof of concept */
+.foi a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+/* Navigation, page intro and hierarchy */
+.lead { font-size: 1.15rem; line-height: 1.55; max-width: 68ch; }
+.intro { max-width: 760px; display: grid; gap: 8px; }
+.intro .utrecht-heading-2 { margin: 0; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+@media (min-width: 760px) {
+  .steps { grid-template-columns: repeat(3, 1fr); }
+}
+.steps > li > strong { display: block; font-size: 1.15rem; }
+.steps > li > span:not(.steps__n) { display: block; }
+.steps > li > span:not(.steps__n) { font-weight: 400; }
+
+/* Text on the visitor hero's coloured gradient must be light (it inherited dark paragraph colour). */
+
+/* the line above a request, the certainty label next to the importance, the note under a blacked-out copy */
+.tagline { font-weight: 700; font-size: var(--k-fs-body-lg, 1.125rem); margin-block: var(--k-space-3); }
+.redacted { display: block; }
+
+/* Evidence block: space around the saved copy and the fold under it. */
+.k-theme .page section:not(.stack) > * + :is(.evfig, .fold) { margin-block-start: var(--k-space-5); }
+/* Phones: rows of numbers (home page, obligations and the rest) are separate cards. */
+@media (max-width: 767px) {
+  .k-theme .stats--light { grid-template-columns: 1fr; gap: var(--k-space-4); background: none; border: 0; border-radius: 0; overflow: visible; }
+  .k-theme .stats--light .stat { background: var(--k-surface-raised); border: 1px solid var(--k-border); border-radius: var(--k-radius-lg); }
+}

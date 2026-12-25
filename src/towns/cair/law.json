@@ -1,0 +1,47 @@
+{
+ "note": "This place’s rows in the accessibility law block (src/components/AccessLaw.tsx). A row lists the findings behind “problem found”; an absent row reads “not checked”. Written 22 December 2026, NOT reviewed by anyone. Tested by tests/law.test.mjs.",
+ "rows": {
+  "pictures": {
+   "note": {
+    "mk": "Проверена е насловната: сите врски со слика имаат име; 16 од 44 слики немаат опис и не е проценето дали се украс. Не се запишува како резултат.",
+    "en": "The home page was checked: every linked picture has a name; 16 of 44 pictures have no description and whether they are decoration was not judged. Not recorded as a result."
+   }
+  },
+  "keyboard": {
+   "note": {
+    "mk": "Пробано само на насловната: фокусот се гледа и менијата се отвораат. Задачите не се пробани до крај; не се запишува како резултат.",
+    "en": "Tried on the home page only: focus is visible and menus open. Whole tasks were not tried; not recorded as a result."
+   }
+  },
+  "documents": {
+   "found": [
+    3,
+    22
+   ]
+  },
+  "auto": {
+   "note": {
+    "mk": "Не е проверено.",
+    "en": "Not checked."
+   }
+  },
+  "statement": {
+   "found": [
+    20
+   ]
+  },
+  "language": {
+   "note": {
+    "mk": "Проверено е само на неколку страници, без пронајден проблем; не се запишува како резултат.",
+    "en": "Only a few pages were looked at, with no problem seen; it is not recorded as a result."
+   }
+  },
+  "captions": {
+   "note": {
+    "mk": "На сајтот не најдовме снимки од седниците на советот (22.12.2026). Деловникот на Советот вели дека седниците се снимаат (член 92). Социјалните мрежи не се проверени.",
+    "en": "We found no recordings of council sessions on the site (22 Dec 2026). The Council’s rules say sessions are recorded (Article 92). Social networks were not checked."
+   }
+  }
+ },
+ "left": {}
+}

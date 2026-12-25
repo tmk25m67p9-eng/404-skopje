@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "finding",
+  "n": 1,
+  "claim": "In the source code of the home page, right at the end, there is a block marked “display: none”, so a visitor does not see it. It holds 29 links to 19 other site",
+  "certainty": 95,
+  "how_checked": "the home page’s source code, checked on 20 Dec 2026",
+  "double_check": "2026-12-20: fixed. Checked on 24 Dec 2026: the block is gone from the home page’s code."
+ },
+ {
+  "kind": "finding",
+  "n": 2,
+  "claim": "The older address kiselavoda.gov.mk, which pages on the site still use, does not send the full certificate chain: on 20 Dec 2026 the test gives “unable to verif",
+  "certainty": 90,
+  "how_checked": "a test of the secure connection, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 3,
+  "claim": "The site answers “503, service unavailable” to some requests. On 20 Dec 2026 this happened when reading the list of posts (page 4) and the media library (page 9",
+  "certainty": 80,
+  "how_checked": "the site’s answers to the requests, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 4,
+  "claim": "The “Public procurement” page has four buttons (“Public procurement plan”, “Public procurement notices”, “Concluded contracts”, “Implemented contracts”), and al",
+  "certainty": 85,
+  "how_checked": "checked on the page, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 5,
+  "claim": "On 20 Dec 2026 we searched the site for “пристапност” (accessibility) and looked through the menu and footer. We found no accessibility statement: the search re",
+  "certainty": 75,
+  "how_checked": "a search of the site, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 16,
+  "claim": "The code of the home page and of five more pages we read (gazettes, budgets, contacts, “Report a problem” and public procurement) has a script written in a disg",
+  "certainty": 90,
+  "how_checked": "the source code of six pages, checked on 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 7,
+  "claim": "The “Agendas” page lists six items: “Decision for the 34th session” to “Decision for the 39th session”, whose files are from May 2024. The site’s posts include ",
+  "certainty": 85,
+  "how_checked": "checked on the page, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 8,
+  "claim": "The “Adopted decisions” page has one file, “Acts adopted in 2024” (206 KB, dated 14 May 2024). We found no minutes of a session: a search for “записник” (minute",
+  "certainty": 70,
+  "how_checked": "checked on the page, 20 Dec 2026",
+  "double_check": "2026-12-20: same. Checked on 22 Dec 2026: we still found no minutes."
+ },
+ {
+  "kind": "finding",
+  "n": 9,
+  "claim": "The “Budget programmes” page lists 13 programmes, all for 2024 (files from May 2024). Programmes for 2025 and 2026 are not on the page, while the budgets for 20",
+  "certainty": 85,
+  "how_checked": "checked on the page, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 10,
+  "claim": "The “Citizens’ budget” page describes a citizens’ budget as a web application and offers one file, “Citizens’ budget for 2024” (1 MB, dated 30 May 2024). We fou",
+  "certainty": 85,
+  "how_checked": "header requests for the files (no download), 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 11,
+  "claim": "The national procurement portal lists 189 contracts concluded by the Municipality of Kisela Voda from 2023 on, 1,507,292,511 denars in all. Most is for roads (5",
+  "certainty": 90,
+  "how_checked": "e-nabavki.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 12,
+  "claim": "Of the files the site gives as budgets and accounts, almost nothing can be searched in Cyrillic. The 2026 budget: 1 of 39 pages (38 stored as Latin codes). The ",
+  "certainty": 85,
+  "how_checked": "nine files downloaded and counted, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 20 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 13,
+  "claim": "On the home page 51 of 54 pictures that are links have no description and no other text, so the link has no name: a screen reader does not say where it leads. A",
+  "certainty": 90,
+  "how_checked": "checked in a browser, by a script, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 14,
+  "claim": "Tried with the keyboard alone on 22 December 2026. Menu: “Профил” (Profile) and “Совет” (Council) open with the space bar, but Tab never reaches “Буџет” (Budget",
+  "certainty": 85,
+  "how_checked": "tried with the keyboard alone, by a script in a browser, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 15,
+  "claim": "The automatic check (axe-core) of the home page and four other pages (gazettes, budgets, contacts, “Report a problem”) on 22 December 2026 found links with no n",
+  "certainty": 90,
+  "how_checked": "checked in a browser, by a script, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 27,
+  "claim": "No open-data page was found on the site. It is not among the organisations on the national portal data.gov.mk. Checked on 22 December 2026.",
+  "certainty": 80,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 28,
+  "claim": "At five schools in Kisela Voda no contact for protected reporting was found on the pages read (Kiril Pejčinoviḱ, Nevena Georgieva-Dunja, Partenij Zografski, Kuz",
+  "certainty": 80,
+  "how_checked": "checked on the schools’ websites, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 29,
+  "claim": "Questions can be sent on the site to the mayor and to councillors, but no published questions and answers were found. Checked on 22 December 2026.",
+  "certainty": 78,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 30,
+  "claim": "The “Forms and bank accounts” page offers about 50 files to download. Whether requests must be brought in person was not checked.",
+  "certainty": 80,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 31,
+  "claim": "A problem is reported through a form on “Report a problem” (type, name, age, sex, place and picture). Reported problems and their outcome are not shown. Checked",
+  "certainty": 85,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 32,
+  "claim": "From the home page, the link to the air-quality station (aqi-online.com) gives “404, page not found”, and the GIS portal for an extract from a plan did not open",
+  "certainty": 90,
+  "how_checked": "a test of the links, twice, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 33,
+  "claim": "The emergency number 112 was not found on the home page, in the text or in the pictures. Checked in a browser on 22 December 2026.",
+  "certainty": 90,
+  "how_checked": "checked in a browser, by a script, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 34,
+  "claim": "The 2026 budget was changed on 22 May and 10 September 2026. No post under its own headline was found for the changes: a search for “ребаланс” on 22 December 20",
+  "certainty": 80,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-20: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 20,
+  "claim": "Contract 13892/2025 (reconstruction of Sasa Street and its branches, concluded on 19 September 2025) was increased by an annex from 25,543,529 to 30,646,246 den",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 21,
+  "claim": "Contract 13874/2025 (reconstruction of Rechishte Street and its branches, concluded on 19 September 2025) was increased by an annex from 10,059,144 to 12,070,50",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 22,
+  "claim": "Contract 13947/2025 (reconstruction of the Pintija local community building, concluded on 1 October 2025) was increased by an annex from 22,242,421 to 22,730,14",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 23,
+  "claim": "Contract 06614/2024 (electricity, concluded on 26 June 2024) was increased by an annex from 15,000,000 to 18,000,001 denars: 20% more; the estimated value was 1",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 24,
+  "claim": "The contract for the first part of procurement 16964/2024 (notices in a first daily newspaper in Macedonian, concluded on 28 November 2024) was increased by an ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal; read once."
+ },
+ {
+  "kind": "finding",
+  "n": 25,
+  "claim": "Contract 01342/2023 (an agency for author’s contracts, concluded on 3 April 2023) was increased by an annex from 5,000,000 to 6,000,000 denars: 20% more; the es",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 26,
+  "claim": "Contract 05469/2023 (a temporary employment agency, concluded on 25 May 2023) was increased by an annex from 16,500,000 to 19,800,000 denars: 20% more; the esti",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and opstinakiselavoda.gov.mk, 21 Dec 2026",
+  "double_check": "2026-12-20: not. Added on 21 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ }
+]

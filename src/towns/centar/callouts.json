@@ -1,0 +1,40 @@
+{
+ "checked": "2026-12-17",
+ "broken": [
+  {
+   "title": "Образование",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://www.centar.gov.mk/informacii/sloboden-pristap-informacii/lista-na-informacii-od-javen-karakter",
+   "url": "https://www.centar.gov.mk/doc/JavniDejnosti/Strategija_OBRAZOVANIE_centar.pdf"
+  },
+  {
+   "title": "Социјална и детска заштита",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://www.centar.gov.mk/informacii/sloboden-pristap-informacii/lista-na-informacii-od-javen-karakter",
+   "url": "https://www.centar.gov.mk/doc/JavniDejnosti/Strategija_SOCIJALA_centar.pdf"
+  },
+  {
+   "title": "Култура",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://www.centar.gov.mk/informacii/sloboden-pristap-informacii/lista-na-informacii-od-javen-karakter",
+   "url": "https://www.centar.gov.mk/doc/JavniDejnosti/kultura_centar-mk.pdf"
+  },
+  {
+   "title": "Млади",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://www.centar.gov.mk/informacii/sloboden-pristap-informacii/lista-na-informacii-od-javen-karakter",
+   "url": "https://www.centar.gov.mk/doc/JavniDejnosti/Strategija_MLADI_centar.pdf"
+  }
+ ],
+ "unreadable": [],
+ "late": [],
+ "opened": {
+  "linked": 71,
+  "opened": 66,
+  "notFound": 4,
+  "timedOut": 0,
+  "refused": 1
+ },
+ "contactUrl": "https://www.centar.gov.mk/kontakt",
+ "foiUrl": "https://www.centar.gov.mk/informacii/sloboden-pristap-informacii/lista-na-informacii-od-javen-karakter"
+}

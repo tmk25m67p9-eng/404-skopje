@@ -1,0 +1,322 @@
+[
+ {
+  "kind": "finding",
+  "n": 1,
+  "claim": "The 2025 quarterly report (20 pages) cannot be searched for its figures: 8 pages (3, 4, 8, 9, 13, 14, 18 and 19) are pictures, and the other 12 hold their table",
+  "certainty": 90,
+  "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 2,
+  "claim": "The 2025 annual account is split into 18 files; of four read (1, 2, 9 and 18) none of the 79 pages has any text. The 2024 annual account (189 pages) is a scan w",
+  "certainty": 88,
+  "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
+  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 3,
+  "claim": "A report for the third quarter of 2026 (forms K1, K2, K3) is not on the “Budget” page or on “Quarterly reports”. The first quarter’s forms are on “Budget” and t",
+  "certainty": 72,
+  "how_checked": "checked in a browser, 18 Dec 2026",
+  "double_check": "2026-12-21: fixed. Checked on 22 Dec 2026: the documents page now lists the quarterly financial report for July, August and September 2026, dated 25 Nov 2026. The file was not opened."
+ },
+ {
+  "kind": "finding",
+  "n": 4,
+  "claim": "The national procurement portal lists 208 contracts of the Municipality of Aerodrom from 7 Feb 2023 to 4 Dec 2026, about 2,591 million denars in all (2023: 53, ",
+  "certainty": 92,
+  "how_checked": "e-nabavki.gov.mk, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 5,
+  "claim": "The largest contract on the portal (no. 21858/2023, of 25 Mar 2024) is “Realisation of the Smart Aerodrom project”: about 656 million denars, a quarter of the v",
+  "certainty": 92,
+  "how_checked": "e-nabavki.gov.mk, the contract’s record, and Prizma (prizma.mk), 24 Dec 2026",
+  "double_check": "2026-12-21: changed. Checked on 24 Dec 2026: the portal says the contract was terminated on 3 Jun 2024. The text is corrected."
+ },
+ {
+  "kind": "finding",
+  "n": 6,
+  "claim": "The tables of the 2026 budget (revenue balance 3 pages, expenditure 5, special part 19) and the special part of the first revision (35 pages) hold text only as ",
+  "certainty": 88,
+  "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
+  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 7,
+  "claim": "The Statute and the Council’s Rules of Procedure are published as Word files that can be searched. The site has two versions of the Statute: one lists amendment",
+  "certainty": 80,
+  "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 8,
+  "claim": "Of 13 invitations to ordinary sessions published as news in 2026 (the 5th to the 19th session, extraordinary ones left out), 10 were published less than 7 days ",
+  "certainty": 85,
+  "how_checked": "the session notices on the site, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 9,
+  "claim": "On the “List of information of a public character”, 35 of 90 links lead nowhere: when you press them, nothing opens. Among them are all eight public-procurement",
+  "certainty": 90,
+  "how_checked": "checked on the page, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 10,
+  "claim": "None of five pages tested passes the automatic accessibility rules: all have “serious” failures (too little colour contrast, links without a name) and two also ",
+  "certainty": 88,
+  "how_checked": "automatic check in a browser (axe-core), 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 11,
+  "claim": "Two pages in the menu, “Map” and “Structure”, have only a title and a breadcrumb, no content (29 and 41 characters).",
+  "certainty": 92,
+  "how_checked": "checked on the page, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 12,
+  "claim": "The only “Privacy Policy” page is unchanged WordPress template text (“Suggested text”, “Our website address is: http://municipality.local”), in English. The con",
+  "certainty": 82,
+  "how_checked": "checked on the page, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 13,
+  "claim": "The site shows a cookie banner with a choice (“I agree / I do not agree”), but on a first visit, before any choice, the home page asks two outside statistics se",
+  "certainty": 80,
+  "how_checked": "checked in a browser, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 14,
+  "claim": "11 words on 14 pages of the site mix Latin and Cyrillic letters (for example “грaдоначалници”, “Годишнa сметкa”, “Решениe”); this hides them from search.",
+  "certainty": 90,
+  "how_checked": "checked on the page, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+ },
+ {
+  "kind": "finding",
+  "n": 15,
+  "claim": "The “Contact information” page gives the addresses of the inspection unit (environment inspection) and of the unit “Taxes, fees and other own revenue” on a free",
+  "certainty": 88,
+  "how_checked": "checked on the page, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 16,
+  "claim": "The “e-services” page says the municipality is “currently implementing” electronic services and that the list will “soon” be reachable through a banner. The pag",
+  "certainty": 75,
+  "how_checked": "checked on the page, 18 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+ },
+ {
+  "kind": "finding",
+  "n": 17,
+  "claim": "Tried with the keyboard alone on 19 December 2026. Menu: nothing shows that the “Menu” button is chosen; Enter opens the menu, but Tab passes over its links and",
+  "certainty": 85,
+  "how_checked": "tried with the keyboard alone, by a script in a browser, 19 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+ },
+ {
+  "kind": "finding",
+  "n": 18,
+  "claim": "On 19 December 2026 we looked through the links on the home page and searched the site for “пристапност”, “pristapnost” and “accessibility”, and looked through ",
+  "certainty": 80,
+  "how_checked": "a search of the site, by a script, 19 Dec 2026",
+  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+ },
+ {
+  "kind": "finding",
+  "n": 19,
+  "claim": "The crest on the home page, which is a link to the home page itself, has an empty description, so the link has no name. A screen reader cannot say where it lead",
+  "certainty": 90,
+  "how_checked": "checked in a browser, by a script, 19 Dec 2026",
+  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+ },
+ {
+  "kind": "finding",
+  "n": 33,
+  "claim": "The first revision of the 2026 budget is on the documents page as files from July 2026, but no post under its own headline was found. In the 192 posts from 30 J",
+  "certainty": 80,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 34,
+  "claim": "Of nine school sites in Aerodrom, a contact for protected reporting was found on one (Dimitar Vlahov). On five none was found (Blaže Koneski, Dimitar Makedonski",
+  "certainty": 80,
+  "how_checked": "checked on the schools’ websites, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 35,
+  "claim": "The contact form offers “Question” as a topic, but no published questions and answers were found. Checked on 22 December 2026.",
+  "certainty": 70,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 36,
+  "claim": "Request forms are files on the documents page, and the “E-services” page still says the services are coming. Whether a request must be brought in person was not",
+  "certainty": 80,
+  "how_checked": "checked on the page, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 37,
+  "claim": "A problem is reported through the picture “Report a problem!” on the home page. It leads to a chat page on an outside service (tawk.to), whose button is in Engl",
+  "certainty": 85,
+  "how_checked": "checked in a browser, 23 Dec 2026",
+  "double_check": "2026-12-21: changed. Checked on 23 Dec 2026: the finding was partly wrong and is corrected. “Report a problem!” on the home page leads to a chat page where no account is asked for up to the message button."
+ },
+ {
+  "kind": "finding",
+  "n": 38,
+  "claim": "The picture “Materials for the Council’s sessions” and the menu link lead to an address that asks for a sign-in: the answer is 401, “sign-in required”. Tried tw",
+  "certainty": 92,
+  "how_checked": "a test of the links, twice, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 39,
+  "claim": "The emergency number 112 was not found on the home page, in the text or in the pictures. Checked in a browser on 22 December 2026.",
+  "certainty": 90,
+  "how_checked": "checked in a browser, by a script, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 40,
+  "claim": "Ten official gazettes of 2026 were opened as Word files (nos. 10, 11, 12, 14 and 16 to 21), and all have searchable text. In no. 17 (21 October 2026) and no. 18",
+  "certainty": 85,
+  "how_checked": "the file was read, 22 Dec 2026",
+  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+ },
+ {
+  "kind": "finding",
+  "n": 20,
+  "claim": "Contract 20975/2023 (internet and website hosting, concluded on 11 December 2023) was increased by an annex from 378,544 to 379,488 denars: 0.2% more; the estim",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 21,
+  "claim": "Contract 08254/2023 (vehicle fuel (2023), concluded on 12 June 2023) was increased by an annex from 1,500,001 to 1,800,000 denars: 20% more, and above the estim",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 22,
+  "claim": "Contract 19848/2023 (saplings, concluded on 28 November 2023) was increased by an annex from 52,274 to 62,186 denars: 19% more; the estimated value was 95,580 d",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 23,
+  "claim": "Contract 18778/2023 (employment-agency services, concluded on 7 December 2023) was increased by an annex from 5,000,000 to 6,000,000 denars: 20% more, and above",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 24,
+  "claim": "Contract 02206/2024 (rented printers and copiers, concluded on 11 March 2024) was increased by an annex from 495,600 to 594,720 denars: 20% more, and above the ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 25,
+  "claim": "Contract 04975/2024 (electricity for the public company, concluded on 7 May 2024) was increased by an annex from 19,824,000 to 23,788,800 denars: 20% more, and ",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 26,
+  "claim": "Contract 08762/2024 (vehicle fuel (2024), concluded on 17 June 2024) was increased by an annex from 1,416,000 to 1,699,200 denars: 20% more, and above the estim",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 27,
+  "claim": "Contract 03564/2025 (cleaning supplies, concluded on 22 April 2025) was increased by an annex from 950,000 to 1,140,000 denars: 20% more, and above the estimate",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 28,
+  "claim": "Contract 02619/2024 (the Blaze Koneski school extension, concluded on 22 April 2024) was increased by an annex from 197,776,720 to 207,450,233 denars: 4.9% more",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 29,
+  "claim": "Contract 00193/2024 (the Izvorche kindergarten, concluded on 4 March 2024) had its value amended 3 times: from 119,655,025 to 125,104,360 denars (dated 6 May 20",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 30,
+  "claim": "Contract 09397/2025 (vehicle fuel (2025), concluded on 24 June 2025) was increased by an annex from 1,500,001 to 1,800,000 denars: 20% more, and above the estim",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 31,
+  "claim": "Contract 01078/2025 (mobile telephony, concluded on 11 March 2025) was increased by an annex from 2,200,000 to 2,640,000 denars: 20% more, and above the estimat",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ },
+ {
+  "kind": "finding",
+  "n": 32,
+  "claim": "Contract 06617/2026 (upkeep of benches and bins, concluded on 19 May 2026) was increased by an annex from 7,906,000 to 9,487,200 denars: 20% more, and above the",
+  "certainty": 95,
+  "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and aerodrom.gov.mk, 20 Dec 2026",
+  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+ }
+]

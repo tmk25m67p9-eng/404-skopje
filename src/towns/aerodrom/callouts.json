@@ -1,0 +1,261 @@
+{
+ "checked": "2026-12-18",
+ "contactUrl": "https://aerodrom.gov.mk/kontakt/",
+ "foiUrl": "https://aerodrom.gov.mk/%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+ "broken": [
+  {
+   "title": "Закон за локалната самоуправа",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Закон за слободен пристап до информации од јавен карактер",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Образование",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Социјална и детска заштита",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Култура",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Млади",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишни програми",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Програма за урбана опрема",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Начин на поднесување барање за пристап до информации (начин на поднесување усно и писмено барање за пристап до информации, како и барање под",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишен план за јавни набавки 2023 година",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2023 – прва измена",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2023 година – втора измена",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2023 – ТРЕТА ИЗМЕНА",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2024",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2024 – ПРВА ИЗМЕНА",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2024 – ВТОРА ИЗМЕНА",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "План за јавни набавки 2024 – ТРЕТА ИЗМЕНА",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Програми",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Планска програма",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Програма за урбана опрема",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Конкурси",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Извештај по Барања за слободен пристап до информации од јавен карактер",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишен извештај по Барања за слободен пристап до информации од јавен карактер од 1.1.2020 до 1.12.2020 година",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишен извештај по барања за слободен пристап до информации од јавен карактер од 1.1.2022 до 31.12.2022 година",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишен извештај по барања за слободен пристап до информации од јавен карактер од 1.1.2022 до 31.12.2022 година",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Извештај за работа на инспекциски служби",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишен извештај по барања за слободен пристап до информации до јавен карактер од 1.1.2023 до 31.12.2023 година",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Годишен план за 2025_Aerodrom _Fin",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Извештај II полугодие 2024_Fin",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Извештај за извршена проверка на објавени документи на веб страни на општини",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Сектор за уредување на градежно земјижте и заштита на животната средина Барање и одговор за слободен пристап до информации од јавен карактер",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Издадени правосилни одобренија за градење со барања поднесени од 1.1.2021",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Седници на Совет",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Офицер за заштита на личните податоци",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  },
+  {
+   "title": "Овластено лице за постапување по примени претставки и предлози согласно одредбите",
+   "page": "Листа на информации од јавен карактер",
+   "pageUrl": "https://aerodrom.gov.mk/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "#",
+   "reason": "The link leads to “#”, not to a document."
+  }
+ ],
+ "unreadable": [],
+ "late": [],
+ "opened": {
+  "linked": 494,
+  "opened": 459,
+  "notFound": 0,
+  "timedOut": 0,
+  "refused": 0
+ }
+}

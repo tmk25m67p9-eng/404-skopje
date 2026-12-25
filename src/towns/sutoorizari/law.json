@@ -1,0 +1,42 @@
+{
+ "note": "This place’s rows in the accessibility law block (src/components/AccessLaw.tsx). A row lists the findings behind “problem found”; “none” is a test that found nothing; an absent row reads “not checked”. “left”: failed results kept out of a row, with why. Filled and worded by the assistant; marked reviewed on 19 December 2026 without being read. Tested by tests/law.test.mjs.",
+ "rows": {
+  "pictures": {
+   "found": [
+    7
+   ]
+  },
+  "keyboard": {
+   "found": [
+    17
+   ]
+  },
+  "documents": {
+   "found": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "auto": {
+   "found": [
+    8
+   ]
+  },
+  "statement": {
+   "found": [
+    18
+   ]
+  },
+  "language": {
+   "none": true,
+   "note": {
+    "mk": "Прочитаните страници се означени со јазикот на кој се напишани.",
+    "en": "The pages read are marked with the language they are written in."
+   }
+  }
+ },
+ "left": {}
+}

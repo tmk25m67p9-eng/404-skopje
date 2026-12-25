@@ -1,0 +1,129 @@
+{
+ "budget-readable": {
+  "answer": "problem",
+  "findings": [
+   22
+  ]
+ },
+ "accounts-readable": {
+  "answer": "problem",
+  "findings": [
+   2,
+   3
+  ]
+ },
+ "quarterly-reports": {
+  "answer": "problem",
+  "findings": [
+   4
+  ]
+ },
+ "news-figures": {
+  "answer": "problem",
+  "findings": [
+   53
+  ]
+ },
+ "open-data": {
+  "answer": "problem",
+  "findings": [],
+  "duty": "opendata"
+ },
+ "gazette-readable": {
+  "answer": "problem",
+  "findings": [
+   1
+  ]
+ },
+ "rules-readable": {
+  "answer": "fine",
+  "date": "2026-12-22",
+  "note": "The Statute and the Council’s rules of procedure (consolidated text of April 2021, 35 pages, Albanian and Macedonian side by side) are published as text. Read 22 Dec 2026.",
+  "findings": []
+ },
+ "session-record": {
+  "answer": "problem",
+  "findings": [
+   7
+  ]
+ },
+ "hearing-notice": {
+  "answer": "problem",
+  "findings": [
+   52
+  ]
+ },
+ "decisions-announced": {
+  "answer": "unchecked",
+  "note": "The 2026 budget has its own post. The decisions of only one session (gazette 14 of 2026) were read, so the rest cannot be judged.",
+  "findings": []
+ },
+ "councillor-contact": {
+  "answer": "problem",
+  "findings": [
+   5
+  ]
+ },
+ "reporting-channel": {
+  "answer": "problem",
+  "findings": [
+   54
+  ]
+ },
+ "info-page": {
+  "answer": "problem",
+  "findings": [
+   8,
+   9,
+   11
+  ]
+ },
+ "school-reporting": {
+  "answer": "problem",
+  "findings": [
+   56
+  ],
+  "ratingWhy": "The check for this finding (ACT-04) rates a missing contact Substantial; the question’s default is Important."
+ },
+ "ask-answered": {
+  "answer": "na",
+  "note": "No form or page for sending questions was found on the site; the contact form shows only its code (finding 10). Checked 22 Dec 2026."
+ },
+ "private-data": {
+  "answer": "problem",
+  "held": "Found on 22 December 2026. No details are written in the project."
+ },
+ "online-services": {
+  "answer": "unchecked",
+  "note": "Requests are offered as Word files. A page for signing up for swimming lessons has an online form; it was not filled in. Checked 22 Dec 2026.",
+  "findings": []
+ },
+ "paper-forms": {
+  "answer": "problem",
+  "findings": [],
+  "duty": "services"
+ },
+ "report-problem": {
+  "answer": "problem",
+  "findings": [
+   10
+  ]
+ },
+ "home-links": {
+  "answer": "problem",
+  "findings": [
+   12
+  ]
+ },
+ "image-descriptions": {
+  "answer": "unchecked",
+  "note": "On the home page every linked picture has a name; some pictures without a link have no description, and whether they carry information was not judged. Checked 22 Dec 2026.",
+  "findings": []
+ },
+ "safety-info": {
+  "answer": "problem",
+  "findings": [
+   17
+  ]
+ }
+}

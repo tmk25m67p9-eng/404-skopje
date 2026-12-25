@@ -1,0 +1,168 @@
+/* =========================================================================================
+   Components and layout on the NL Design System: shell, cards, definition list, steps, tooltip, form helpers.
+   Utrecht supplies button, alert, breadcrumb, table, accordion, form-field and page-header/footer styles
+   (loaded from @utrecht/component-library-css); this file adds only what Utrecht does not have, from the same tokens.
+   ========================================================================================= */
+.k-container { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: var(--k-space-5); }
+.k-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.k-icon { flex: none; vertical-align: -0.2em; }
+body { margin: 0; font-family: var(--k-font-display); background: var(--k-surface); color: var(--k-ink); font-size: var(--k-fs-body); line-height: 1.6; }
+
+/* ---------- strips, header, navigation ---------- */
+.k-skip { position: absolute; left: -9999px; }
+.k-skip:focus { left: var(--k-space-3); top: var(--k-space-3); z-index: 20; }
+.k-strip { background: var(--k-surface-dark); color: var(--k-on-dark); font-size: var(--k-fs-body-sm); }
+.k-strip__in { display: flex; gap: var(--k-space-3); align-items: center; padding-block: var(--k-space-3); }
+.k-strip--warn { background: var(--k-warning-fill); color: var(--k-ink); }
+.k-lang { display: inline-flex; border: 1px solid var(--k-border-strong); border-radius: var(--k-radius); overflow: hidden; }
+.k-lang__btn { appearance: none; border: 0; background: var(--k-surface); color: var(--k-ink); font: inherit; font-weight: 600; font-size: var(--k-fs-label); padding: var(--k-space-2) var(--k-space-4); min-height: 2.5rem; cursor: pointer; }
+.k-lang__btn[aria-pressed="true"] { background: var(--k-primary); color: var(--k-on-dark); }
+@media (min-width: 992px) {
+  .k-lang { margin-inline-start: 0; }
+}
+
+/* ---------- breadcrumb, alert, buttons (Utrecht with project sizing) ---------- */
+.utrecht-breadcrumb-nav { margin-block-end: var(--k-space-4); }
+.utrecht-breadcrumb-nav__list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--k-space-2); font-size: var(--k-fs-body-sm); }
+.utrecht-breadcrumb-nav__item:not(:last-child)::after { content: "›"; margin-inline-start: var(--k-space-2); color: var(--k-ink-subtle); }
+.k-btn { display: inline-flex; align-items: center; gap: var(--k-space-2); text-decoration: none; justify-content: center; }
+.k-btn--lg { padding-block: var(--k-space-4); padding-inline: var(--k-space-6); font-size: var(--k-fs-body); }
+.k-btn--sm { padding-block: var(--k-space-2); padding-inline: var(--k-space-4); font-size: var(--k-fs-body-sm); }
+.k-btn--full { width: 100%; }
+.k-btn--on-dark { color: var(--k-on-dark) !important; border-color: color-mix(in srgb, var(--k-on-dark) 60%, transparent) !important; background: transparent !important; }
+@media (hover: hover) { .k-btn--on-dark:hover { border-color: var(--k-on-dark) !important; background: color-mix(in srgb, var(--k-on-dark) 10%, transparent) !important; } }
+.hero .utrecht-button--primary-action { background: var(--k-accent-on-dark); border-color: var(--k-accent-on-dark); color: var(--k-ink); }
+@media (hover: hover) { .hero .utrecht-button--primary-action:hover { background: var(--k-on-dark); border-color: var(--k-on-dark); color: var(--k-ink); } }
+
+/* ---------- table ---------- */
+.k-table { width: 100%; border-collapse: collapse; }
+.k-table .utrecht-table__header-cell { background: var(--k-surface-muted); text-align: start; }
+.k-table .utrecht-table__cell, .k-table .utrecht-table__header-cell { padding: var(--k-space-3) var(--k-space-4); border-bottom: 1px solid var(--k-border); vertical-align: top; }
+
+/* ---------- accordion (Utrecht markup) ---------- */
+.utrecht-accordion { border: 1px solid var(--k-border); border-radius: var(--k-radius); overflow: hidden; }
+.utrecht-accordion__section + .utrecht-accordion__section { border-top: 1px solid var(--k-border); }
+.utrecht-accordion__header { margin: 0; font-size: inherit; font-family: inherit; letter-spacing: 0; }
+.utrecht-accordion__button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: var(--k-space-4); padding: var(--k-space-4) var(--k-space-5); background: var(--k-surface); border: 0; font: inherit; font-weight: 600; color: var(--k-ink); text-align: start; cursor: pointer; }
+@media (hover: hover) { .utrecht-accordion__button:hover { background: var(--k-surface-muted); } }
+.utrecht-accordion__button[aria-expanded="true"] .k-chev { transform: rotate(180deg); }
+.utrecht-accordion__panel { padding: var(--k-space-4) var(--k-space-5) var(--k-space-5); }
+
+/* ---------- form fields ---------- */
+.utrecht-form-field { display: grid; gap: var(--k-space-2); margin-block-end: var(--k-space-4); }
+.utrecht-form-label { font-weight: 600; font-size: var(--k-fs-body-sm); }
+.utrecht-textbox, .utrecht-select, .utrecht-textarea { width: 100%; max-width: 100%; }
+.utrecht-pagination { display: flex; gap: var(--k-space-4); align-items: center; justify-content: center; margin-block: var(--k-space-5); }
+
+/* ---------- cards (not in Utrecht; built from the same tokens) ---------- */
+.k-card { position: relative; display: flex; flex-direction: column; background: var(--k-surface-raised); border: 1px solid var(--k-border); border-radius: var(--k-radius-lg); overflow: hidden; height: 100%; }
+@media (hover: hover) { .k-card--stretch:hover { border-color: var(--k-primary); box-shadow: var(--k-shadow); } }
+.k-card__icon { padding: var(--k-space-6) var(--k-space-6) 0; color: var(--k-primary); }
+.k-card__body { padding: var(--k-space-5) var(--k-space-6) var(--k-space-6); display: flex; flex-direction: column; gap: var(--k-space-3); flex: 1; }
+.k-card__title { margin: 0; font-size: var(--k-fs-h3); line-height: 1.25; }
+.k-card__desc { margin: 0; color: var(--k-ink-soft); }
+.k-card__link { margin-top: auto; padding-top: var(--k-space-3); }
+.k-card__link a { font-weight: 700; color: var(--k-primary); }
+.k-card--stretch .k-card__link a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.k-card--stretch .k-card__link a:focus-visible::after { outline: 3px solid var(--k-ink); outline-offset: -3px; }
+
+/* ---------- definition list: term and value side by side, labels always visible ---------- */
+.k-dl { margin: 0; border: 1px solid var(--k-border); border-radius: var(--k-radius); }
+.k-dl__row { display: grid; gap: var(--k-space-2); padding: var(--k-space-4) var(--k-space-5); border-bottom: 1px solid var(--k-border); }
+.k-dl__row:last-child { border-bottom: 0; }
+@media (min-width: 768px) { .k-dl__row { grid-template-columns: 14rem 1fr; gap: var(--k-space-5); } }
+.k-dl__term { font-weight: 700; color: var(--k-ink-soft); margin: 0; }
+.k-dl__data { margin: 0; }
+
+/* ---------- steps ---------- */
+.k-steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: var(--k-space-5); }
+.k-step { counter-increment: step; display: grid; grid-template-columns: 2.25rem 1fr; column-gap: var(--k-space-4); }
+.k-step::before { content: counter(step); grid-row: span 2; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--k-primary); color: var(--k-on-dark); display: grid; place-items: center; font-weight: 700; }
+.k-step__h { align-self: center; } .k-step__b { grid-column: 2; color: var(--k-ink-soft); overflow-wrap: anywhere; }
+
+/* ---------- tooltip: on hover and on keyboard focus ---------- */
+.k-tip { position: relative; display: inline-flex; }
+.k-tip__text { display: none; position: absolute; bottom: calc(100% + 6px); left: 0; z-index: 30; width: max-content; max-width: min(18rem, 80vw); padding: var(--k-space-2) var(--k-space-3); border-radius: var(--k-radius); background: var(--k-ink); color: var(--k-on-dark); font-size: var(--k-fs-body-sm); font-weight: 400; line-height: 1.4; pointer-events: none; }
+.k-tip:hover .k-tip__text, .k-tip:focus-within .k-tip__text { display: block; }
+.pill--solid.pill--danger { background: var(--k-danger); color: var(--k-on-dark); border-color: var(--k-danger); }
+.pill--solid.pill--warning { background: var(--k-warning-fill); color: var(--k-ink); border-color: var(--k-warning-fill); }
+.pill--solid.pill--neutral { background: var(--k-ink-soft); color: var(--k-on-dark); border-color: var(--k-ink-soft); }
+.pill--solid.pill--primary { background: var(--k-primary); color: var(--k-on-dark); border-color: var(--k-primary); }
+.pill--solid.pill--success { background: var(--k-success); color: var(--k-on-dark); border-color: var(--k-success); }
+
+.utrecht-checkbox { width: 1.25rem; height: 1.25rem; flex: none; accent-color: var(--k-primary); }
+.utrecht-select, .utrecht-textbox { min-height: 2.75rem; }
+
+.k-tablewrap { max-width: 100%; overflow-x: auto; }
+.k-tablewrap:focus-visible { outline: 3px solid var(--k-ink); outline-offset: 2px; }
+.rtable th, .rtable td { overflow-wrap: anywhere; min-width: 0; }
+@media (max-width: 991px) { .k-lang { margin-inline-start: auto; } }
+.utrecht-breadcrumb-nav__item { display: inline-flex; align-items: center; }
+
+/* ---------- readable editions and transcripts ---------- */
+.k-ocrpage { border: 1px solid var(--k-border); border-radius: var(--k-radius); overflow: hidden; scroll-margin-top: var(--k-space-6); }
+.k-ocrpage__h { display: flex; justify-content: space-between; gap: var(--k-space-4); align-items: baseline; flex-wrap: wrap; padding: var(--k-space-3) var(--k-space-5); background: var(--k-surface-muted); border-bottom: 1px solid var(--k-border); }
+.k-ocrpage__h h3 { margin: 0; font-size: var(--k-fs-body); }
+.k-ocrpage__t { margin: 0; padding: var(--k-space-5); white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: var(--k-fs-body-sm); line-height: 1.55; }
+mark { background: var(--k-warning-fill); color: var(--k-ink); padding: 0 .1em; }
+.k-time { font-variant-numeric: tabular-nums; font-weight: 700; margin-inline-end: var(--k-space-3); white-space: nowrap; }
+.k-tblock { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--k-space-3); padding: var(--k-space-3) 0; border-bottom: 1px solid var(--k-border); }
+@media (max-width: 575px) { .k-tblock { grid-template-columns: 1fr; gap: 0; } }
+.k-tblock p { margin: 0; }
+.k-votes { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.k-votes li { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--k-space-3); padding: var(--k-space-3) 0; border-bottom: 1px solid var(--k-border); }
+@media (max-width: 575px) { .k-votes li { grid-template-columns: 1fr; gap: 0; } }
+
+/* ---------- duties register ---------- */
+.k-duties { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--k-space-4); }
+.k-duty { display: grid; gap: var(--k-space-2); padding: var(--k-space-5) var(--k-space-6); background: var(--k-surface-raised); border: 1px solid var(--k-border); border-left: 8px solid var(--k-border-strong); border-radius: var(--k-radius); }
+.k-duty--missing { border-left-color: var(--k-danger); } .k-duty--partly { border-left-color: var(--k-warning-fill); } .k-duty--present { border-left-color: var(--k-success); }
+.k-duty__top { display: flex; gap: var(--k-space-4); align-items: center; flex-wrap: wrap; }
+.k-duty__what { margin: 0; font-size: var(--k-fs-h3); line-height: 1.3; }
+.k-duty__note { margin: 0; color: var(--k-ink-soft); }
+.k-duty__foot { display: flex; gap: var(--k-space-5); align-items: center; flex-wrap: wrap; margin-top: var(--k-space-2); font-weight: 600; }
+
+/* ---------- tags used to scan and filter lists ---------- */
+.pill--toggle { cursor: pointer; font-family: inherit; }
+@media (hover: hover) { .pill--toggle:hover { border-color: currentColor; box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 18%, transparent); } }
+.pill--toggle[aria-pressed="true"] { background: var(--k-ink); border-color: var(--k-ink); color: var(--k-on-dark); }
+.pill--toggle[aria-pressed="true"].pill--danger { background: var(--k-danger); border-color: var(--k-danger); }
+
+/* breadcrumb: Utrecht pads links (a touch target) but not the current-page text, so the last item sat higher than the rest; both get the same box */
+.utrecht-breadcrumb-nav__link, .utrecht-breadcrumb-nav__text { display: block; padding-block: var(--k-space-2); line-height: 1.4; }
+.utrecht-breadcrumb-nav__text { color: var(--k-ink); font-weight: 600; }
+.utrecht-breadcrumb-nav__item { align-items: center; }
+.utrecht-breadcrumb-nav__list { gap: 0 var(--k-space-3); }
+.pagehead .utrecht-breadcrumb-nav { margin-bottom: var(--k-space-4); }
+
+/* Cross-links: three typed slots (see the evidence, do something, read next), and plain link lists on topic pages. */
+.readnext__list{list-style:none;padding:0;margin:var(--k-space-sm,.75rem) 0;display:grid;gap:1rem}
+.readnext__list>li{display:grid;grid-template-columns:minmax(9rem,12rem) 1fr;gap:.25rem 1rem;align-items:start}
+.readnext__k{font-weight:600;color:var(--k-ink,inherit)}
+.readnext__list ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.linklist{list-style:none;padding:0;margin:var(--k-space-sm,.75rem) 0;display:grid;gap:.5rem}
+.linklist li{display:flex;gap:.5rem;align-items:baseline;flex-wrap:wrap}
+.linklist--places li{display:block}
+.linklist--places strong{display:block}
+@media (min-width:600px){.linklist--places li{display:grid;grid-template-columns:9rem 1fr;gap:1rem}}
+.morelinks summary{display:inline-flex;align-items:center;gap:.5rem;min-block-size:44px;font-weight:600;color:var(--sm-blue);cursor:pointer}
+.morelinks summary::-webkit-details-marker{display:none}
+.morelinks summary::after{content:"+";font-weight:400;font-size:1.25em}
+.morelinks[open] summary::after{content:"−"}
+@media (max-width:640px){.readnext__list>li{grid-template-columns:1fr}}
+
+/* Tables that become cards on a phone (class k-stack): the column heading is printed in front of each value (data-label, set by useStackLabels). */
+@media (max-width: 700px) {
+  .k-stack { overflow: visible; }
+  .k-stack table, .k-stack tbody, .k-stack tr, .k-stack td, .k-stack th { display: block; width: 100%; }
+  .k-stack thead, .k-stack tr:has(> th[scope="col"]) { position: absolute; left: -9999px; }
+  .k-stack td, .k-stack th, .k-stack tr { block-size: auto; height: auto; }
+  .k-stack tr { border: 1px solid var(--k-border); border-radius: var(--k-radius, 8px); margin-block-end: var(--k-space-3); padding: var(--k-space-2) 0; }
+  .k-stack td, .k-stack th[scope="row"] { border-bottom: 0; padding-block: var(--k-space-2); }
+  .k-stack caption { display: block; width: 100%; text-align: start; }
+  .k-stack td::before { content: attr(data-label); display: block; font-size: 0.8125rem; font-weight: 600; color: var(--k-text-muted, inherit); }
+  .k-stack td[data-label=""]::before { display: none; }
+}
+/* just above the phone menu the seven items and the language switch must still share one row */
+@media (min-width: 992px) and (max-width: 1199px) { /* still read out */
+}

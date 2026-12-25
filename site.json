@@ -1,0 +1,23 @@
+{
+  "area": {
+    "corrections": "404.dn9q7@simplelogin.com",
+    "mostlyUnread": true,
+    "name": { "mk": "Скопје", "en": "Skopje" },
+    "scope": {
+      "mk": "сајтовите на Град Скопје и на неговите општини",
+      "en": "the websites of the City of Skopje and its municipalities"
+    },
+    "notPartOf": {
+      "mk": "Не е дел од Град Скопје или од неговите општини и не е политичка партија.",
+      "en": "Not part of the City of Skopje or its municipalities, and not a political party."
+    },
+    "choose": { "mk": "Изберете општина", "en": "Choose a municipality" },
+    "counted": { "mk": "Меѓу нив го броиме и Градот Скопје.", "en": "The City of Skopje is counted among them." },
+    "title": { "mk": "Имате право да знаете. Градот има обврска да покаже.", "en": "You have the right to know. The City has the duty to show." },
+    "share": "skopje",
+    "address": "https://404skopje.com",
+    "code": "https://github.com/tmk25m67p9-eng/404-skopje"
+  },
+  "first": "skopje",
+  "places": ["skopje", "aerodrom", "butel", "cair", "centar", "gazibaba", "gpetrov", "karpos", "kiselavoda", "saraj", "sutoorizari"]
+}

@@ -1,0 +1,101 @@
+{
+ "aerodrom": {
+  "name": {
+   "mk": "Аеродром",
+   "en": "Aerodrom"
+  },
+  "site": "https://aerodrom.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "butel": {
+  "name": {
+   "mk": "Бутел",
+   "en": "Butel"
+  },
+  "site": "https://opstinabutel.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "gazibaba": {
+  "name": {
+   "mk": "Гази Баба",
+   "en": "Gazi Baba"
+  },
+  "site": "https://gazibaba.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "gpetrov": {
+  "name": {
+   "mk": "Ѓорче Петров",
+   "en": "Gjorče Petrov"
+  },
+  "site": "https://opstinagpetrov.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "karpos": {
+  "name": {
+   "mk": "Карпош",
+   "en": "Karpoš"
+  },
+  "site": "https://karpos.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "kiselavoda": {
+  "name": {
+   "mk": "Кисела Вода",
+   "en": "Kisela Voda"
+  },
+  "site": "https://kiselavoda.gov.mk",
+  "wordpress": false,
+  "checked": "2026-11-19"
+ },
+ "saraj": {
+  "name": {
+   "mk": "Сарај",
+   "en": "Saraj"
+  },
+  "site": "https://saraj.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "centar": {
+  "name": {
+   "mk": "Центар",
+   "en": "Centar"
+  },
+  "site": "https://www.centar.gov.mk",
+  "wordpress": false,
+  "checked": "2026-11-19"
+ },
+ "cair": {
+  "name": {
+   "mk": "Чаир",
+   "en": "Čair"
+  },
+  "site": "https://cair.gov.mk",
+  "wordpress": true,
+  "checked": "2026-11-19"
+ },
+ "sutoorizari": {
+  "name": {
+   "mk": "Шуто Оризари",
+   "en": "Šuto Orizari"
+  },
+  "site": "https://sutoorizari.gov.mk",
+  "wordpress": false,
+  "checked": "2026-11-19"
+ },
+ "skopje": {
+  "name": {
+   "mk": "Град Скопје",
+   "en": "City of Skopje"
+  },
+  "site": "https://skopje.gov.mk",
+  "wordpress": false,
+  "checked": "2026-11-19"
+ }
+}

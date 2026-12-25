@@ -1,0 +1,48 @@
+{
+  "about": "The questions every municipality answers, so that municipalities are checked like for like. Answers are in src/towns/<town>/checklist.json; scripts/check-checklist.mjs is the gate. weight is the default rating (1 substantial, 2 important, 3 small): a finding that answers a question with 'problem' takes it, unless the answer says why not.",
+  "ratingsStatus": "proposed",
+  "questions": [
+    { "id": "budget-readable", "topic": "Money", "ask": "Can this year's budget be searched in Macedonian?", "problem": "The adopted budget is a scan, or its text has Latin or wrong letters.", "weight": 1 },
+    { "id": "accounts-readable", "topic": "Money", "ask": "Can the latest final accounts and annual budget report be searched?", "problem": "The latest accounts or annual report are scans, or have the wrong letters.", "weight": 1 },
+    { "id": "quarterly-reports", "topic": "Money", "ask": "Can a resident find and search the quarterly budget reports?", "problem": "A report that is due is missing from its page, or recent reports cannot be searched.", "weight": 2 },
+    { "id": "news-figures", "topic": "Money", "ask": "Do the news posts about the budget agree with the official figures?", "problem": "A post gives an amount, a name for an amount, or a direction of change that the official document contradicts.", "weight": 1 },
+    { "id": "open-data", "topic": "Money", "ask": "Is open data published and up to date?", "problem": "Open data is missing, has stopped, or describes a council or year that has passed.", "weight": 2 },
+    { "id": "gazette-readable", "topic": "Decisions", "ask": "Can this year's official gazettes be searched?", "problem": "Recent gazette issues are scans, or have the wrong letters.", "weight": 1 },
+    { "id": "rules-readable", "topic": "Decisions", "ask": "Can the Statute and the Council's rules be searched?", "problem": "Either document is a scan, or has the wrong letters.", "weight": 2 },
+    { "id": "session-record", "topic": "Decisions", "ask": "Can a resident read what was said and decided at council sessions?", "problem": "Sessions lack readable minutes or a summary: video only, missing minutes, pages that stop, or recordings that cannot be opened.", "weight": 1 },
+    { "id": "hearing-notice", "topic": "Decisions", "ask": "Are public hearings and sessions announced early enough, at a time residents can attend?", "problem": "Notice is shorter than the law or the Statute asks, or a few hours or a day.", "weight": 1 },
+    { "id": "decisions-announced", "topic": "Decisions", "ask": "Is a decision with a large local effect announced plainly?", "problem": "Such a decision appears only inside an agenda or a longer post.", "weight": 1 },
+    { "id": "councillor-contact", "topic": "Rights", "ask": "Can every councillor be reached at an official address?", "problem": "Councillors have no address, or only private mailboxes.", "weight": 1 },
+    { "id": "reporting-channel", "topic": "Rights", "ask": "Does the page for reporting corruption also name a body outside the municipality?", "problem": "The page names only people inside the municipality, or there is no page.", "weight": 1 },
+    { "id": "info-page", "topic": "Rights", "ask": "Is the page on free access to public information current and usable?", "problem": "The list of information, the officer's contact or the latest annual report is missing, old or broken.", "weight": 1 },
+    { "id": "school-reporting", "topic": "Rights", "ask": "Do the municipality's schools name whom to report wrongdoing to?", "problem": "A school gives no contact for protected reporting, or a template in its place.", "weight": 2 },
+    { "id": "ask-answered", "topic": "Rights", "ask": "If residents can send the municipality questions, are the answers published?", "problem": "There is a form for questions and no question or answer is ever shown.", "weight": 2 },
+    { "id": "private-data", "topic": "Privacy", "ask": "Do published documents keep private individuals' personal data out?", "problem": "Decisions or gazettes publish private individuals' full names or other personal data without need. Count them; do not repeat them.", "weight": 1 },
+    { "id": "online-services", "topic": "Services", "ask": "Can any municipal service be completed online?", "problem": "No service can be completed online, or the page for it is empty.", "weight": 2 },
+    { "id": "paper-forms", "topic": "Services", "ask": "Can a request be made without printing a form and taking it to a counter?", "problem": "Requests need a printed form, copies or a visit.", "weight": 2 },
+    { "id": "report-problem", "topic": "Services", "ask": "Can a resident report a local problem online, easily?", "problem": "The link does not work, reporting needs steps such as a control code, or reports are never shown.", "weight": 1 },
+    { "id": "home-links", "topic": "Websites", "ask": "Do the home page's banners and shortcuts lead to a working page?", "problem": "One or more main banners or shortcuts reach no page, an unregistered address or a service that does not answer.", "weight": 1 },
+    { "id": "image-descriptions", "topic": "Websites", "ask": "Do images have descriptions a screen reader can read?", "problem": "Most images, or the images that carry links, have no description.", "weight": 1 },
+    { "id": "safety-info", "topic": "Safety", "ask": "Are emergency warnings and the number 112 easy to find?", "problem": "The home pages show neither warnings nor 112.", "weight": 1 }
+  ],
+  "excluded": {
+    "kiselavoda": { "1": "Hidden content on the site that is not the municipality’s own (BAS-09, rated substantial on 21 Dec 2026). No shared question asks it; adding one would need every place to answer it.", "16": "A script on the site that is not the municipality’s own (BAS-09, rated substantial on 22 Dec 2026). No shared question asks it; adding one would need every place to answer it." },
+    "gazibaba": { "1": "Content on the site that is not the municipality’s own (BAS-09, rated substantial on 20 Dec 2026). No shared question asks it; adding one would need every place to answer it." },
+    "butel": {
+      "1": "Content or code on the site that is not the municipality’s own (BAS-09, rated substantial on 20 Dec 2026). No shared question asks it; adding one would need every place to answer it.",
+      "2": "Content or code on the site that is not the municipality’s own (BAS-09, rated substantial on 20 Dec 2026). No shared question asks it; adding one would need every place to answer it.",
+      "6": "Content or code on the site that is not the municipality’s own (BAS-09, rated substantial on 20 Dec 2026). No shared question asks it; adding one would need every place to answer it.",
+      "9": "Gaps or wrong files in the list of official gazettes. No shared question asks it (gazette-readable asks only whether the issues can be searched); adding one would need every place to answer it."
+    },
+    "gpetrov": {
+      "8": "Gaps or wrong files in the list of official gazettes. No shared question asks it (gazette-readable asks only whether the issues can be searched); adding one would need every place to answer it."
+    },
+    "centar": {
+      "73": "Whether schools and kindergartens publish financial plans and accounts. No shared question asks it; adding one would need every checked place to answer it. Proposed, not decided."
+    },
+    "karpos": {
+      "49": "Whether schools publish financial plans and final accounts in a form that can be read. No shared question asks it; adding one would need every checked place to answer it. Proposed, not decided (see Centar 73).",
+      "58": "Whether schools publish financial plans and final accounts in a form that can be read. No shared question asks it; adding one would need every checked place to answer it. Proposed, not decided (see Centar 73)."
+    }
+  }
+}

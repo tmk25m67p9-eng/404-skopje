@@ -1,0 +1,67 @@
+[
+ {
+  "id": "oou-kiro-gligorov",
+  "name": "ООУ „Киро Глигоров“",
+  "url": "https://ooukirogligorov.edu.mk/"
+ },
+ {
+  "id": "oou-kiril-metodij",
+  "name": "ООУ „Св. Кирил и Методиј“",
+  "url": "https://oukimcentar.edu.mk/"
+ },
+ {
+  "id": "oou-goce-delcev",
+  "name": "ООУ „Гоце Делчев“",
+  "url": "https://www.gocedelcev.edu.mk/"
+ },
+ {
+  "id": "oou-dimitar-miladinov",
+  "name": "ООУ „Димитар Миладинов“",
+  "url": "https://ooudimitarmiladinov.edu.mk/"
+ },
+ {
+  "id": "oou-pestaloci",
+  "name": "ООУ „Јохан Хајнрих Песталоци“",
+  "url": "http://ooupestaloci.edu.mk/"
+ },
+ {
+  "id": "oou-11-oktomvri",
+  "name": "ООУ „11 Октомври“",
+  "url": "https://oou11oktomvricentar.edu.mk/"
+ },
+ {
+  "id": "oou-kole-nedelkovski",
+  "name": "ООУ „Коле Неделковски“",
+  "url": "http://www.oukolenedelkovski.edu.mk/"
+ },
+ {
+  "id": "oou-koco-racin",
+  "name": "ООУ „Кочо Рацин“",
+  "url": "https://kocoracin.edu.mk/"
+ },
+ {
+  "id": "gradinka-13-noemvri",
+  "name": "ЈУДГ „13 Ноември“",
+  "url": "https://13noemvri.mk/"
+ },
+ {
+  "id": "gradinka-koco-racin",
+  "name": "ЈУДГ „Кочо Рацин“",
+  "url": "https://www.gradinkakocoracin.mk/"
+ },
+ {
+  "id": "gradinka-korcagin",
+  "name": "ЈУДГ „Раде Јовчевски Корчагин“",
+  "url": "https://korcagin.mk/"
+ },
+ {
+  "id": "poc",
+  "name": "ЈП „Паркинзи на Општина Центар“",
+  "url": "https://poc.mk/"
+ },
+ {
+  "id": "jadro",
+  "name": "КСП „Центар-Јадро“",
+  "url": "https://centarjadro.mk/"
+ }
+]

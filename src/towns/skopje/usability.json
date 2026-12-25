@@ -1,0 +1,68 @@
+{
+  "town": "skopje",
+  "schema": 1,
+  "path": [],
+  "search": [],
+  "people": null,
+  "proxies": {
+    "measured": "2026-12-18",
+    "conditions": {
+      "phone": "375 x 812, touch",
+      "desktop": "1280 x 900",
+      "slowConnection": {
+        "latencyMs": 150,
+        "downKbps": 1600,
+        "upKbps": 750,
+        "timeoutMs": 60000
+      },
+      "userAgent": "404-kit/1.0"
+    },
+    "lix": "LIX = average words per sentence + share of words longer than six letters. Under 30 very easy, 30-40 easy, 40-50 medium, 50-60 hard, over 60 very hard. The bands were set for Swedish and Latin-script languages: for Macedonian read it as a comparison between pages, not as a grade. A page break between list items or headings counts as the end of a sentence.",
+    "pages": [
+      {
+        "version": "today",
+        "site": "opstina",
+        "url": "https://skopje.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-18",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 390,
+          "tapTargets": 67,
+          "smallTapTargets": 33,
+          "bodyTextPx": 16,
+          "mainTextPx": 16,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 36144,
+          "loadMs": 58264,
+          "timedOut": false,
+          "bytes": 11369716,
+          "requests": 57
+        },
+        "navigation": {
+          "topLevelItems": 9,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      }
+    ],
+    "consistency": {
+      "today": {
+        "sitesRead": 1,
+        "navigationLayouts": 1,
+        "searchBoxes": 0,
+        "sitesWithoutSearchBox": 1,
+        "phoneNumberFormats": 0,
+        "phoneFormats": [],
+        "checked": "2026-12-18"
+      }
+    }
+  },
+  "updated": "2026-12-18"
+}

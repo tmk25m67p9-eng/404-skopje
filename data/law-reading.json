@@ -1,0 +1,101 @@
+{
+ "note": "Results behind the accessibility law block rows that have no finding. Read on the public sites (one request at a time, robots.txt obeyed, agent 404-kit/1.0) or taken from kit/audits/. Each “problem” here has a finding, written on 19 December 2026. NOT reviewed by a person.",
+ "places": {
+  "aerodrom": {
+   "statement": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Home page links, the site's search for пристапност, pristapnost and accessibility, its public search interface and page list (74 pages listed). No accessibility statement found."
+   },
+   "language": {
+    "result": "none",
+    "date": "2026-12-19",
+    "how": "Marked mk-MK. 5 pages."
+   },
+   "pictures": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Home page: a linked picture (the logo link) has an empty description, so the link has no name."
+   }
+  },
+  "butel": {
+   "statement": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Home page links, the site's search for пристапност, pristapnost and accessibility, its public search interface and page list (0 pages listed). No accessibility statement found."
+   },
+   "language": {
+    "result": "none",
+    "date": "2026-12-19",
+    "how": "Marked mk-MK. 5 pages."
+   },
+   "pictures": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Home page: a linked logo has an empty description, so the link has no name; it leads to the theme's demo site."
+   },
+   "auto": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Automatic rules (axe-core) on 5 pages: links with no name (serious) and weak contrast (serious) on every page."
+   }
+  },
+  "karpos": {
+   "statement": {
+    "result": "none",
+    "date": "2026-12-24",
+    "how": "The municipality’s own statement, linked from the foot of every page read, dated 20 December 2026: what is not accessible, why and with what alternative, reporting a barrier, the ministry in charge. On 19 December 2026 none was found."
+   },
+   "keyboard": {
+    "result": "none",
+    "date": "2026-12-24",
+    "how": "Menu, search, a document, a form and the cookie notice, by a script with the keyboard alone (docs/wiki/pages/992-keyboard-check.md). On 19 December 2026 four of the five tasks failed."
+   }
+  },
+  "skopje": {
+   "statement": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Home page links and the site's own search (/Search) for пристапност, pristapnost and accessibility. No accessibility statement found."
+   },
+   "language": {
+    "result": "none",
+    "date": "2026-12-19",
+    "how": "Marked mk. 5 pages, kit/audits/skopje-checks.json, 18 Dec; home page read again 19 Dec."
+   }
+  },
+  "sutoorizari": {
+   "statement": {
+    "result": "problem",
+    "date": "2026-12-19",
+    "how": "Home page links, and the address search for the same three words. No search, search interface or page list was found. No accessibility statement found."
+   },
+   "language": {
+    "result": "none",
+    "date": "2026-12-19",
+    "how": "Marked mk-MK. home page, kit/audits/sutoorizari-checks.json 18 Dec and again 19 Dec."
+   }
+  },
+  "gazibaba": {
+   "language": {
+    "result": "none",
+    "date": "2026-12-18",
+    "how": "Marked mk-MK; mk-mk and en-gb on the business site, matching the text. 10 pages, kit/audits/gazibaba-checks.json, 18 Dec."
+   }
+  },
+  "saraj": {
+   "language": {
+    "result": "none",
+    "date": "2026-12-18",
+    "how": "Marked sq-AL (Albanian home page). 5 pages, kit/audits/saraj-checks.json, 18 Dec."
+   }
+  },
+  "kiselavoda": {
+   "language": {
+    "result": "none",
+    "date": "2026-12-22",
+    "how": "Marked mk-MK, and the text is Macedonian. 5 pages, kit/audits/kiselavoda-browser.json; the same mark on 21 pages on 20 Dec. The English version behind the flag was not tested."
+   }
+  }
+ }
+}

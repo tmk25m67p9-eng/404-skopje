@@ -1,0 +1,70 @@
+{
+  "town": "sutoorizari",
+  "schema": 1,
+  "path": [],
+  "search": [],
+  "people": null,
+  "proxies": {
+    "measured": "2026-12-18",
+    "conditions": {
+      "phone": "375 x 812, touch",
+      "desktop": "1280 x 900",
+      "slowConnection": {
+        "latencyMs": 150,
+        "downKbps": 1600,
+        "upKbps": 750,
+        "timeoutMs": 60000
+      },
+      "userAgent": "404-kit/1.0"
+    },
+    "lix": "LIX = average words per sentence + share of words longer than six letters. Under 30 very easy, 30-40 easy, 40-50 medium, 50-60 hard, over 60 very hard. The bands were set for Swedish and Latin-script languages: for Macedonian read it as a comparison between pages, not as a grade. A page break between list items or headings counts as the end of a sentence.",
+    "pages": [
+      {
+        "version": "today",
+        "site": "opstina",
+        "url": "https://sutoorizari.gov.mk/",
+        "kind": "home",
+        "tasks": [],
+        "checked": "2026-12-18",
+        "format": "html",
+        "phone": {
+          "viewportMeta": true,
+          "layoutWidth": 380,
+          "tapTargets": 58,
+          "smallTapTargets": 18,
+          "bodyTextPx": 14,
+          "mainTextPx": 15,
+          "scrollsSideways": true,
+          "frames": false,
+          "menu": "opens with a button"
+        },
+        "load": {
+          "mainVisibleMs": 12884,
+          "loadMs": 13884,
+          "timedOut": false,
+          "bytes": 2500672,
+          "requests": 84
+        },
+        "navigation": {
+          "topLevelItems": 8,
+          "searchVisible": false,
+          "searchOffered": false
+        }
+      }
+    ],
+    "consistency": {
+      "today": {
+        "sitesRead": 1,
+        "navigationLayouts": 1,
+        "searchBoxes": 0,
+        "sitesWithoutSearchBox": 1,
+        "phoneNumberFormats": 1,
+        "phoneFormats": [
+          "+99999999-999"
+        ],
+        "checked": "2026-12-18"
+      }
+    }
+  },
+  "updated": "2026-12-18"
+}

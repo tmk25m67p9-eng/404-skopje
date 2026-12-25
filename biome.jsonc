@@ -1,0 +1,28 @@
+// The linter (npm run lint). It is here to catch likely mistakes, so rules that only express a style, or that flag
+// something this project does on purpose, are off. The formatter is off until after the launch.
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "files": { "includes": ["src/**/*.ts", "src/**/*.tsx", "scripts/**/*.mjs", "kit/**/*.mjs", "tests/**/*.mjs", "vite.config.ts", "!!**/.claude"] },
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      // style only
+      "style": { "useTemplate": "off", "noNonNullAssertion": "off" },
+      "complexity": { "useOptionalChain": "off", "noUselessFragments": "off", "noUselessEscapeInRegex": "off" },
+      "performance": { "useDomNodeTextContent": "off" },
+      "suspicious": {
+        "noArrayIndexKey": "off", // the lists indexed this way are fixed texts that are never reordered
+        "useIterableCallbackReturn": "off", // short forEach arrows
+        "noAssignInExpressions": "off" // ??= inside an expression
+      },
+      "a11y": {
+        "noNoninteractiveTabindex": "off", // on purpose: a table that scrolls sideways must be reachable by keyboard
+        "useValidAnchor": "off", // real links that also close a menu or move focus
+        "useSemanticElements": "off" // checked in the browser by npm run test:pages instead
+      }
+    }
+  }
+}

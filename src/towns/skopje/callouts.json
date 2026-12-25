@@ -1,0 +1,77 @@
+{
+ "checked": "2026-12-18",
+ "broken": [
+  {
+   "title": "Младинска картичка",
+   "page": "Насловна (копче)",
+   "pageUrl": "https://skopje.gov.mk/",
+   "url": "https://skopje.gov.mk/mk/vesti/2019/mladinska-karticka/"
+  }
+ ],
+ "unreadable": [
+  {
+   "title": "Буџет за 2026",
+   "page": "Буџет / Годишни сметки (менито)",
+   "pageUrl": "https://skopje.gov.mk/mk/budzet/budzet/",
+   "url": "https://skopje.gov.mk/media/11802/budzet-2026-g.pdf",
+   "pages": 66,
+   "mb": 26,
+   "reason": "no-text"
+  },
+  {
+   "title": "Буџет за 2025",
+   "page": "Буџет / Годишни сметки (менито)",
+   "pageUrl": "https://skopje.gov.mk/mk/budzet/budzet/",
+   "url": "https://skopje.gov.mk/media/11429/budzet-na-grad-skopje-2025.pdf",
+   "pages": 66,
+   "mb": 27,
+   "reason": "no-text"
+  },
+  {
+   "title": "Изменување на буџетот за 2026 (прво)",
+   "page": "Буџет / Годишни сметки (менито)",
+   "pageUrl": "https://skopje.gov.mk/mk/budzet/budzet/",
+   "url": "https://skopje.gov.mk/media/11972/izmeni-i-dopolnuvanja-na-budzet-na-grad-skopje-za-2026-mk.pdf",
+   "pages": 60,
+   "mb": 20,
+   "reason": "no-text"
+  },
+  {
+   "title": "Изменување на буџетот за 2026 (второ)",
+   "page": "Буџет / Годишни сметки (менито)",
+   "pageUrl": "https://skopje.gov.mk/mk/budzet/budzet/",
+   "url": "https://skopje.gov.mk/media/12223/0-изменување-и-дополнување-на-буџетот-на-град-скопје-за-2026-31082026.pdf",
+   "pages": 61,
+   "mb": 18,
+   "reason": "no-text"
+  },
+  {
+   "title": "Изменување на буџетот за 2026 (трето, 05.11.2026)",
+   "page": "Буџет / Годишни сметки (менито)",
+   "pageUrl": "https://skopje.gov.mk/mk/budzet/budzet/",
+   "url": "https://skopje.gov.mk/media/12330/скениран-ребаланс-октомври-2026.pdf",
+   "pages": 62,
+   "mb": 19,
+   "reason": "no-text"
+  },
+  {
+   "title": "Годишна сметка за 2025",
+   "page": "Буџет / Годишни сметки (менито)",
+   "pageUrl": "https://skopje.gov.mk/mk/budzet/godisni-smetki/",
+   "url": "https://skopje.gov.mk/media/11948/godisna-smetka-na-budzetot-na-grad-skopje-za-2025-godina.pdf",
+   "pages": 47,
+   "mb": 12,
+   "reason": "no-text"
+  }
+ ],
+ "late": [],
+ "opened": {
+  "linked": 64,
+  "opened": 63,
+  "notFound": 1,
+  "timedOut": 0,
+  "refused": 0
+ },
+ "contactUrl": "https://skopje.gov.mk/mk/kontakt/",
+ "foiUrl": "https://skopje.gov.mk/mk/kontakt/"
+}

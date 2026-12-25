@@ -1,0 +1,69 @@
+{
+ "checked": "2026-12-18",
+ "broken": [
+  {
+   "title": "Агенција за заштита на правото на слободен пристап до информации од јавен карактер",
+   "page": "Информации од јавен карактер",
+   "pageUrl": "https://opstinagpetrov.gov.mk/%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "httpss://aspi.mk/",
+   "reason": "the address is written “httpss://”"
+  },
+  {
+   "title": "ООУ „Страшо Пинџур“: веб-страница",
+   "page": "О.О.У Страшо Пинџур",
+   "pageUrl": "https://opstinagpetrov.gov.mk/javni-dejnosti/obrazovanie/osnovni-uchilishta/o-o-u-strasho-pindhur/",
+   "url": "//ooustrasopindzur.mk/",
+   "reason": "the address is not found in DNS from this computer"
+  },
+  {
+   "title": "ООУ „Ѓорче Петров“: веб-страница",
+   "page": "О.О.У Ѓорче Петров",
+   "pageUrl": "https://opstinagpetrov.gov.mk/javni-dejnosti/obrazovanie/osnovni-uchilishta/o-o-u-gorche-petrov/",
+   "url": "https://xn------gddnbc3b3aabddiggevom1g7mte.xn--d1alf/",
+   "reason": "the address (.мкд) is not found in DNS from this computer"
+  }
+ ],
+ "unreadable": [
+  {
+   "title": "Годишен план за јавни набавки 2026",
+   "page": "Годишни планови за јавни набавки",
+   "pageUrl": "https://opstinagpetrov.gov.mk/javni-nabavki/godishni-planovi-za-javni-nabavki/",
+   "url": "https://opstinagpetrov.gov.mk/wp-content/uploads/javni_nabavki/godisen_plan/godisen-plan-za-javni-nabavki-2026.pdf",
+   "pages": 18,
+   "mb": 3.6,
+   "reason": "a scan with no text"
+  },
+  {
+   "title": "Листа на информации од јавен карактер",
+   "page": "Листа на информации од јавен карактер во општина Ѓорче Петров",
+   "pageUrl": "https://opstinagpetrov.gov.mk/%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/%d0%bb%d0%b8%d1%81%d1%82%d0%b0-%d0%bd%d0%b0-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/",
+   "url": "https://opstinagpetrov.gov.mk/wp-content/uploads/media/informacii_javen_karakter_icon/lista_informacii_javen_karakter_2024.pdf",
+   "pages": 3,
+   "mb": 1.7,
+   "reason": "a scan with no text"
+  },
+  {
+   "title": "Годишен извештај за 2025 година (информации од јавен карактер)",
+   "page": "Годишни извештаи: информации од јавен карактер",
+   "pageUrl": "https://opstinagpetrov.gov.mk/%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/%d0%b3%d0%be%d0%b4%d0%b8%d1%88%d0%b5%d0%bd%d0%b8-%d0%b8%d0%b7%d0%b2%d0%b5%d1%88%d1%82%d0%b0%d0%b8-%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2/",
+   "url": "https://opstinagpetrov.gov.mk/wp-content/uploads/media/informacii_javen_karakter_icon/01_238_godisen_izvestaj_2025.pdf",
+   "pages": 1,
+   "mb": 0.2,
+   "reason": "a scan with no text"
+  },
+  {
+   "title": "Политика за интегритет",
+   "page": "Политика за интегритет",
+   "pageUrl": "https://opstinagpetrov.gov.mk/%d0%bf%d0%be%d0%bb%d0%b8%d1%82%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b8%d0%bd%d1%82%d0%b5%d0%b3%d1%80%d0%b8%d1%82%d0%b5%d1%82/",
+   "url": "https://opstinagpetrov.gov.mk/wp-content/uploads/media/politika_za_integritet_icon/politika_na_integritet.pdf",
+   "pages": 6,
+   "mb": 6.5,
+   "reason": "a scan with no text"
+  }
+ ],
+ "unreadableOf": 25,
+ "late": [],
+ "opened": {},
+ "contactUrl": "https://opstinagpetrov.gov.mk/contact/",
+ "foiUrl": "https://opstinagpetrov.gov.mk/%d0%b8%d0%bd%d1%84%d0%be%d1%80%d0%bc%d0%b0%d1%86%d0%b8%d0%b8-%d0%be%d0%b4-%d1%98%d0%b0%d0%b2%d0%b5%d0%bd-%d0%ba%d0%b0%d1%80%d0%b0%d0%ba%d1%82%d0%b5%d1%80/"
+}
