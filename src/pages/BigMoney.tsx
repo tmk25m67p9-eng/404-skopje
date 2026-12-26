@@ -14,6 +14,12 @@ const CAT: Record<string, T> = {
   events: { mk: 'Настани и украсување', en: 'Events and decorations' }, it: { mk: 'Информатика', en: 'IT' }, transport: { mk: 'Превоз', en: 'Transport' }, fleet: { mk: 'Возила', en: 'Vehicles' }, environment: { mk: 'Животна средина', en: 'Environment' }, other: { mk: 'Друго', en: 'Other' },
 }
 const ENDED: T = { mk: 'Раскинат, според порталот', en: 'Terminated, according to the portal' }
+/** Said in place of a percentage, which would read as a real rise or cut. */
+const NO_PERCENT: Record<string, T> = {
+  corrected: { mk: 'исправен износ', en: 'amount corrected' },
+  entered: { mk: 'погрешно внесен износ, подоцна исправен', en: 'amount entered by mistake, later corrected' },
+  note: { mk: 'видете ја забелешката', en: 'see the note' },
+}
 const val = (e: Event) => (e.target as HTMLInputElement).value
 
 export function BigMoney() {
@@ -59,6 +65,7 @@ export function BigMoney() {
     const sign = after > before ? '+' : ''
     return lang === 'mk' ? `${sign}${x.replace('.', ',')} %` : `${sign}${x}%`
   }
+  const vatKnown = !!A.amendments?.rows.length
   const plain = (n: string | null, subject: string) => (lang === 'en' && n && A.plainEn?.[n]) || subject
   return (
     <div className="k-container page">
@@ -69,7 +76,7 @@ export function BigMoney() {
         lead={byBody({ mk: `Општината склучила ${rows.length} ${rows.length % 10 === 1 && rows.length % 100 !== 11 ? 'договор вреден' : 'договори вредни'} околу ${millions(stats.total, lang)} од ${years[0]} до ${years[years.length - 1]}. ${TOWN.notes?.contractsOnSite?.mk ?? ''} Тука се прикажани поединечно, со пребарување и можност за преземање.`, en: `The municipality concluded ${rows.length} contracts worth about ${millions(stats.total, lang)} from ${years[0]} to ${years[years.length - 1]}. ${TOWN.notes?.contractsOnSite?.en ?? ''} Here they are broken down, searchable and downloadable.` }, { mk: `Градот склучил ${rows.length} договори вредни околу ${millions(stats.total, lang)} од ${years[0]} до ${years[years.length - 1]}. ${TOWN.notes?.contractsOnSite?.mk ?? ''} Тука се прикажани поединечно, со пребарување и можност за преземање.`, en: `The City concluded ${rows.length} contracts worth about ${millions(stats.total, lang)} from ${years[0]} to ${years[years.length - 1]}. ${TOWN.notes?.contractsOnSite?.en ?? ''} Here they are broken down, searchable and downloadable.` })}
       />
       <Notice kind="note" title={t({ mk: 'Состојба на податоците', en: 'A snapshot' })}>
-        {t({ mk: `Преземено од националниот портал за јавни набавки на ${longDate(A.fetched, lang)}. Износите се како што ги покажува порталот, а категориите се доделени автоматски според зборовите во предметот, па може да има грешки. Не е проверено дали износите вклучуваат ДДВ.`, en: `Taken from the national public procurement portal on ${longDate(A.fetched, lang)}. Amounts are as the portal shows them; categories are assigned automatically from words in the subject and may be wrong. Whether amounts include VAT was not checked.` })}
+        {t({ mk: `Преземено од националниот портал за јавни набавки на ${longDate(A.fetched, lang)}. Износите се како што ги покажува порталот, а категориите се доделени автоматски според зборовите во предметот, па може да има грешки. Не е проверено дали износите вклучуваат ДДВ${vatKnown ? ', освен во табелата „Измени на договори“' : ''}.${A.changed ? ` ${A.changed.mk}` : ''}`, en: `Taken from the national public procurement portal on ${longDate(A.fetched, lang)}. Amounts are as the portal shows them; categories are assigned automatically from words in the subject and may be wrong. Whether amounts include VAT was not checked${vatKnown ? ', except in the table “Contract amendments”' : ''}.${A.changed ? ` ${A.changed.en}` : ''}` })}
       </Notice>
 
       <section className="stack" aria-labelledby="nums">
@@ -139,7 +146,7 @@ export function BigMoney() {
       {A.amendments && (
         <section className="stack" aria-labelledby="amend">
           <h2 id="amend">{t({ mk: 'Измени на договори', en: 'Contract amendments' })}</h2>
-          <p>{t({ mk: `На ${longDate(A.amendments.fetched, lang)} порталот покажуваше известувања за измена на склучен договор: ${A.amendments.notices}. Кај ${A.amendments.rows.length} од нив е променета вредноста. Измената сама по себе не значи неправилност; законската причина е наведена во известувањето. Секој договор со изменета вредност е и наод, со наведената причина${A.amendments.rows.some((r) => r.note) ? ', освен каде што има забелешка' : ''}. Анексите не се читани.`, en: `On ${longDate(A.amendments.fetched, lang)} the portal showed ${A.amendments.notices} notices of an amended contract. In ${A.amendments.rows.length} of them the value changed. An amendment in itself does not mean anything is wrong; the legal ground is given in the notice. Each contract with a changed value is also a finding, with the reason given${A.amendments.rows.some((r) => r.note) ? ', except where there is a note' : ''}. The annexes were not read.` })}</p>
+          <p>{t({ mk: `На ${longDate(A.amendments.fetched, lang)} порталот покажуваше известувања за измена на склучен договор: ${A.amendments.notices}. Кај ${A.amendments.rows.length} од нив е променета вредноста. Измената сама по себе не значи неправилност; законската причина е наведена во известувањето. Секој договор со изменета вредност е и наод, со наведената причина${A.amendments.rows.some((r) => r.note) ? ', освен каде што има забелешка' : ''}. Износите во табелата се со вклучен ДДВ, како што пишува во известувањата. Анексите не се читани.`, en: `On ${longDate(A.amendments.fetched, lang)} the portal showed ${A.amendments.notices} notices of an amended contract. In ${A.amendments.rows.length} of them the value changed. An amendment in itself does not mean anything is wrong; the legal ground is given in the notice. Each contract with a changed value is also a finding, with the reason given${A.amendments.rows.some((r) => r.note) ? ', except where there is a note' : ''}. The amounts in the table include VAT, as the notices say. The annexes were not read.` })}</p>
           {A.amendments.rows.length > 0 && <div className="tablewrap" tabIndex={0}>
             <NlTable>
               <NlTableRow><NlTableHead>{t({ mk: 'Предмет', en: 'Subject' })}</NlTableHead><NlTableHead>{t({ mk: 'Од (ден.)', en: 'From (MKD)' })}</NlTableHead><NlTableHead>{t({ mk: 'На (ден.)', en: 'To (MKD)' })}</NlTableHead><NlTableHead>{t({ mk: 'Разлика', en: 'Difference' })}</NlTableHead><NlTableHead>{t({ mk: 'Објавено', en: 'Published' })}</NlTableHead></NlTableRow>
@@ -148,7 +155,7 @@ export function BigMoney() {
                   <NlTableCell>{r.subject}<div className="source"><a href={`https://e-nabavki.gov.mk/PublicAccess/home.aspx#/dossie-accp-change-contract/${r.id}`} target="_blank" rel="noreferrer">{t({ mk: 'Известување', en: 'Notice' })} {r.n}</a></div>{r.note && <div className="source">{t(r.note)}</div>}</NlTableCell>
                   <NlTableCell>{mkd(Math.round(r.before), lang)}</NlTableCell>
                   <NlTableCell>{mkd(Math.round(r.after), lang)}</NlTableCell>
-                  <NlTableCell>{change(r.before, r.after)}</NlTableCell>
+                  <NlTableCell>{r.noPercent ? t(NO_PERCENT[r.noPercent]) : change(r.before, r.after)}</NlTableCell>
                   <NlTableCell>{r.published ?? '–'}</NlTableCell>
                 </NlTableRow>
               ))}

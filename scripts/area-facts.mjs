@@ -36,6 +36,8 @@ const stateOf = (k) => (byKey.has(k) ? state.get(k) ?? 'not' : undefined)
 const left = Object.entries(examples.tries).map(([id, keys]) => [id, standing(id, id === 'budget' ? keys.filter((k) => has(`src/towns/${k.split('/')[0]}/budget-line.ts`)) : keys, stateOf)])
 const tries = Object.fromEntries(left.filter(([, keys]) => keys.length).map(([id, [k]]) => { const f = byKey.get(k); return [id, { slug: f.slug, n: f.number }] }))
 
+// marked as terminated by the portal; the downloads do not carry the mark, so it is read from the place's own file
+const ended = places.flatMap((s) => (has(`src/towns/${s}/contracts.json`) ? json(`src/towns/${s}/contracts.json`).contracts.filter((c) => c.terminated) : []))
 const contracts = places.flatMap((s) => (has(`public/towns/${s}/data/${s}-contracts.json`) ? json(`public/towns/${s}/data/${s}-contracts.json`).contracts : []))
 
 // What is saved for each finding (public/towns/<town>/evidence/index.json): the Method page gives these numbers as they are.
@@ -72,7 +74,7 @@ const facts = {
   list: site.places, // scripts/site.mjs uses these totals only for the same list
   checked: places.length, places: site.places.length,
   findings: all.length, substantial: all.filter((f) => f.importance === 'substantial').length,
-  contracts: { n: contracts.length, mkd: Math.round(contracts.reduce((a, c) => a + (c.value_mkd || 0), 0)) },
+  contracts: { n: contracts.length, mkd: Math.round(contracts.reduce((a, c) => a + (c.value_mkd || 0), 0)), ended: { n: ended.length, mkd: Math.round(ended.reduce((a, c) => a + (c.value || 0), 0)) } },
   evidence, tries, patterns, map,
 }
 writeFileSync(new URL('src/areaFacts.json', root), `${JSON.stringify(facts)}\n`)

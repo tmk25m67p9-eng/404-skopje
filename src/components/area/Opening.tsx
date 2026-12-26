@@ -22,7 +22,7 @@ export function Opening({ docTitle }: { /** the browser's and search engines' ti
       <section className="ah-top" aria-labelledby="top-h">
         <div className="k-container">
           <h1 id="top-h" data-doc-title={docTitle}>{t({ mk: 'Го наоѓате ли она што ви треба на сајтот на вашата општина?', en: 'Can you find what you need on your municipality’s website?' })}</h1>
-          <p className="ah-top__lead">{t({ mk: `Ова е независна и неофицијална проверка на ${AREA.scope.mk}. Покажуваме што не работи и како може подобро.`, en: `This is an independent, unofficial check of ${AREA.scope.en}. It shows what does not work and how it could be better.` })}</p>
+          <p className="ah-top__lead">{t({ mk: `Ова е независна и неофицијална проверка на ${AREA.scope.mk}. Покажуваме што не работи и како може подобро. Направена така што секој град може да ја копира.`, en: `This is an independent, unofficial check of ${AREA.scope.en}. It shows what does not work and how it could be better. Made so that any city can copy it.` })}</p>
           <p className="ah-top__act">
             <button type="button" className="sm-btn sm-btn--green" onClick={() => scrollToId('places-h')}>{t({ mk: 'Проверете за вашата општина', en: 'Check your own municipality' })} <span aria-hidden="true">↓</span></button>
             <a href="#/za-proektot">{t({ mk: 'Повеќе за проектот', en: 'More about the project' })} <span aria-hidden="true">→</span></a>

@@ -21,6 +21,17 @@ describe('the data of each town', () => withTowns(SLUGS, async ({ slug, TOWN, lo
   const [{ repairs }, { totals, placeStories }, { register }] = await Promise.all(['/src/fixed.ts', '/src/stories.ts', '/src/record.ts'].map(load))
   const counted = { total: totals().all, listed: register().map((r) => r.n), fixed: repairs().filter((x) => x.status === 'fixed').map((x) => x.finding), stories: placeStories() }
 
+  test(name('the page of digital contracts says the same as the list of all contracts, and stores amounts the English way (1,770,000)'), () => {
+    const own = TOWN.contracts?.own, rows = TOWN.contractsAll?.contracts
+    if (!own || !rows) return
+    assert.equal(own.total, rows.length, 'total')
+    for (const [year, n] of Object.entries(own.byYear)) assert.equal(n, rows.filter((r) => r.date.startsWith(year)).length, year)
+    for (const r of own.digital) {
+      assert.match(r.mkd, /^\d{1,3}(,\d{3})*(\.\d+)?$/, `${r.mkd}: src/i18n.tsx turns the English form into the Macedonian one`)
+      assert.ok(rows.some((c) => c.date === r.date && Math.abs(c.value - Number(r.mkd.replaceAll(',', ''))) < 1), `${r.mkd} of ${r.date} is not in contracts.json`)
+    }
+  })
+
   const { askedFrom } = await load('/src/askedFrom.ts')
   test(name('the link back from a letter leads only to a page of the site, in the site’s own words'), () => {
     if (all.length) assert.deepEqual(askedFrom(`#/naodi?id=${all[0].n}`), { href: `#/naodi?id=${all[0].n}`, label: { mk: `Наод № ${all[0].n}`, en: `Finding № ${all[0].n}` } })

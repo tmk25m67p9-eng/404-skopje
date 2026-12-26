@@ -48,7 +48,7 @@ export type Area = {
  *  data file: a copy of the project starts with that file empty, and must still build. `list` is the list it was counted for. */
 export type AreaFacts = {
   list: string[]; checked: number; places: number; findings: number; substantial: number
-  contracts: { n: number; mkd: number }
+  contracts: { n: number; mkd: number; ended: { n: number; mkd: number } }
   /** how many of the findings have a saved picture of the cited page, only a technical record, or nothing */
   evidence?: { total: number; picture: number; record: number; none: number }
   /** what a visitor can try on the home page, each with the finding it stands on */
@@ -327,9 +327,9 @@ type LegibilityItem = {
 }
 
 type ContractLine = { n: string | null; date: string; subject: string; supplier: string; reg: string; estimated: number | null; value: number | null; category: string; /** The portal marks it as terminated. */ terminated?: boolean }
-type ContractsAll = { body: string; source: string; fetched: string; /** When the portal was asked which contracts are terminated. */ terminatedChecked?: string; note: string; contracts: ContractLine[]; plainEn?: Record<string, string>; amendments?: Amendments }
+type ContractsAll = { body: string; source: string; fetched: string; /** When the portal was asked which contracts are terminated. */ terminatedChecked?: string; note: string; /** What was updated after the list was fetched. */ changed?: T; contracts: ContractLine[]; plainEn?: Record<string, string>; amendments?: Amendments }
 /** The portal's notices of a changed contract whose value changed (values in denars, as the portal shows them). No supplier names. */
-export type Amendments = { fetched: string; source: string; notices: number; rows: { id: string; n: string; subject: string; published: string | null; before: number; after: number; /** Why this row is not a finding. */ note?: T }[] }
+export type Amendments = { fetched: string; source: string; notices: number; rows: { id: string; n: string; subject: string; published: string | null; before: number; after: number; /** Why this row is not a finding. */ note?: T; /** No percentage is shown: the amendment only corrects an amount, is itself the mistake, or is explained in the note. */ noPercent?: string }[] }
 
 type FindingKind = 'mistake' | 'gap' | 'record'
 

@@ -14,6 +14,7 @@ const readAgain = (first: T): T => ({
 export function addAmendmentFindings(town: Town, list: AmendmentFinding[], readNote: T = { mk: 'Додаден на 20 декември 2026 од порталот; прочитан еднаш.', en: 'Added on 20 December 2026 from the portal; read once.' }) {
   const f = town.findings
   if (!f || !list.length) return
+  const vat = (l: T): T => ({ mk: `${l.mk} Износите се со вклучен ДДВ, како што пишува во известувањето.`, en: `${l.en} The amounts include VAT, as the notice says.` })
   const byId = <V,>(value: (a: AmendmentFinding) => V): Record<number, V> => Object.fromEntries(list.map((a) => [a.id, value(a)]))
   town.findings = {
     ...f,
@@ -27,7 +28,7 @@ export function addAmendmentFindings(town: Town, list: AmendmentFinding[], readN
   town.headlines = { ...town.headlines, ...byId((a) => a.headline) }
   town.priority = { ...town.priority, ...byId((a) => a.weight as 1 | 2 | 3) }
   town.certainty = { ...town.certainty, ...byId(() => 95) }
-  town.limits = { ...town.limits, ...byId((a) => a.limits) }
+  town.limits = { ...town.limits, ...byId((a) => vat(a.limits)) }
   town.fixes = { ...town.fixes, ...byId((a) => a.fixes) }
   // read from the portal once, after the place's second look: said as it is, unless the place's own recheck.ts has a later result
   if (town.recheck) town.recheck = { ...town.recheck, results: { ...byId((a) => ({ state: 'not' as const, note: a.source.en.includes('25 Dec 2026') ? readAgain(readNote) : readNote })), ...town.recheck.results } }

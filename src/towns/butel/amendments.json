@@ -1,8 +1,16 @@
 {
- "fetched": "2026-12-20",
+ "fetched": "2026-12-26",
  "source": "https://e-nabavki.gov.mk/PublicAccess/home.aspx#/notifications-for-accp-change",
- "notices": 25,
+ "notices": 26,
  "rows": [
+  {
+   "id": "da0b82db-015b-4e22-b732-ca7b239b0758",
+   "n": "21731/2025",
+   "subject": "Набавка на електрична енергија за потребите на општина Бутел и ЈКП Бутел",
+   "published": "2026-12-23",
+   "before": 23175200,
+   "after": 24072000
+  },
   {
    "id": "deec14ff-0b16-4b2a-a4f8-f521d317149c",
    "n": "21731/2025",

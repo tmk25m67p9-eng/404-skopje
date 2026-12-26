@@ -134,9 +134,9 @@ export const FINDINGS: Findings = {
           mk: 'Страниците „Јавни набавки“ ги прикажуваат списоците од националниот портал (планови за 2026, огласи, склучени и реализирани договори). Сопствени датотеки со планови најдовме за 2023 и 2024, на листата на информации.',
           en: 'The “Public procurement” pages show the national portal’s lists (2026 plans, calls, concluded and completed contracts). Plan files of the municipality’s own were found for 2023 and 2024, on the list of information.' } },
         // 11
-        { id: 11, station: 'budzet', kind: 'record', source: portal, href: U.portal, what: {
-          mk: 'Порталот за јавни набавки покажува 275 договори на општината од 22.2.2023 до 24.11.2026, вкупно околу 1.448 милиони денари како што ги покажува порталот. Десетте најголеми се околу 44 % од износот. Меѓу нив има еден за сајт (245.000 денари, јули 2024).',
-          en: 'The procurement portal shows 275 contracts of the municipality from 22 Feb 2023 to 24 Nov 2026, about 1,448 million denars in total as the portal shows them. The ten biggest are about 44% of the amount. One of them is for a website (245,000 denars, July 2024).' } },
+        { id: 11, station: 'budzet', kind: 'record', source: { mk: 'e-nabavki.gov.mk, 17.12.2026', en: 'e-nabavki.gov.mk, 17 Dec 2026' }, href: U.portal, what: {
+          mk: 'Порталот за јавни набавки покажува 280 договори на општината од 22.2.2023 до 16.12.2026, вкупно околу 1.451 милион денари како што ги покажува порталот. Десетте најголеми се околу 44 % од износот. Меѓу нив има еден за сајт (245.000 денари, јули 2024).',
+          en: 'The procurement portal shows 280 contracts of the municipality from 22 Feb 2023 to 16 Dec 2026, about 1,451 million denars in total as the portal shows them. The ten biggest are about 44% of the amount. One of them is for a website (245,000 denars, July 2024).' } },
         // 12
         { id: 12, station: 'prashaj', kind: 'gap', source: page, href: U.openData, what: {
           mk: 'Страницата „Отворени податоци“ набројува 21 вид податоци. 13 од нив имаат празен линк, што ја отвора истата страница; 7 водат до обични страници на сајтот, а само еден до датотека: табела со вработените, во Excel, со „04.2025“ во името.',

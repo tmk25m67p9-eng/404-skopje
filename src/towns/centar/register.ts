@@ -23,7 +23,7 @@ export const ROWS: Record<number, Row> = {
   8: [2, 'money', 'not-found', 75, 'E', h('Нема предлог-буџет за 2027', 'No draft budget for 2027 was found')],
   9: [3, 'money', 'not-found', 70, 'E', h('Граѓанскиот буџет на сајтот е за 2025', 'The citizens’ budget on the site is for 2025')],
   10: [3, 'money', 'only-part', 80, 'E', h('Набавките се прикажани главно преку националниот портал', 'Procurement is shown mainly through the national portal')],
-  11: [3, 'money', 'on-record', 92, 'E', h('275 договори, околу 1.448 милиони денари', '275 contracts, about 1,448 million denars')],
+  11: [3, 'money', 'on-record', 92, 'E', h('280 договори, околу 1.451 милион денари', '280 contracts, about 1,451 million denars')],
   12: [2, 'rights', 'only-part', 90, 'K', h('Отворени податоци: 13 од 21 ставка не води никаде', 'Open data: 13 of 21 entries lead nowhere')],
   13: [2, 'rights', 'not-found', 80, 'D', h('Нема извештај за барањата за информации за 2025', 'No 2025 report on requests for information was found')],
   14: [2, 'decisions', 'wrong', 90, 'F', h('Повеќето покани за седници се објавени помалку од 7 дена порано', 'Most session invitations appear less than 7 days ahead')],

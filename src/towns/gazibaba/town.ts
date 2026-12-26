@@ -65,6 +65,11 @@ const town: Town = {
   legibility: LEGIBILITY,
   budget: {
     sourceNote: { mk: 'Бројките се прочитани програмски од текстот на PDF-буџетот за 2026 (71 страница; табелите се со латинични кодови), по функции. Седумте функции собираат 2.008.014.256 денари: расходите од 2.000.814.256 од одлуката и 7.200.000 отплата на главнина. Приходите се 1.932.558.956.', en: 'The figures were read by program from the text of the 2026 budget PDF (71 pages; the tables are stored as Latin codes), by function. The seven functions add up to 2,008,014,256 denars: the expenditure of 2,000,814,256 in the decision and 7,200,000 of repayment of principal. Revenue is 1,932,558,956.' },
+    amendment: {
+      mk: 'Ова е буџетот како што е донесен на 24 декември 2025. Советот потоа го измени двапати, на 15 април и на 30 септември 2026. Вкупните расходи беа 2.000.814.256 денари, по првата измена 2.070.824.790, а по втората 2.095.029.352, без отплатата на главнина (7.200.000). Бројките во алатката не се сменети. На страницата за буџетот има и четири пренамени, што не се прочитани.',
+      en: 'This is the budget as adopted on 24 December 2025. The Council then changed it twice, on 15 April and on 30 September 2026. Total spending was 2,000,814,256 denars, 2,070,824,790 after the first revision and 2,095,029,352 after the second, without the repayment of principal (7,200,000). The figures in the tool are not changed. The budget page also has four reallocations, which were not read.',
+    },
+    amendmentFinding: 16,
     year: 2026, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   limits: LIMITS,

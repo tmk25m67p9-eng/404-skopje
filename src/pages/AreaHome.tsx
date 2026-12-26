@@ -43,6 +43,8 @@ export function AreaHome() {
   // how widespread it is, said once: on the card with the budget line, or beside the list of places where there is no such card
   const wide = budgets > 1 && { mk: `Буџет што не може целосно да се пребара најдовме во ${many.mk} општини.`, en: `A budget that cannot be fully searched was found in ${many.en} municipalities.` }
   const bn = Math.round((FACTS?.contracts.mkd ?? 0) / 1e8) / 10
+  const ended = FACTS?.contracts.ended
+  const endedBn = Math.round((ended?.mkd ?? 0) / 1e7) / 100
 
   return (
     <div className="areahome">
@@ -84,7 +86,7 @@ export function AreaHome() {
           <div className="ah-who__grid">
             {FACTS && <div>
               <h3>{t({ mk: 'Истражувате?', en: 'Researching?' })}</h3>
-              <p>{t({ mk: `${num(FACTS.findings, 'mk')} наоди со извор и датум и ${num(FACTS.contracts.n, 'mk')} договори за јавни набавки, вредни ${num(bn, 'mk')} милијарди денари, во табели за преземање.`, en: `${num(FACTS.findings, 'en')} findings with a source and a date, and ${num(FACTS.contracts.n, 'en')} public contracts worth ${num(bn, 'en')} billion denars, in tables to download.` })}</p>
+              <p>{t({ mk: `${num(FACTS.findings, 'mk')} наоди со извор и датум и ${num(FACTS.contracts.n, 'mk')} договори за јавни набавки, вредни ${num(bn, 'mk')} милијарди денари, во табели за преземање.`, en: `${num(FACTS.findings, 'en')} findings with a source and a date, and ${num(FACTS.contracts.n, 'en')} public contracts worth ${num(bn, 'en')} billion denars, in tables to download.` })}{!!ended?.n && ` ${t({ mk: `Во збирот ${ended.n === 1 ? 'е и 1 договор што порталот го означува како раскинат, вреден' : `се и ${num(ended.n, 'mk')} договори што порталот ги означува како раскинати, вредни`} ${num(endedBn, 'mk')} милијарди денари.`, en: `The total includes ${num(ended.n, 'en')} ${ended.n === 1 ? 'contract' : 'contracts'} that the portal marks as terminated, worth ${num(endedBn, 'en')} billion denars.` })}`}</p>
               <UnreadLine />
               <p><a href="#/za-proektot/podatoci">{t({ mk: 'Преземете ги податоците', en: 'Download the data' })} <span aria-hidden="true">→</span></a></p>
             </div>}

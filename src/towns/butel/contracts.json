@@ -3,7 +3,11 @@
  "source": "https://e-nabavki.gov.mk/PublicAccess/home.aspx#/contracts/0",
  "fetched": "2026-12-18",
  "terminatedChecked": "2026-12-24",
- "note": "Contract value as shown by the portal, in denars; VAT treatment not checked. Category is assigned by keywords in the subject and may be wrong.",
+ "changed": {
+  "mk": "Вредноста на договорот 21731/2025 е онаа по измената од 23 декември 2026.",
+  "en": "The value of contract 21731/2025 is the one after the amendment of 23 December 2026."
+ },
+ "note": "Contract value as shown by the portal, in denars; VAT treatment not checked. The value of contract 21731/2025 is the one after the amendment of 23 December 2026. Category is assigned by keywords in the subject and may be wrong.",
  "contracts": [
   {
    "n": "20810/2026",
@@ -312,7 +316,7 @@
    "supplier": "ЕСМ ПРОДАЖБА Скопје",
    "reg": "6548474",
    "estimated": 21476000,
-   "value": 23175200,
+   "value": 24072000,
    "category": "lighting"
   },
   {

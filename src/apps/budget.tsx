@@ -13,6 +13,7 @@ const B = TOWN.budget!
 const AREAS = [...B.areas].sort((a, b) => b.total - a.total)
 const INCOME = B.income
 const INCOME_TOTAL = INCOME.reduce((a, b) => a + b.total, 0)
+const INCOME_MOST = Math.max(...INCOME.map((i) => i.total)) // the sources are not in order of size
 const LINES = AREAS.flatMap((a) => (a.items?.length ? a.items : [{ code: a.code, total: a.total, name: a.name }]).map((i) => ({ ...i, area: a })))
 
 const pct = (share: number, lang: 'mk' | 'en') => share.toLocaleString(numLocale(lang), { maximumFractionDigits: share < 0.1 ? 2 : share < 1 ? 1 : 0 })
@@ -169,14 +170,14 @@ function Income() {
                 tone="alt"
                 name={t(i.name)}
                 value={`${millions(i.total, lang)} · ${Math.round((i.total / INCOME_TOTAL) * 100)}%`}
-                share={i.total / INCOME[0].total}
+                share={i.total / INCOME_MOST}
               />
             </li>
           ))
         }
       </ul>
       </Calc>
-      {INCOME_TOTAL !== B.total && <Notice kind="note"><p>{t({ mk: 'Разликата меѓу приходите и расходите се покрива со средствата од делот „финансирање“ во буџетот.', en: 'The gap between income and spending is covered in the budget’s “financing” section.' })}</p></Notice>}
+      {INCOME_TOTAL < B.total && <Notice kind="note"><p>{t({ mk: 'Разликата меѓу приходите и расходите се покрива со средствата од делот „финансирање“ во буџетот.', en: 'The gap between income and spending is covered in the budget’s “financing” section.' })}</p></Notice>}
     </>
   )
 }

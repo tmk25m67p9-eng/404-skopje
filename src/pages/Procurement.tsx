@@ -16,7 +16,7 @@ export function ProcurementSection() {
           <li>{t({ mk: 'Прво се пребарува списокот „Измена на склучен договор“ на порталот за јавни набавки.', en: 'First, the list of contract amendments („Измена на склучен договор“) on the procurement portal is searched.' })}</li>
           <li>{t({ mk: 'Секоја измена на износот е наод со ознака „Важно“. Наодот ги дава стариот и новиот износ, проценетата вредност, датумот на известувањето, наведената причина и што таа не кажува.', en: 'Every change of amount is a finding rated Important. It gives the old and new amount, the estimated value, the date of the notice, the reason given and what that reason leaves out.' })}</li>
           <li>{t({ mk: 'Се проверува и дали на сајтот на општината е спомната измената.', en: 'It also says whether the municipality’s own website mentions the amendment.' })}</li>
-          <li>{t({ mk: 'Измена што само исправа износ објавен по грешка е со ознака „Мало“, а насловот не наведува процент, за да не изгледа како кратење.', en: 'An amendment that only corrects an amount published by mistake is rated Small, and its title gives no percentage, so it does not read as a cut.' })}</li>
+          <li>{t({ mk: 'Измена што само исправа износ објавен по грешка е со ознака „Мало“, и не наведуваме процент, за да не изгледа како зголемување или кратење.', en: 'An amendment that only corrects an amount published by mistake is rated Small, and we give no percentage, so it does not read as a rise or a cut.' })}</li>
           <li>{t({ mk: 'Објавената измена сама по себе не значи неправилност.', en: 'A published amendment does not by itself mean anything is wrong.' })}</li>
         </ul>
       </div>
