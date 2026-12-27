@@ -7,6 +7,7 @@ import { longDate, useT, type T } from '../i18n'
 import { TOWN } from '../town'
 import { agencies, MARK_LABEL, type Agency, type Mark } from '../agencies'
 import type { Filters } from '../related'
+import { DUTIES } from '../accessDuties'
 import { TOPICS, topicById } from '../taxonomy'
 import { weightOf, impactRank } from '../priority'
 import { standingAndFixed } from '../fixed'
@@ -92,7 +93,7 @@ export function Filtered({ f, data }: { f: Filters; data: ReactNode }) {
   const a = agencies().find((x) => x.id === f.i)
   const topic = TOPICS.find((x) => x.id === f.t)
   const story = placeStories().find((s) => s.def.id === f.p)
-  const lead = a ? a.role : topic ? topic.question : story ? (story.facts?.why ?? story.def.lead) : undefined
+  const lead = a ? a.role : topic ? topic.question : story ? (story.facts?.why ?? story.def.lead) : DUTIES.find((x) => x.id === f.l)?.means
   const rows = matching(f), { standing, fixed } = standingAndFixed(rows)
   const split = a ? splitByInstitution(withoutInstitution(f), a.id) : null
   // a list that can only ever hold one topic does not repeat it on every row

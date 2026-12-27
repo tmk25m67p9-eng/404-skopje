@@ -1,22 +1,13 @@
-/* The accessibility law on the home page: a card for each duty with a problem, in the shape of the other home cards, and a short list of the rest. */
-.home__block .alaw { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--k-space-5); }
-.home__block .alaw > li { display: flex; flex-direction: column; align-items: flex-start; margin: 0; padding: var(--k-space-6); background: #fff; border-radius: 1.25rem; }
-/* the large icon is its own circle (consistent.css); blue, as on every tile */
-.alaw { --mark: var(--sm-blue); }
-.home__block .alaw h3 { margin: var(--k-space-5) 0 var(--k-space-3); font-size: var(--t-h4); font-weight: 800; line-height: 1.3; }
-.home__block .alaw p.alaw__means { min-block-size: 3.2em; margin: 0 0 var(--k-space-5); color: var(--k-ink-soft); font-size: var(--t-small); line-height: 1.6; }
-.home__block p.alaw__state { display: flex; align-items: center; gap: .4rem; font-weight: 700; }
-.home__block p.alaw__state--found { color: var(--sm-red); }
-.alaw__ok { color: var(--k-success); }
-.home__block .alaw__links { list-style: none; margin: var(--k-space-3) 0 0; padding: 0; align-self: stretch; font-size: var(--t-small); line-height: 1.45; }
-.alaw__links li { margin: 0; border-block-start: 1px solid var(--k-border); }
-.alaw__links a { display: block; padding-block: var(--k-space-3); }
-.home__block .alaw p.alaw__art { margin-block-start: auto; padding-block-start: var(--k-space-4); }
-.home__block p.alaw__art, .home__block p.alaw__note, .home__block p.alaw__foot { color: var(--k-ink-soft); font-size: .875rem; }
-.home__block .alaw-rest { list-style: none; margin: var(--k-space-5) 0 0; padding: 0 var(--k-space-6); background: #fff; border-radius: 1.25rem; }
-.alaw-rest > li { display: grid; grid-template-columns: 1fr 1fr; gap: var(--k-space-3) var(--k-space-7); margin: 0; padding-block: var(--k-space-5); }
-.alaw-rest > li + li { border-block-start: 1px solid var(--k-border); }
-.home__block .alaw-rest h3 { margin: 0 0 var(--k-space-2); font-size: 1rem; font-weight: 800; line-height: 1.35; }
-.home__block p.alaw__foot { margin-block-start: var(--k-space-5); max-width: 46rem; }
-@media (max-width: 900px) { .home__block .alaw { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 640px) { .home__block .alaw, .alaw-rest > li { grid-template-columns: 1fr; } }
+/* The accessibility law as a row of cards (AccessLaw.tsx, area/AreaLaw.tsx; the card itself is .sm-card in styles/home.css) and its page over all places (pages/LawOverall.tsx). */
+.k-theme p.alaw__state { display: flex; align-items: center; gap: .4rem; font-weight: 700; }
+.k-theme p.alaw__state--found { color: var(--sm-red); }
+.alaw__state--none svg { color: var(--k-success); }
+.k-theme p.alaw__foot.alaw__foot { margin-block-start: var(--k-space-5); max-width: 46rem; color: var(--k-ink-soft); font-size: .875rem; }
+.lawall { margin-block-start: var(--k-space-8); scroll-margin-block-start: 8rem; }
+.k-theme .lawall h2 { display: flex; align-items: center; gap: var(--k-space-3); margin: 0 0 var(--k-space-3); --mark: var(--sm-blue); }
+.k-theme .lawall > p { margin: 0 0 var(--k-space-3); }
+.k-theme .lawall__places { list-style: none; margin: var(--k-space-4) 0; padding: 0; border-block-end: 1px solid var(--k-border); }
+.k-theme .lawall__places > li { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: var(--k-space-2) var(--k-space-5); margin: 0; padding-block: var(--k-space-4); border-block-start: 1px solid var(--k-border); }
+.k-theme .lawall__places ul { list-style: none; display: grid; gap: var(--k-space-2); margin: 0; padding: 0; }
+.k-theme .lawall__places ul li { margin: 0; }
+@media (max-width: 640px) { .k-theme .lawall__places > li { grid-template-columns: 1fr; } }

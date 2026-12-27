@@ -82,6 +82,8 @@ export type AreaFacts = {
   evidence?: { total: number; picture: number; record: number; none: number }
   /** what a visitor can try on the home page, each with the finding it stands on */
   tries: Record<string, { slug: string; n: number } | undefined>
+  /** the accessibility law over all places, by duty (src/accessDuties.ts): where problems were found, and where none was in what was tested */
+  access?: Record<string, { found: { slug: string; findings: { n: number; title: T }[] }[]; none: string[] } | undefined>
   patterns: { id: string; count: number }[]
   map: { width: number; height: number; outline: string; shapes: { slug: string; d: string; x: number; y: number }[] } | null
 }

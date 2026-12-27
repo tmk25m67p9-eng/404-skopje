@@ -87,6 +87,12 @@
   .k-theme .areahome .hook--wide p:not([class]) { max-inline-size: 38rem; font-size: 1.1875rem; }
 }
 
+/* the accessibility law: a longer heading, on fewer lines, so that the cards are in view under it */
+.k-theme .areahome .ah-law h2 { max-inline-size: 32ch; font-size: clamp(1.875rem, 3.4vw, 2.75rem); }
+.k-theme .areahome .ah-law .ah-lead { max-inline-size: 52rem; }
+.ah-law .sm-scroller__head { flex-wrap: nowrap; }
+@media (max-width: 899px) { .ah-law .sm-scroller__head { flex-wrap: wrap; } }
+
 /* ---------- 4. ask for what is missing ---------- */
 .ah-ask { background: var(--sm-green); color: var(--sm-black); }
 .k-theme .areahome .ah-ask h2 { max-inline-size: 30ch; }

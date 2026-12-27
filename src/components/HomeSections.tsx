@@ -172,10 +172,10 @@ export function HomeSections({ findings }: { findings: number }) {
     <>
       {main.length > 0 && <Problems findings={findings} main={main} />}
       <Public />
+      <AccessLaw />
       <Request />
       <Documents />
       <Prototypes />
-      <AccessLaw />
       <Closing />
     </>
   )

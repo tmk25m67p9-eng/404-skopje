@@ -5,6 +5,7 @@ import type { BudgetLine } from '../town/types'
 import { HOME_COPY as C } from '../homeCopy'
 import { PlaceMap } from '../components/PlaceMap'
 import { Opening } from '../components/area/Opening'
+import { AreaLaw } from '../components/area/AreaLaw'
 import { AskLine } from '../components/area/AskLine'
 import { sorted } from '../smart/placeList'
 import { UnreadLine } from '../components/ReadBy'
@@ -27,7 +28,7 @@ const line = tried && LINES[`../towns/${tried.slug}/budget-line.ts`]
 /**
  * The home page of a list of places:
  *   1. what the site is, and what should be possible on a municipality's site   2. find your own place
- *   3. what was found, the budget line first   4. ask for what is missing   5. who else this is for
+ *   3. what was found, the budget line first, then the accessibility law over all places   4. ask for what is missing   5. who else this is for
  * It gives totals over all places and single examples, never one place beside another by how much was found.
  */
 export function AreaHome() {
@@ -71,6 +72,8 @@ export function AreaHome() {
       </section>
 
       {Examples && <Examples budget={line} />}
+
+      <AreaLaw />
 
       <section className="ah-ask" aria-labelledby="ask-h">
         <div className="k-container">

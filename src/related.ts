@@ -23,12 +23,12 @@ export const agencyCounts = (id: string) => {
   return { all: f.length, w1: f.filter((x) => x.w === 1).length, w2: f.filter((x) => x.w === 2).length, w3: f.filter((x) => x.w === 3).length }
 }
 
-/** The filters of the findings page: main problem, topic, institution, importance (1, 2, 3, 'info'; 'all' is the whole list). */
-export type Filters = { p?: string; t?: string; i?: string; v?: string }
+/** The filters of the findings page: main problem, topic, institution, importance (1, 2, 3, 'info'; 'all' is the whole list), duty of the accessibility law. */
+export type Filters = { p?: string; t?: string; i?: string; v?: string; l?: string }
 
 /** The address of a filtered view of the findings, so that every view can be shared. */
 export const findingsHref = (f: Filters = {}) => {
-  const q = (['p', 't', 'i', 'v'] as const).flatMap((k) => (f[k] ? [`${k}=${encodeURIComponent(f[k]!)}`] : [])).join('&')
+  const q = (['p', 't', 'i', 'v', 'l'] as const).flatMap((k) => (f[k] ? [`${k}=${encodeURIComponent(f[k]!)}`] : [])).join('&')
   return q ? `#/naodi?${q}` : '#/naodi'
 }
 

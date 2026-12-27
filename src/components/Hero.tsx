@@ -73,8 +73,8 @@ export function Hero({ kind, photo, photoLost, title, lead, jump, tiles, tilesLa
   )
 }
 
-/** A row of tiles that slides sideways: by finger, trackpad or keyboard, with two arrow buttons. Nothing moves by itself. */
-export function Scroller({ label, fit, children }: { label: T; fit?: boolean; children: ReactNode }) {
+/** A row of tiles that slides sideways: by finger, trackpad or keyboard, with two arrow buttons: under the tiles, or beside `head` when there is one. Nothing moves by itself. */
+export function Scroller({ label, fit, head, children }: { label: T; fit?: boolean; head?: ReactNode; children: ReactNode }) {
   const t = useT()
   const ref = useRef<HTMLUListElement>(null)
   const [edge, setEdge] = useState({ start: true, end: false })
@@ -91,16 +91,16 @@ export function Scroller({ label, fit, children }: { label: T; fit?: boolean; ch
     if (!el) return
     el.scrollBy({ left: dir * Math.max(280, el.clientWidth * 0.7), behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
   }
+  // no arrows where every tile already fits
+  const arrows = !fit && !(edge.start && edge.end) && <>
+    <button type="button" className="sm-btn sm-btn--blue sm-btn--icon" onClick={() => move(-1)} disabled={edge.start} aria-label={t({ mk: 'Претходно', en: 'Previous' })}><NlIcon name="arrow-left" size="md" /></button>
+    <button type="button" className="sm-btn sm-btn--blue sm-btn--icon" onClick={() => move(1)} disabled={edge.end} aria-label={t({ mk: 'Следно', en: 'Next' })}><NlIcon name="arrow-right" size="md" /></button>
+  </>
   return (
     <div className={`sm-scroller${fit ? ' sm-scroller--fit' : ''}`}>
+      {head && <div className="k-container sm-scroller__head"><div>{head}</div>{arrows && <div className="sm-scroller__nav">{arrows}</div>}</div>}
       <ul ref={ref} tabIndex={fit ? undefined : 0} aria-label={t(label)}>{children}</ul>
-      {/* no arrows where every tile already fits */}
-      {!fit && !(edge.start && edge.end) && (
-        <div className="k-container sm-scroller__nav">
-          <button type="button" className="sm-btn sm-btn--blue sm-btn--icon" onClick={() => move(-1)} disabled={edge.start} aria-label={t({ mk: 'Претходно', en: 'Previous' })}><NlIcon name="arrow-left" size="md" /></button>
-          <button type="button" className="sm-btn sm-btn--blue sm-btn--icon" onClick={() => move(1)} disabled={edge.end} aria-label={t({ mk: 'Следно', en: 'Next' })}><NlIcon name="arrow-right" size="md" /></button>
-        </div>
-      )}
+      {!head && arrows && <div className="k-container sm-scroller__nav">{arrows}</div>}
     </div>
   )
 }

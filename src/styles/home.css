@@ -7,6 +7,10 @@
 .sm-scroller > ul::-webkit-scrollbar { display: none; }
 .k-theme .sm-scroller > ul > li { position: relative; scroll-snap-align: start; flex: none; margin: 0; }
 .sm-scroller__nav { display: flex; justify-content: flex-end; gap: .5rem; margin-block-start: 1rem; }
+/* a heading with the arrows at its right, above the tiles; where the two do not fit side by side the arrows go under it */
+.sm-scroller__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; margin-block-end: 1.5rem; }
+.sm-scroller__head > .sm-scroller__nav { margin: 0 0 0 auto; }
+.k-theme .home__block .sm-scroller__head .home__sub { margin-block-end: 0; }
 .home__intro--tiles .sm-scroller { margin-block-start: 2rem; }
 .k-theme .sm-scroller > ul > li.sm-slide { display: flex; flex: 1 0 auto; flex-direction: column; justify-content: space-between; gap: 1.5rem; inline-size: min(78vw, 21rem); min-block-size: 22rem; overflow: hidden; border-radius: var(--k-radius-lg); }
 .k-theme .sm-slide > p { margin: 0; font-size: 1.75rem; font-weight: 800; line-height: 1.22; letter-spacing: -.02em; }
@@ -36,3 +40,20 @@
   .k-theme .sm-scroller--fit > ul:has(> li.sm-slide--photo:nth-child(2):last-child) { grid-template-columns: 1fr 3fr; }
   .k-theme .sm-scroller--fit > ul:has(> li.sm-slide--photo:nth-child(2):last-child) > li.sm-slide--photo { min-block-size: 27rem; }
 }
+
+/* ---------- cards in a row that slides: the accessibility law (AccessLaw.tsx, area/AreaLaw.tsx) ---------- */
+.k-theme .sm-scroller > ul > li.sm-card { --mark: var(--sm-blue); display: flex; flex-direction: column; inline-size: min(80vw, 22rem); min-block-size: 24rem; padding: var(--k-space-6); background: var(--sm-sky); border-radius: 1.25rem; }
+.sm-card__top { display: flex; align-items: center; justify-content: space-between; gap: var(--k-space-4); }
+.k-theme .sm-scroller .sm-card h3 { margin: var(--k-space-5) 0 var(--k-space-3); font-size: var(--t-h3); font-weight: 800; line-height: 1.25; letter-spacing: -.01em; }
+.k-theme .sm-scroller .sm-card > p { margin: 0; color: var(--k-ink-soft); line-height: 1.55; }
+.k-theme .sm-scroller .sm-card p.sm-card__small { margin: 0; color: var(--k-ink-soft); font-size: .875rem; }
+/* the way on stands at the foot of every card, at the same height */
+.sm-card__end { display: grid; gap: var(--k-space-3); margin-block-start: auto; padding-block-start: var(--k-space-6); }
+/* one link a card, and the whole card is its target */
+.k-theme .sm-card a.sm-card__go { display: flex; align-items: center; justify-content: space-between; gap: var(--k-space-4); color: var(--sm-black); font-weight: 600; text-decoration: none; }
+.sm-card__go::after { content: ''; position: absolute; inset: 0; border-radius: 1.25rem; }
+.k-theme .sm-card a.sm-card__go:focus-visible { outline: none; }
+.k-theme .sm-card a.sm-card__go:focus-visible::after { outline: 3px solid var(--sm-black); outline-offset: -3px; }
+@media (hover: hover) { .k-theme .sm-card:hover a.sm-card__go { text-decoration: underline; } .sm-card:hover .sm-card__go .sm-btn { background: var(--sm-black); color: #fff; } }
+/* on paper nothing slides */
+@media print { .k-theme .sm-scroller > ul:has(> .sm-card) { flex-wrap: wrap; overflow: visible; } }

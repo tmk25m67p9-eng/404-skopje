@@ -1,0 +1,24 @@
+/** The duties of the accessibility law: the cards on a place's home page (components/AccessLaw.tsx) and the findings behind each one (#/naodi?l=<duty>). */
+import type { T as Text } from './town/types'
+import { TOWN } from './town'
+import { byBody } from './town/words'
+
+const NO_RESULT = (mk: string, en: string): Text => byBody({ mk: `За оваа општина нема запишан резултат од проверка на ${mk}.`, en: `No result of a check of ${en} is recorded for this municipality.` }, { mk: `За Градот нема запишан резултат од проверка на ${mk}.`, en: `No result of a check of ${en} is recorded for the City.` })
+/** For a place whose findings are not published. */
+export const NOT_YET: Text = byBody({ mk: 'За оваа општина уште нема објавени наоди.', en: 'No findings are published yet for this municipality.' }, { mk: 'За Градот уште нема објавени наоди.', en: 'No findings are published yet for the City.' })
+
+/** `ours`: the law does not name the thing; a general condition of the law’s article 5 covers it on our reading. `why`: said under "not checked". `means`: what the duty is for, in one plain sentence. */
+export type Duty = { id: string; icon: string; means: Text; article: string; ours?: boolean; title: Text; why: Text; always?: boolean }
+export const DUTIES: Duty[] = [
+  { id: 'pictures', icon: 'camera', means: { mk: 'Кој не ја гледа сликата, треба да слушне што има на неа.', en: 'Someone who cannot see a picture should hear what is in it.' }, article: '8', title: { mk: 'Текст наместо слика', en: 'Text in place of a picture' }, why: NO_RESULT('тоа дали сликите имаат текстуален опис', 'the text for pictures') },
+  { id: 'keyboard', icon: 'keyboard', means: { mk: 'Кој не може да користи глувче, треба да стигне до сè со тастатура.', en: 'Someone who cannot use a mouse should reach everything with the keyboard.' }, article: '5, 8', title: { mk: 'Користење само со тастатура', en: 'Use with the keyboard alone' }, why: NO_RESULT('користењето само со тастатура', 'use with the keyboard alone') },
+  { id: 'captions', icon: 'captions', means: { mk: 'Кој не слуша, треба да може да прочита што е кажано.', en: 'Someone who cannot hear should be able to read what was said.' }, article: '8', title: { mk: 'Титлови или препис за снимки', en: 'Captions or a transcript for recordings' }, why: byBody({ mk: 'Снимките на оваа општина не се проверени.', en: 'The recordings of this municipality have not been checked.' }, { mk: 'Снимките на Градот не се проверени.', en: 'The recordings of the City have not been checked.' }) },
+  { id: 'statement', icon: 'file-text', means: { mk: 'Сајтот треба да каже што не е достапно и каде да се пријави проблем.', en: 'The site should say what is not accessible and where to report a problem.' }, article: '6', title: { mk: 'Изјава за пристапност', en: 'An accessibility statement' }, why: NO_RESULT('изјавата за пристапност', 'the accessibility statement') },
+  { id: 'documents', icon: 'eye', means: { mk: 'Кој не гледа, треба да може да слушне што пишува во документот.', en: 'Someone who cannot see should be able to hear what a document says.' }, article: '5, 8', ours: true, title: { mk: 'Документи што може да ги прочита читач на екран', en: 'Documents a screen reader can read' }, why: NO_RESULT('читливоста на документите', 'whether documents can be read') },
+  { id: 'language', icon: 'translate', means: { mk: 'Читачот на екран според јазикот избира како да ги изговори зборовите.', en: 'A screen reader picks how to pronounce words from the marked language.' }, article: '5', ours: true, title: { mk: 'Точно означен јазик на страницата', en: 'The page’s language marked correctly' }, why: NO_RESULT('јазикот означен на страниците', 'the language marked on the pages') },
+  { id: 'auto', icon: 'link', means: { mk: 'Копчето и линкот треба да имаат име, а текстот да се гледа јасно.', en: 'A button or link needs a name, and text needs to stand out from its background.' }, article: '5', ours: true, title: { mk: 'Имиња на копчиња и линкови, контраст', en: 'Names of buttons and links, contrast' }, why: NO_RESULT('имињата на копчињата и линковите и контрастот', 'names of buttons and links, and contrast') },
+  { id: 'request', icon: 'mail-open', means: { mk: 'Кој не може да прочита нешто, треба да може да го добие во друг формат.', en: 'Someone who cannot read something should be able to get it in another format.' }, article: '8', title: { mk: 'Одговор на барање за друг формат во 15 работни дена', en: 'An answer within 15 working days to a request for another format' }, always: true, why: { mk: 'Ова може да се провери само ако се испрати барање, а ние не испраќаме барања.', en: 'This can only be tested by sending a request, which we do not do.' } },
+]
+
+/** The findings behind a duty at the open place; none where its findings are not published. */
+export const dutyFindings = (id: string): number[] => TOWN.law?.rows[id]?.found ?? []

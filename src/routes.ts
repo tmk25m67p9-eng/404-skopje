@@ -17,6 +17,8 @@ import { Documents } from './pages/Documents'
 import { DocumentsHub } from './pages/DocumentsHub'
 import { Sessions } from './pages/Sessions'
 import { Missing } from './pages/Missing'
+import { LawOverall } from './pages/LawOverall'
+import { LAW_PAGE } from './accessOverall'
 import { Late } from './pages/Late'
 import { Obligations } from './pages/Obligations'
 import { Playbook } from './pages/Playbook'
@@ -29,7 +31,7 @@ import { OpenSource } from './pages/OpenSource'
 import { Record } from './pages/Record'
 import { S5Ask } from './pages/S5Ask'
 import { HowItCouldBe } from './pages/HowItCouldBe'
-import { MODE, TOWN } from './town'
+import { FACTS, MODE, TOWN } from './town'
 
 /** Pages about the project. With several places they open both inside the open place and without one; a single town shows them as its own. */
 const ABOUT_PAGES: Record<string, () => ReactElement> = {
@@ -68,5 +70,5 @@ const townPages = (): Record<string, () => ReactElement> => ({
 export const PAGES: Record<string, () => ReactElement> = {
   ...ABOUT_PAGES,
   ...(METHOD_PREVIEW ? { metod: MethodRoute } : {}),
-  ...(MODE === 'area' ? { '': AreaHome } : MODE === 'unchecked' ? { '': Unchecked } : townPages()),
+  ...(MODE === 'area' ? { '': AreaHome, ...(FACTS?.access ? { [LAW_PAGE]: LawOverall } : {}) } : MODE === 'unchecked' ? { '': Unchecked } : townPages()),
 }

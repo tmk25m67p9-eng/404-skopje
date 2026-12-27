@@ -93,6 +93,7 @@ export function Home() {
         </div>
       </section>
 
+      <AccessLaw />
       {prototypes().length > 0 && <section className="home__block" aria-labelledby="tools-h">
         <div className="k-container">
           <h2 id="tools-h">{t(C.toolsH)}</h2>
@@ -100,7 +101,6 @@ export function Home() {
           <ToolList level="h3" />
         </div>
       </section>}
-      <AccessLaw />
       </>}
 
       {!full && <section className="sm-band" aria-labelledby="band-h">

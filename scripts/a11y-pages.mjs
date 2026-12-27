@@ -9,6 +9,7 @@ const AT_ONCE = 6, PHONE = 375, DESKTOP = 1280
 const RULES = ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']
 const AREA_PAGES = [
   '',
+  'zakon-za-pristapnost',
   'za-proektot',
   'za-proektot/metod',
   'za-proektot/pristapnost',

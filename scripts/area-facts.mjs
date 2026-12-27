@@ -36,6 +36,14 @@ const stateOf = (k) => (byKey.has(k) ? state.get(k) ?? 'not' : undefined)
 const left = Object.entries(examples.tries).map(([id, keys]) => [id, standing(id, id === 'budget' ? keys.filter((k) => has(`src/towns/${k.split('/')[0]}/budget-line.ts`)) : keys, stateOf)])
 const tries = Object.fromEntries(left.filter(([, keys]) => keys.length).map(([id, [k]]) => { const f = byKey.get(k); return [id, { slug: f.slug, n: f.number }] }))
 
+// The accessibility law over all places: for each duty in the places' law.json, the findings that still stand, and where none was found in what
+// was tested. Every other place has no recorded result. In the words the findings already have.
+const laws = new Map(places.filter((s) => has(`src/towns/${s}/law.json`)).map((s) => [s, json(`src/towns/${s}/law.json`).rows]))
+const access = Object.fromEntries([...new Set([...laws.values()].flatMap(Object.keys))].map((duty) => {
+  const found = [...laws].map(([slug, rows]) => ({ slug, findings: (rows[duty]?.found ?? []).map((n) => byKey.get(`${slug}/${n}`)).filter(Boolean).map((f) => ({ n: f.number, title: { mk: f.headline_mk || f.finding_mk, en: f.headline_en || f.finding_en } })) }))
+  return [duty, { found: found.filter((x) => x.findings.length), none: [...laws].filter(([, rows]) => rows[duty]?.none).map(([slug]) => slug) }]
+}))
+
 // marked as terminated by the portal; the downloads do not carry the mark, so it is read from the place's own file
 const ended = places.flatMap((s) => (has(`src/towns/${s}/contracts.json`) ? json(`src/towns/${s}/contracts.json`).contracts.filter((c) => c.terminated) : []))
 const contracts = places.flatMap((s) => (has(`public/towns/${s}/data/${s}-contracts.json`) ? json(`public/towns/${s}/data/${s}-contracts.json`).contracts : []))
@@ -75,7 +83,7 @@ const facts = {
   checked: places.length, places: site.places.length,
   findings: all.length, substantial: all.filter((f) => f.importance === 'substantial').length,
   contracts: { n: contracts.length, mkd: Math.round(contracts.reduce((a, c) => a + (c.value_mkd || 0), 0)), ended: { n: ended.length, mkd: Math.round(ended.reduce((a, c) => a + (c.value || 0), 0)) } },
-  evidence, tries, patterns, map,
+  evidence, tries, access, patterns, map,
 }
 writeFileSync(new URL('src/areaFacts.json', root), `${JSON.stringify(facts)}\n`)
 

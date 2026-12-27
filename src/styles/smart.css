@@ -70,7 +70,7 @@ body { background: var(--sm-page); line-height: 1.6; font-feature-settings: "cv0
   .sm-btn--blue:hover { background: var(--sm-green); color: var(--sm-black); }
   .sm-btn--green:hover { background: #fff; color: var(--sm-black); }
 }
-.sm-btn:disabled { background: #d9dbe2; color: #555862; cursor: default; }
+.sm-btn:disabled { background: #d9dbe2; color: #4a4d57; cursor: default; }
 .k-theme :is(.sm-btn, .sm-menu a, .sm-menu button, .sm-search a):focus-visible { outline: 3px solid var(--sm-black); outline-offset: 3px; }
 .k-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
