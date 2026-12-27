@@ -1,0 +1,31 @@
+/* Every colour of every button, and nowhere else: docs/STYLE-GUIDE.md, section 6. tests/style.test.mjs stops a button colour in
+   any other file. Sizes and places stay with the part of the page they belong to. */
+
+/* ---------- on a light background ---------- */
+/* main: blue; black under the mouse, the keyboard or the finger */
+.k-theme :is(.sm-btn.sm-btn--blue, .utrecht-button.utrecht-button--primary-action) { background: var(--sm-blue); border-color: var(--sm-blue); color: #fff; text-decoration: none; }
+/* second: the same blue as an outline */
+.k-theme :is(.sm-btn.sm-btn--line, .utrecht-button.utrecht-button--secondary-action) { background: #fff; border-color: var(--sm-blue); color: var(--sm-blue); text-decoration: none; }
+.k-theme :is(.sm-btn.sm-btn--blue, .sm-btn.sm-btn--line, .utrecht-button.utrecht-button--primary-action, .utrecht-button.utrecht-button--secondary-action):is(:focus-visible, :active):not(:disabled),
+.k-theme .sm-card__go:is(:focus-visible, :active) .sm-btn.sm-btn--blue { background: var(--sm-black); border-color: var(--sm-black); color: #fff; }
+/* quiet: words only */
+.k-theme .utrecht-button.utrecht-button--subtle { background: transparent; border-color: transparent; color: var(--sm-blue); }
+.k-theme .utrecht-button.utrecht-button--subtle:is(:focus-visible, :active):not(:disabled) { color: var(--sm-black); text-decoration: underline; }
+
+/* ---------- on a blue or black background ---------- */
+.k-theme .sm-btn.sm-btn--green { background: var(--sm-green); border-color: var(--sm-green); color: var(--sm-black); text-decoration: none; }
+.k-theme .sm-btn.sm-btn--green:is(:focus-visible, :active):not(:disabled) { background: #fff; border-color: #fff; color: var(--sm-black); }
+
+@media (hover: hover) {
+  .k-theme :is(.sm-btn.sm-btn--blue, .sm-btn.sm-btn--line, .utrecht-button.utrecht-button--primary-action, .utrecht-button.utrecht-button--secondary-action):hover:not(:disabled),
+  .k-theme .sm-card:hover .sm-card__go .sm-btn.sm-btn--blue { background: var(--sm-black); border-color: var(--sm-black); color: #fff; }
+  .k-theme .utrecht-button.utrecht-button--subtle:hover:not(:disabled) { background: transparent; color: var(--sm-black); text-decoration: underline; }
+  .k-theme .sm-btn.sm-btn--green:hover:not(:disabled) { background: #fff; border-color: #fff; color: var(--sm-black); }
+}
+
+/* ---------- states ---------- */
+.k-theme :is(.sm-btn, .utrecht-button:not(.utrecht-button--subtle)):disabled { background: #d9dbe2; border-color: #d9dbe2; color: #4a4d57; cursor: default; }
+/* just copied: stays green under the mouse, which is still over the button */
+.k-theme .sm-btn.sm-btn.sm-btn--done:not(:disabled) { background: var(--sm-green); border-color: var(--sm-green); color: var(--sm-black); }
+.k-theme :is(.sm-btn, .utrecht-button):focus-visible { outline: 3px solid var(--sm-black); outline-offset: 3px; }
+.k-theme .sm-btn.sm-btn--green:focus-visible { outline-color: #fff; }

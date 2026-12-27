@@ -41,11 +41,6 @@
 .sm-paper--empty { display: grid; justify-items: center; align-content: center; gap: .75rem; min-block-size: 14rem; text-align: center; color: var(--k-ink-subtle); box-shadow: none; border: 2px dashed #9db4d6; }
 .sm-paper--empty p { margin: 0; max-width: 22rem; }
 .sm-btn--wide { inline-size: 100%; }
-/* just copied: stays green under the mouse, which is still over the button */
-.sm-btn.sm-btn--done, .sm-btn.sm-btn--done:hover { background: var(--sm-green); color: var(--sm-black); }
-.sm-btn--sky { background: var(--sm-sky); color: var(--sm-black); }
-.sm-btn--sky:visited { color: var(--sm-black); }
-@media (hover: hover) { .sm-btn--sky:hover { background: #cfe4ff; color: var(--sm-black); } }
 .sm-textbtn { display: inline-flex; align-items: center; gap: .35rem; min-block-size: 44px; padding: 0; border: 0; background: none; font: inherit; font-weight: 600; color: var(--sm-blue-dark); text-decoration: underline; cursor: pointer; }
 
 /* folded details, with a square plus */

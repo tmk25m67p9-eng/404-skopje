@@ -7,8 +7,6 @@
 /* the NL buttons and links take the app's colour */
 .app { --voorbeeld-kleuren-violet-500: var(--accent); --voorbeeld-kleuren-violet-600: var(--accent); }
 .app a { color: var(--accent); }
-.app .utrecht-button--primary-action:not(:disabled) { background: var(--accent); border-color: var(--accent); color: #fff; }
-.app .utrecht-button--secondary-action:not(:disabled) { border-color: var(--accent); color: var(--accent); background: #fff; }
 .app__wrap { width: 100%; max-width: 70rem; margin-inline: auto; padding-inline: 1.25rem; box-sizing: border-box; }
 .app__band { background: #ffd53d; color: #1a1a1a; font-size: var(--t-small); }
 .app__band p { margin: 0; padding-block: .6rem; }
@@ -190,6 +188,5 @@
 .pr-status--fixed { background: #e1f3ea; color: #14573b; }
 .pr-sample { border: 1px dashed var(--k-border-strong); color: var(--k-ink-soft); }
 .pr-map, .pr-split, .choices.pr-kinds, .flow__card .field, .pr-photo { align-self: stretch; inline-size: 100%; min-inline-size: 0; }
-.app .utrecht-button--subtle { color: var(--accent); }
 /* a council decision in one sentence: readable text, not a heading */
 .card2 > .decision { margin: 0; font-size: 1.0625rem; font-weight: 600; line-height: 1.5; }

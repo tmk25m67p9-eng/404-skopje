@@ -29,10 +29,6 @@ body { margin: 0; font-family: var(--k-font-display); background: var(--k-surfac
 .k-btn--lg { padding-block: var(--k-space-4); padding-inline: var(--k-space-6); font-size: var(--k-fs-body); }
 .k-btn--sm { padding-block: var(--k-space-2); padding-inline: var(--k-space-4); font-size: var(--k-fs-body-sm); }
 .k-btn--full { width: 100%; }
-.k-btn--on-dark { color: var(--k-on-dark) !important; border-color: color-mix(in srgb, var(--k-on-dark) 60%, transparent) !important; background: transparent !important; }
-@media (hover: hover) { .k-btn--on-dark:hover { border-color: var(--k-on-dark) !important; background: color-mix(in srgb, var(--k-on-dark) 10%, transparent) !important; } }
-.hero .utrecht-button--primary-action { background: var(--k-accent-on-dark); border-color: var(--k-accent-on-dark); color: var(--k-ink); }
-@media (hover: hover) { .hero .utrecht-button--primary-action:hover { background: var(--k-on-dark); border-color: var(--k-on-dark); color: var(--k-ink); } }
 
 /* ---------- table ---------- */
 .k-table { width: 100%; border-collapse: collapse; }

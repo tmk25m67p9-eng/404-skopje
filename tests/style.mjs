@@ -66,6 +66,26 @@ function faults() {
       out.push(`dot ${s.width} at ${at(e)}`)
   }
 
+  // a button is one of four, chosen by what is behind it (guide, section 6)
+  const BLUE = 'rgb(51, 72, 244)', WHITE = 'rgb(255, 255, 255)', BLACK = 'rgb(13, 14, 18)', GREEN = 'rgb(82, 251, 145)', CLEAR = 'rgba(0, 0, 0, 0)'
+  const BUTTONS = [
+    ['.sm-btn--blue, .utrecht-button--primary-action', BLUE, WHITE, 'light'],
+    ['.sm-btn--line, .utrecht-button--secondary-action', WHITE, BLUE, 'light'],
+    ['.utrecht-button--subtle', CLEAR, BLUE, 'light'],
+    ['.sm-btn--green', GREEN, BLACK, 'dark'],
+  ]
+  for (const b of document.querySelectorAll('.sm-btn, .utrecht-button')) {
+    if (!shown(b) || b.disabled || b.matches('.sm-btn--done, :hover, :focus-visible') || b.closest('.sm-card:hover')) continue
+    const kind = BUTTONS.find(([sel]) => b.matches(sel)), s = getComputedStyle(b)
+    if (!kind) { out.push(`a button of no kind at ${at(b)}`); continue }
+    if (s.backgroundColor !== kind[1] || s.color !== kind[2]) out.push(`button ${s.backgroundColor} with ${s.color} instead of ${kind[1]} with ${kind[2]} at ${at(b)}`)
+    let behind = b.parentElement
+    while (behind && getComputedStyle(behind).backgroundColor === CLEAR) behind = behind.parentElement
+    const [r, g, bl] = (behind ? getComputedStyle(behind).backgroundColor : WHITE).match(/[\d.]+/g).map(Number)
+    const back = (r * 299 + g * 587 + bl * 114) / 1000 < 128 ? 'dark' : 'light'
+    if (back !== kind[3]) out.push(`a button for a ${kind[3]} background stands on a ${back} one at ${at(b)}`)
+  }
+
   const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
   while (walk.nextNode()) {
     const text = walk.currentNode.textContent, e = walk.currentNode.parentElement

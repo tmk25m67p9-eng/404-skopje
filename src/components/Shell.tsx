@@ -80,7 +80,7 @@ export function Shell({ children, kiosk }: { children: ReactNode; kiosk: boolean
           )}
           {!kiosk && request}
           <div className="sm-header__tools">
-            {!kiosk && <button type="button" className="sm-btn sm-btn--search" onClick={() => setSearch(true)} aria-haspopup="dialog" aria-label={t({ mk: 'Пребарајте', en: 'Search' })} title={t({ mk: 'Пребарајте', en: 'Search' })}><NlIcon name="search" size="md" /></button>}
+            {!kiosk && <button type="button" className="sm-btn sm-btn--line sm-btn--search" onClick={() => setSearch(true)} aria-haspopup="dialog" aria-label={t({ mk: 'Пребарајте', en: 'Search' })} title={t({ mk: 'Пребарајте', en: 'Search' })}><NlIcon name="search" size="md" /></button>}
             <LangSwitch />
             {!kiosk && <button type="button" className="sm-btn sm-btn--blue sm-btn--icon sm-btn--menu" onClick={() => setMenu(true)} aria-haspopup="dialog" aria-label={t({ mk: 'Мени', en: 'Menu' })}><NlIcon name="menu" size="md" /></button>}
           </div>

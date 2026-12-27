@@ -58,20 +58,11 @@ body { background: var(--sm-page); line-height: 1.6; font-feature-settings: "cv0
 .k-theme .eyebrow::before { content: none; }
 .k-theme .section { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 
-/* ---------- buttons ---------- */
+/* ---------- buttons: shape and size; every colour is in buttons.css ---------- */
 .k-theme .utrecht-button { border-radius: var(--k-radius); font-weight: 600; min-block-size: 48px; }
 .sm-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-block-size: 48px; padding: .65rem 1.25rem; border: 2px solid transparent; border-radius: var(--k-radius); font: inherit; font-weight: 600; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer; }
-.sm-btn--blue { background: var(--sm-blue); color: #fff; }
-.sm-btn--blue:visited { color: #fff; }
-.sm-btn--green { background: var(--sm-green); color: var(--sm-black); }
-.sm-btn--green:visited { color: var(--sm-black); }
 .sm-btn--icon { inline-size: 48px; padding: 0; flex: none; }
-@media (hover: hover) {
-  .sm-btn--blue:hover { background: var(--sm-green); color: var(--sm-black); }
-  .sm-btn--green:hover { background: #fff; color: var(--sm-black); }
-}
-.sm-btn:disabled { background: #d9dbe2; color: #4a4d57; cursor: default; }
-.k-theme :is(.sm-btn, .sm-menu a, .sm-menu button, .sm-search a):focus-visible { outline: 3px solid var(--sm-black); outline-offset: 3px; }
+.k-theme :is(.sm-menu a, .sm-menu button, .sm-search a):focus-visible { outline: 3px solid var(--sm-black); outline-offset: 3px; }
 .k-sr { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- notice and header ---------- */
@@ -204,7 +195,6 @@ body { background: var(--sm-page); line-height: 1.6; font-feature-settings: "cv0
 .k-theme .sm-band h2 { color: #fff; }
 .sm-band p { margin: .75rem 0 0; max-width: 36rem; }
 .sm-band .sm-btn { justify-self: start; }
-.k-theme .sm-band .sm-btn:focus-visible { outline-color: #fff; }
 @media (min-width: 800px) { .sm-band__in { grid-template-columns: 1fr auto; } }
 
 /* ---------- cards and lists across the site: larger corners, quieter borders ---------- */
@@ -234,8 +224,7 @@ body { background: var(--sm-page); line-height: 1.6; font-feature-settings: "cv0
 .sm-nav a[aria-current] { color: var(--sm-blue); }
 .sm-nav a[aria-current]::after { content: ""; position: absolute; inset-inline: .6rem; inset-block-end: 3px; block-size: 3px; background: currentColor; }
 /* search: a square with a black icon and outline, blue on hover */
-.k-theme .sm-header .sm-btn--search { flex: 0 0 auto; inline-size: 48px; block-size: 48px; min-block-size: 0; padding: 0; justify-content: center; background: #fff; color: var(--sm-black); border: 2px solid var(--sm-black); border-radius: var(--k-radius); }
-@media (hover: hover) { .k-theme .sm-header .sm-btn--search:hover { background: #fff; color: var(--sm-blue); border-color: var(--sm-blue); } }
+.k-theme .sm-header .sm-btn--search { flex: 0 0 auto; inline-size: 48px; block-size: 48px; min-block-size: 0; padding: 0; justify-content: center; }
 @media (hover: hover) { .sm-nav a:hover { background: var(--sm-green); color: var(--sm-black); } }
 .k-theme .sm-header .sm-request { min-block-size: 44px; white-space: nowrap; }
 .sm-header .sm-request[aria-current] { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--sm-blue); }
@@ -389,8 +378,7 @@ html:has(dialog.sm-menu[open]), html:has(dialog.sm-search[open]) { overflow: hid
 .sm-placebar__name { display: inline-flex; align-items: center; flex: 1 1 10rem; min-inline-size: 0; min-block-size: 44px; font-weight: 800; font-size: 1.125rem; line-height: 1.3; color: var(--sm-black); text-decoration: none; }
 .sm-placebar__in > .sm-btn { margin-inline-start: auto; flex: none; }
 @media (max-width: 559px) { .sm-placebar__name + .sm-btn .sm-placebar__long { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; } }
-.sm-btn--line { background: #fff; border-color: var(--sm-blue); color: var(--sm-blue); }
-@media (hover: hover) { .sm-btn--line:hover { background: var(--sm-green); color: var(--sm-black); } .sm-placebar__name:hover { color: var(--sm-blue); text-decoration: underline; } }
+@media (hover: hover) { .sm-placebar__name:hover { color: var(--sm-blue); text-decoration: underline; } }
 .k-theme :is(.sm-placebar, .sm-places) :is(a, button):focus-visible { outline: 3px solid var(--sm-black); outline-offset: 3px; }
 .k-theme .sm-places { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); }
 .k-theme .sm-places > li { margin: 0; }
@@ -408,7 +396,6 @@ html:has(dialog.sm-menu[open]), html:has(dialog.sm-search[open]) { overflow: hid
 @media print { .sm-placebar { display: none !important; } }
 
 /* the apps' and forms' main buttons hover the same way */
-@media (hover: hover) { .k-theme .utrecht-button--primary-action:hover:not(:disabled) { background: var(--sm-green); border-color: var(--sm-green); color: var(--sm-black); } }
 
 /* ---------- findings: the list grouped by importance ---------- */
 .k-theme .frow .pill { position: relative; z-index: 1; } /* the card's own link covers the card: the badge stays on top of it */

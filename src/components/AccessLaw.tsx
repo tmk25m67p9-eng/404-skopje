@@ -54,8 +54,7 @@ export function DutyCard({ d, state, label, note, go }: { d: Duty; state: keyof 
         {note && <p className="sm-card__small">{t(note)}</p>}
         {go && (
           <a className="sm-card__go" href={go.href} aria-describedby={`al-${d.id}`}>
-            {t(go.label)}
-            <span className="sm-btn sm-btn--green sm-btn--icon" aria-hidden="true">→</span>
+            <span className="sm-btn sm-btn--blue">{t(go.label)} <span aria-hidden="true">→</span></span>
           </a>
         )}
       </div>

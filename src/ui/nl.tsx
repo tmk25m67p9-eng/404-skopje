@@ -39,16 +39,15 @@ const cx = (...a: (string | false | null | undefined)[]) => a.filter(Boolean).jo
 
 /* ------------------------------------------------------------------ button, link */
 type ButtonProps = {
-  children: ReactNode; variant?: string; size?: string; tone?: string; fullWidth?: boolean; ariaLabel?: string; disabled?: boolean
+  children: ReactNode; variant?: string; size?: string; fullWidth?: boolean; ariaLabel?: string; disabled?: boolean
   href?: string; target?: string; onClick?: () => void; type?: 'button' | 'submit'
 }
-export function NlButton({ children, variant = 'primary', size, href, onClick, target, tone, ariaLabel, type = 'button', fullWidth, disabled }: ButtonProps) {
+export function NlButton({ children, variant = 'primary', size, href, onClick, target, ariaLabel, type = 'button', fullWidth, disabled }: ButtonProps) {
   const cls = cx(
     'utrecht-button',
     variant === 'primary' ? 'utrecht-button--primary-action' : variant === 'ghost' ? 'utrecht-button--subtle' : 'utrecht-button--secondary-action',
     size === 'lg' && 'k-btn--lg',
     size === 'sm' && 'k-btn--sm',
-    tone === 'fixed-light' && 'k-btn--on-dark',
     'k-btn',
     fullWidth && 'k-btn--full',
   )

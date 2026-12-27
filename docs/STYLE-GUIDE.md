@@ -1,9 +1,9 @@
-# Icons and marks
+# Icons, marks and buttons
 
-One meaning has one mark. One job has one size. Colour always means something.
+One meaning has one mark. One job has one size and one button. Colour always means something.
 
-This is the whole rule set. It is enforced in three places: the sizes in `src/ui/nl.tsx`, the look in
-`src/styles/consistent.css`, and two checks (`npm test` for the source, `npm run test:style` for every page).
+This is the whole rule set. It is enforced in four places: the sizes in `src/ui/nl.tsx`, the look in
+`src/styles/consistent.css`, the buttons in `src/styles/buttons.css`, and two checks (`npm test` for the source, `npm run test:style` for every page).
 
 ## 1. Sizes: three, chosen by the job
 
@@ -21,6 +21,7 @@ This is the whole rule set. It is enforced in three places: the sizes in `src/ui
 | The text's own colour (black, or grey in a grey line) | nothing extra. This is the default |
 | Blue | something you can press; tile icons (decided 11 December 2026) |
 | White | on a filled blue or black button |
+| Black | the button you are on: under the mouse, the keyboard or the finger (section 6) |
 | Green, yellow, red | a status or an importance, always beside its word; amber and red also as the tint of a notice (section 5). Red only for something negative |
 
 No other shades. A caution is a black triangle on an amber tint.
@@ -81,9 +82,32 @@ One exception (23 December 2026): the first box has the tint and edge of the fin
 it is "Why it matters", red with a red triangle; for Important it is "What we found", amber with a black triangle.
 The importance is in words above it.
 
-## 6. Adding something new
+## 6. Buttons
 
-1. Find its meaning in section 3. If it has one, use that mark.
+Ask two questions: **what is behind the button**, and **is it the main thing to do here**?
+
+| Button | Use it | At rest | Under the mouse, the keyboard or the finger | In code |
+|---|---|---|---|---|
+| Main | the one thing to do in a block or a card, on a light background | blue, white text | **black, white text** | `sm-btn--blue`, `NlButton` primary |
+| Second | another action beside or instead of it, on a light background; search | white, blue edge and text | **black, white text** | `sm-btn--line`, `NlButton` outline |
+| Quiet | back, cancel, delete, previous and next page | blue words, no box | black words, underlined | `NlButton` ghost |
+| On dark | every button on a blue or black background | green, black text | **white, black text** | `sm-btn--green` |
+
+- Light means white, grey, sky blue, green or amber. Dark means our blue, black, or a dark picture.
+- One main button in a block. In a row of cards each card is its own block.
+- With the keyboard the button also gets a 3 px outline: black on light, white on dark.
+- A button that cannot be used yet is grey (`#d9dbe2`) and does not change.
+- “Copied” is the one state with its own colour: green, for as long as the word shows.
+- Words, then the arrow (section 3), together inside the button. An arrow alone is only for moving a row of cards.
+- At least 48 px high; 44 px in the header of a phone. Corners `--k-radius`.
+- Where a whole card is the link, the card’s button changes when the mouse is anywhere on the card.
+- Filters, tabs, switches, map marks and links in a text are not buttons, and this section is not about them.
+
+Every colour of a button is in `src/styles/buttons.css`. A page never gives a button its own.
+
+## 7. Adding something new
+
+1. Find its meaning in section 3. If it has one, use that mark. For a button, answer the two questions in section 6.
 2. Pick the size from the job in section 1.
 3. Leave the colour alone unless section 2 names one.
 4. Run `npm test` and `npm run test:style`.

@@ -107,7 +107,6 @@
 @media (forced-colors: active) { .ask__word[data-on] { visibility: hidden; } }
 .k-theme .areahome .ask__go { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 1.5rem; margin-block-start: 1.75rem; }
 .ask__go .sm-btn { min-block-size: 56px; padding-inline: 1.75rem; font-size: 1.125rem; }
-@media (hover: hover) { .k-theme .ask__go .sm-btn:hover { background: var(--sm-black); color: #fff; } }
 @media (max-width: 699px) { .ask__pick { display: grid; min-block-size: 56px; margin-block: .25rem .5rem; padding-inline-start: .75rem; font-size: 1.0625rem; letter-spacing: -.01em; } .ask__go .sm-btn { inline-size: 100%; } }
 
 /* ---------- 5. who else it is for ---------- */

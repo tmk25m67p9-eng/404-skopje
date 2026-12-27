@@ -51,8 +51,6 @@
 .cr-score p + p { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-block-start: .4rem; }
 .cr-ask { background: #e3f1ff; border-radius: 18px; padding: clamp(1.25rem, 3vw, 2rem); display: grid; gap: .9rem; justify-items: start; }
 .cr-ask > * { margin: 0; }
-.app .cr-ask a.sm-btn, .app .btnrow a.sm-btn { color: #fff; text-decoration: none; }
-.app .cr-ask a.sm-btn:hover, .app .btnrow a.sm-btn:hover { color: #0d0e12; }
 .cr-seat--silent { fill: #fff; stroke: #6b6f7b; stroke-width: 1.5; } .cr-key--silent { background: #fff; border: 1.5px solid #6b6f7b; }
 .cr-why { display: grid; gap: .8rem; }
 .cr-why > * { margin: 0; }

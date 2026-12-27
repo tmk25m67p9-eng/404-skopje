@@ -139,7 +139,7 @@ function Reader({ id }: { id: string }) {
       </ul>
       <p className="actions">
         <a className="sm-btn sm-btn--blue" href={r.url} target="_blank" rel="noreferrer"><NlIcon name="video-recorder" size="md" /> {t({ mk: 'Гледајте на YouTube', en: 'Watch on YouTube' })}</a>
-        {r.post && <a className="sm-btn sm-btn--sky" href={r.post} target="_blank" rel="noreferrer">{t(byBody({ mk: 'Објавата на општината', en: 'The municipality’s post' }, { mk: 'Објавата на градот', en: 'The City’s post' }))}</a>}
+        {r.post && <a className="sm-btn sm-btn--line" href={r.post} target="_blank" rel="noreferrer">{t(byBody({ mk: 'Објавата на општината', en: 'The municipality’s post' }, { mk: 'Објавата на градот', en: 'The City’s post' }))}</a>}
       </p>
       <Calc id="t-h" title={{ mk: 'Транскрипт', en: 'Transcript' }}>
         <div className="sm-finder sm-finder--inline">

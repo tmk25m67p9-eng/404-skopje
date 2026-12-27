@@ -39,7 +39,7 @@ export function Home() {
     ...(reg.length > 0 ? [
       <li key="found" className="sm-slide sm-slide--blue">
         <p>{t({ mk: problems === 1 ? '1 проблем, со извор и датум' : `${problems} ${one(problems) ? 'проблем' : 'проблеми'}, секој со извор и датум`, en: problems === 1 ? '1 problem, with a source and a date' : `${problems} problems, each with a source and a date` })}</p>
-        <a className="sm-btn sm-btn--white" href="#/naodi">{t({ mk: 'Видете ги наодите', en: 'See the findings' })} <span aria-hidden="true">→</span></a>
+        <a className="sm-btn sm-btn--green" href="#/naodi">{t({ mk: 'Видете ги наодите', en: 'See the findings' })} <span aria-hidden="true">→</span></a>
       </li>,
     ] : []),
   ]
@@ -109,7 +109,7 @@ export function Home() {
             <h2 id="band-h">{t(C.townH)}</h2>
             <p>{t(C.town)}</p>
           </div>
-          <a className="sm-btn sm-btn--blue" href="#/za-proektot/vo-vashiot-grad">{t(C.townLink)} <span aria-hidden="true">→</span></a>
+          <a className="sm-btn sm-btn--green" href="#/za-proektot/vo-vashiot-grad">{t(C.townLink)} <span aria-hidden="true">→</span></a>
         </div>
       </section>}
     </div>

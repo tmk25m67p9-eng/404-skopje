@@ -2,6 +2,7 @@ import { createRoot } from 'react-dom/client'
 import './styles/shared'
 import './styles/home.css'
 import './styles/consistent.css'
+import './styles/buttons.css'
 import { openPlace } from './town'
 import { settle, splitHash, watchLinks } from './place'
 

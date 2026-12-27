@@ -16,9 +16,6 @@
 .k-theme .sm-slide > p { margin: 0; font-size: 1.75rem; font-weight: 800; line-height: 1.22; letter-spacing: -.02em; }
 .k-theme .sm-scroller > ul > li.sm-slide--blue { padding: 1.75rem; background: var(--sm-blue); color: #fff; }
 .sm-slide--blue .sm-btn { align-self: flex-start; }
-.sm-btn--white { background: #fff; color: var(--sm-black); }
-.sm-btn--white:visited { color: var(--sm-black); }
-@media (hover: hover) { .sm-btn--white:hover { background: var(--sm-green); color: var(--sm-black); } }
 .k-theme .sm-scroller > ul > li.sm-slide--light { padding: 1.75rem; background: var(--sm-sky); }
 .k-theme .sm-slide--light > a { display: inline-flex; align-items: center; gap: .4rem; min-block-size: 44px; font-weight: 700; color: var(--sm-blue-dark); }
 .k-theme .sm-scroller > ul > li.sm-slide--photo { inline-size: min(82vw, 34rem); background: var(--sm-black); }
@@ -49,11 +46,10 @@
 .k-theme .sm-scroller .sm-card p.sm-card__small { margin: 0; color: var(--k-ink-soft); font-size: .875rem; }
 /* the way on stands at the foot of every card, at the same height */
 .sm-card__end { display: grid; gap: var(--k-space-3); margin-block-start: auto; padding-block-start: var(--k-space-6); }
-/* one link a card, and the whole card is its target */
-.k-theme .sm-card a.sm-card__go { display: flex; align-items: center; justify-content: space-between; gap: var(--k-space-4); color: var(--sm-black); font-weight: 600; text-decoration: none; }
+/* one link a card, and the whole card is its target; blue, and black under the mouse or the keyboard */
+.k-theme .sm-card a.sm-card__go { justify-self: start; color: var(--sm-black); text-decoration: none; }
 .sm-card__go::after { content: ''; position: absolute; inset: 0; border-radius: 1.25rem; }
 .k-theme .sm-card a.sm-card__go:focus-visible { outline: none; }
 .k-theme .sm-card a.sm-card__go:focus-visible::after { outline: 3px solid var(--sm-black); outline-offset: -3px; }
-@media (hover: hover) { .k-theme .sm-card:hover a.sm-card__go { text-decoration: underline; } .sm-card:hover .sm-card__go .sm-btn { background: var(--sm-black); color: #fff; } }
 /* on paper nothing slides */
 @media print { .k-theme .sm-scroller > ul:has(> .sm-card) { flex-wrap: wrap; overflow: visible; } }

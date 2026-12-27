@@ -306,8 +306,6 @@ body { font-family: var(--k-font-display, "Inter", system-ui, sans-serif); color
 .he-quote__mark:last-child { inset-inline-end: 0; inset-block-start: -.9rem; }
 .he-quote:lang(en) .he-quote__mark:first-child { inset-block: -.9rem auto; }
 .he-cards .sm-btn { text-align: left; justify-content: flex-start; gap: .5rem; }
-@media (hover: hover) { .he-cards .sm-btn--white:hover { background: var(--sm-green); color: var(--sm-black); } }
-.he-cards .sm-btn--white:focus-visible { background: var(--sm-green); color: var(--sm-black); }
 .home__block p.he-all { display: flex; flex-wrap: wrap; gap: var(--k-space-3) var(--k-space-7); margin-block-start: var(--k-space-7); }
 .he-how { max-width: 46rem; }
 .home__block .he-how h2 { margin-block-end: var(--k-space-3); }

@@ -55,7 +55,7 @@ function Problems({ main }: { findings: number; main: PlaceStory[] }) {
           <div className="he-feature__text">
             <h3 id={`pr-${first.def.id}`}>1. {t(first.facts?.headline ?? first.def.headline)}</h3>
             <p className="he-feature__line"><Quoted text={t(f.line)} /></p>
-            <a className="sm-btn sm-btn--white" href={go(first)} aria-describedby={`pr-${first.def.id}`}>{cta(first)} <span aria-hidden="true">→</span></a>
+            <a className="sm-btn sm-btn--green" href={go(first)} aria-describedby={`pr-${first.def.id}`}>{cta(first)} <span aria-hidden="true">→</span></a>
           </div>
           {first.def.icon && <span className="he-feature__icon"><NlIcon name={first.def.icon} size="art" /></span>}
         </div>
@@ -68,7 +68,7 @@ function Problems({ main }: { findings: number; main: PlaceStory[] }) {
                 {/* the same number as on the findings page, where the problems are listed in this order */}
                 <h3 id={`pr-${s.def.id}`}>{i + 2}. {t(s.facts?.headline ?? s.def.headline)}</h3>
                 <p className="he-cards__line">{t(g.line)}</p>
-                <a className="sm-btn sm-btn--white" href={go(s)} aria-describedby={`pr-${s.def.id}`}>{cta(s)} <span aria-hidden="true">→</span></a>
+                <a className="sm-btn sm-btn--blue" href={go(s)} aria-describedby={`pr-${s.def.id}`}>{cta(s)} <span aria-hidden="true">→</span></a>
               </li>
             )
           })}
@@ -154,7 +154,7 @@ function Closing() {
               <h3>{h}</h3>
               <p>{p}</p>
               <p className="he-feature__act">
-                <a className="sm-btn sm-btn--white" href="#/za-proektot/vo-vashiot-grad">{t({ mk: 'Почнете овде', en: 'Start here' })} <span aria-hidden="true">→</span></a>
+                <a className="sm-btn sm-btn--green" href="#/za-proektot/vo-vashiot-grad">{t({ mk: 'Почнете овде', en: 'Start here' })} <span aria-hidden="true">→</span></a>
                 <a className="he-feature__link" href="#/za-proektot/metod">{t({ mk: 'Како е проверено', en: 'How it was checked' })}</a>
               </p>
             </div>
