@@ -33,6 +33,7 @@ import { SCHOOL_DUTIES } from './schools'
 import { REPORTING } from './reporting'
 import { LEGIBILITY } from './legibility'
 import { DECISIONS, GAZETTE_PDF } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 
 const town: Town = {
@@ -53,6 +54,7 @@ const town: Town = {
     text: { mk: 'Скенираниот буџет од 39 страници, усвоен на 30.12.2025, е прочитан со машина: со пребарување. Збировите од член 1 се проверени. Не е верзијата по ребалансите.', en: 'The 39-page scanned budget adopted on 30 Dec 2025, read by machine, with search. The totals in Article 1 were checked. It is not the version after the revisions.' },
   },
   council: {
+    tool: COUNCIL_TOOL,
     gazette: { n: '10', url: GAZETTE_PDF, session: '2026-09-10', label: { mk: 'Службен гласник бр. 10 од 21.09.2026', en: 'Official gazette no. 10 of 21 Sep 2026' } },
     decisions: DECISIONS,
   },

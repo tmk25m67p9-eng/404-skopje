@@ -30,6 +30,7 @@ import { HOME } from './home'
 import { AGENCIES } from './agencies'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { DECISIONS, MINUTES_18 } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { SCHOOL_DUTIES } from './schools'
 import { INSTITUTIONS } from './institutions'
 import { LEGIBILITY } from './legibility'
@@ -113,6 +114,7 @@ const town: Town = {
     year: 2026, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: U.agendas,
     gazette: { n: '18. седница', url: MINUTES_18, session: '2026-09-28', label: { mk: 'Записник од 18. седница', en: 'Minutes of the 18th session' } },
     decisions: DECISIONS,

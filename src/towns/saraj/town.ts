@@ -45,6 +45,7 @@ import { CONTRACTS } from './contracts'
 import { PLAIN_EN } from './contracts-plain'
 import { DUTIES, DUTY_TOPIC } from './duties'
 import { DECISIONS, SESSION_POST } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { LEGIBILITY } from './legibility'
 import { DOCUMENTS, DOC_TOPIC } from './documents'
@@ -71,6 +72,7 @@ const town: Town = {
     year: 2026, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   council: {
+    tool: COUNCIL_TOOL,
     gazette: { n: '30', url: SESSION_POST, session: '2024-11-15', label: { mk: 'Вест на општината од 15.11.2024', en: 'The municipality’s news post of 15 Nov 2024' } },
     decisions: DECISIONS,
   },

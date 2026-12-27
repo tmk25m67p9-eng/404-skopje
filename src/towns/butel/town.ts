@@ -65,7 +65,8 @@ import { ASKS } from './asks'
 import { RECHECK } from './recheck'
 import { LINKS } from './links'
 import { CHANGES } from './changes'
-import { DECISIONS, GAZETTE_PAGE } from './decisions'
+import { DECISIONS } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { STORY_FACTS } from './storyFacts'
 import { LEGIBILITY } from './legibility'
 import { DOCUMENTS, DOC_TOPIC } from './documents'
@@ -186,8 +187,10 @@ const town: Town = {
     year: 2026, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: 'https://opstinabutel.gov.mk/%d0%b4%d0%bd%d0%b5%d0%b2%d0%b5%d0%bd-%d1%80%d0%b5%d0%b4-%d0%bd%d0%b0-%d1%81%d0%b5%d0%b4%d0%bd%d0%b8%d1%86%d0%b8/',
-    gazette: { n: '9/2026', url: GAZETTE_PAGE, session: '2026-08-31' },
+    // not a gazette: the outcome is not published, only the agenda
+    gazette: { n: '17. седница', url: 'https://opstinabutel.gov.mk/%d0%b4%d0%bd%d0%b5%d0%b2%d0%b5%d0%bd-%d1%80%d0%b5%d0%b4-%d0%bd%d0%b0-%d1%81%d0%b5%d0%b4%d0%bd%d0%b8%d1%86%d0%b8/', session: '2026-11-13', label: { mk: 'Дневен ред на 17. седница', en: 'Agenda of the 17th session' } },
     decisions: DECISIONS,
   },
   statute: {

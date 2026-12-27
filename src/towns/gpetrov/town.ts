@@ -52,6 +52,7 @@ import { AGENCIES } from './agencies'
 import { REPORTING } from './reporting'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { DECISIONS, GAZETTE_12 } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { LEGIBILITY } from './legibility'
 import { DOCUMENTS, DOC_TOPIC } from './documents'
 import { DUTIES, DUTY_TOPIC } from './duties'
@@ -117,6 +118,7 @@ const town: Town = {
     year: 2026, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: 'https://opstinagpetrov.gov.mk/sovet-2/pokana-i-dneven-red-za-sednitsa-sovet/',
     gazette: { n: 'Службен гласник 12/2026', url: GAZETTE_12, session: '2026-10-30', label: { mk: 'Службен гласник 12/2026', en: 'Official Gazette 12/2026' } },
     decisions: DECISIONS,

@@ -13,6 +13,7 @@ import { addAmendmentFindings } from '../../town/amendmentFindings'
 import { AGENCIES } from './agencies'
 import { SCHOOL_DUTIES } from './schools'
 import { DECISIONS, GAZETTE_14 } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { FINDINGS } from './findings'
 import { CERTAINTY, CLASSIFICATION, HEADLINES, WEIGHT } from './register'
@@ -81,6 +82,7 @@ const town: Town = {
   classification: CLASSIFICATION,
   certainty: CERTAINTY,
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: 'https://cair.gov.mk/cat_doc/publikime-ne-fleten-zyrtare/?lang=mk',
     gazette: { n: '19-та седница', url: GAZETTE_14, session: '2026-11-26', label: { mk: 'Службен гласник бр. 14 од 2.12.2026', en: 'Official gazette no. 14 of 2 Dec 2026' } },
     decisions: DECISIONS,

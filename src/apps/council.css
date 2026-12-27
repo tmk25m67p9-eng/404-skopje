@@ -1,0 +1,63 @@
+/* The council tool.
+   One colour for one answer, everywhere: blue for, red against, yellow abstained. The word always stands beside it. */
+.app { --cr-yes: #3348f4; --cr-no: #cf2330; --cr-abstained: #ffcf33; --cr-abstained-line: #8a6500; }
+.cr-result { display: inline-flex; align-items: center; gap: .35rem; padding: .2rem .65rem; border-radius: 999px; border: 1px solid #e2e4e9; background: #fff; color: #0d0e12; font-size: var(--t-caption); font-weight: 700; }
+.cr-result--yes svg { color: var(--cr-yes); }
+.cr-result--no svg { color: var(--cr-no); }
+.cr-tiles { display: grid; gap: .75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 800px) { .cr-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.cr-tile { appearance: none; font: inherit; text-align: start; display: grid; gap: .35rem; align-content: start; padding: 1.1rem; border: 2px solid #e2e4e9; border-radius: 14px; background: #fff; color: #0d0e12; cursor: pointer; }
+.cr-tile strong { font-size: 1.0625rem; line-height: 1.25; }
+.cr-tile span { font-size: var(--t-small); }
+.cr-tile svg { color: var(--accent); }
+.cr-tile:hover { border-color: var(--accent); }
+.cr-tile[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cr-tile[aria-pressed="true"] svg { color: #fff; }
+:is(.cr-tile, .cr-vote button):focus-visible { outline: 3px solid #0d0e12; outline-offset: 3px; }
+.cr-rows { list-style: none; margin: 0; padding: 0; }
+.cr-row { display: grid; gap: .6rem; padding-block: 1.25rem; border-block-start: 1px solid #e2e4e9; }
+.cr-row > *, .cr-official p { margin: 0; }
+.app .cr-row .decision { display: block; margin: 0; padding: 0; border: 0; background: none; font-size: 1.0625rem; font-weight: 600; line-height: 1.5; }
+.cr-row__head { display: flex; flex-wrap: wrap; gap: .5rem .75rem; align-items: center; }
+.cr-short { font-size: var(--t-small); font-variant-numeric: tabular-nums; }
+.cr-official { font-size: var(--t-small); }
+.cr-official summary { cursor: pointer; min-block-size: 1.75rem; }
+.cr-official p { padding-block: .4rem; }
+.cr-chamber { inline-size: 100%; display: grid; gap: .5rem; justify-items: center; }
+.cr-chamber svg { inline-size: 100%; max-inline-size: 17rem; }
+.cr-chamber .cr-counts { justify-content: center; }
+.cr-counts { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+.cr-chamber .cr-counts strong { font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.cr-key { display: inline-block; inline-size: .7rem; block-size: .7rem; border-radius: 50%; margin-inline-end: .35rem; box-sizing: border-box; }
+.cr-seat--yes { fill: var(--cr-yes); } .cr-key--yes { background: var(--cr-yes); }
+.cr-seat--no { fill: var(--cr-no); } .cr-key--no { background: var(--cr-no); }
+.cr-seat--abstained { fill: var(--cr-abstained); stroke: var(--cr-abstained-line); stroke-width: 1.5; } .cr-key--abstained { background: var(--cr-abstained); border: 1.5px solid var(--cr-abstained-line); }
+.cr-novote { display: flex; gap: .75rem; align-items: flex-start; margin: 0; padding: 1rem; border: 1.5px dashed #8a8e9c; border-radius: 10px; }
+.cr-novote svg { flex: none; }
+.app .cr-q { font-size: clamp(1.375rem, 3.2vw, 1.875rem); font-weight: 800; line-height: 1.25; }
+.cr-vote { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; inline-size: 100%; }
+.cr-vote button { appearance: none; font: inherit; font-weight: 700; min-block-size: 64px; padding: .5rem .2rem; font-size: clamp(.9375rem, 4vw, 1.0625rem); border: 2px solid transparent; border-radius: 12px; color: #fff; cursor: pointer; overflow-wrap: anywhere; }
+.cr-vote .cr-vote--yes { background: var(--cr-yes); }
+.cr-vote .cr-vote--no { background: var(--cr-no); }
+.cr-vote .cr-vote--abstained { background: var(--cr-abstained); border-color: var(--cr-abstained-line); color: #0d0e12; }
+.cr-vote button:hover:not(:disabled) { box-shadow: 0 0 0 3px #fff, 0 0 0 5px #0d0e12; }
+.cr-vote button:disabled { background: #fff; border-color: #d9dbe2; color: #555862; cursor: default; }
+.cr-reveal { inline-size: 100%; display: grid; gap: .9rem; }
+.cr-reveal > * { margin: 0; }
+.cr-reveal h3 { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; font-size: 1.125rem; padding-block-start: 1rem; border-block-start: 1px solid #e2e4e9; }
+.cr-score { list-style: none; margin: 0; padding: 0; inline-size: 100%; }
+.cr-score li { padding-block: .9rem; border-block-start: 1px solid #e2e4e9; }
+.cr-score p { margin: 0; }
+.cr-score p + p { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; margin-block-start: .4rem; }
+.cr-ask { background: #e3f1ff; border-radius: 18px; padding: clamp(1.25rem, 3vw, 2rem); display: grid; gap: .9rem; justify-items: start; }
+.cr-ask > * { margin: 0; }
+.app .cr-ask a.sm-btn, .app .btnrow a.sm-btn { color: #fff; text-decoration: none; }
+.app .cr-ask a.sm-btn:hover, .app .btnrow a.sm-btn:hover { color: #0d0e12; }
+.cr-seat--silent { fill: #fff; stroke: #6b6f7b; stroke-width: 1.5; } .cr-key--silent { background: #fff; border: 1.5px solid #6b6f7b; }
+.cr-why { display: grid; gap: .8rem; }
+.cr-why > * { margin: 0; }
+.cr-why--box { padding: clamp(1rem, 3vw, 1.5rem); border-radius: 14px; background: #f3f4f7; }
+.cr-reveal .cr-why--box h3 { padding: 0; border: 0; font-size: 1.25rem; line-height: 1.3; }
+.cr-why h4 { font-size: 1rem; }
+.cr-said { padding-inline-start: 1.1rem; display: grid; gap: .5rem; }
+.cr-said a { white-space: nowrap; }

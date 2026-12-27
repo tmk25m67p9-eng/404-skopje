@@ -32,6 +32,7 @@ import { INSTITUTIONS } from './institutions'
 import { CONTRACTS } from './contracts'
 import { DUTIES, DUTY_TOPIC } from './duties'
 import { DECISIONS, SESSION_POST } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { HOME } from './home'
 import { LEGIBILITY } from './legibility'
@@ -59,6 +60,7 @@ const town: Town = {
     year: 2025, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: 'https://sutoorizari.gov.mk/?p=6443',
     gazette: { n: '7-ма седница', url: SESSION_POST, session: '2026-06-26', label: { mk: 'Вести на општината од 2.7.2026', en: 'The municipality’s news posts of 2 Jul 2026' } },
     decisions: DECISIONS,

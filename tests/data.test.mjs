@@ -21,6 +21,31 @@ describe('the data of each town', () => withTowns(SLUGS, async ({ slug, TOWN, lo
   const [{ repairs }, { totals, placeStories }, { register }] = await Promise.all(['/src/fixed.ts', '/src/stories.ts', '/src/record.ts'].map(load))
   const counted = { total: totals().all, listed: register().map((r) => r.n), fixed: repairs().filter((x) => x.status === 'fixed').map((x) => x.finding), stories: placeStories() }
 
+  test(name('the council tool: votes are the same in both languages, and each question belongs to an item'), () => {
+    const c = TOWN.council
+    if (!c) return
+    for (const d of c.decisions) {
+      const mk = d.plain.mk.match(/ Гласање: (.+)\.$/)?.[1], en = d.plain.en.match(/ Vote: (.+)\.$/)?.[1]
+      const both = [[/(\d+) за/, /(\d+) for/], [/(\d+|ниту еден) против/, /(\d+|none) against/], [/(\d+) воздржан/, /(\d+) abstained/]]
+      const n = (text, re) => text?.match(re)?.[1].replace(/ниту еден|none/, '0')
+      for (const [a, b] of both) assert.equal(n(mk, a), n(en, b), `item ${d.n}`)
+      assert.equal(!!mk, /Гласање|Vote:/.test(d.plain.mk + d.plain.en), `item ${d.n}: the vote is the last sentence`)
+      assert.equal(d.plain.mk.startsWith('Не помина'), /not adopted/.test(d.plain.en), `item ${d.n}: the outcome`)
+    }
+    if (!c.tool) return
+    const known = new Set(c.decisions.map((d) => d.n)), asked = c.tool.ask.map((a) => a.n)
+    assert.equal(new Set(asked).size, asked.length)
+    for (const n of [...asked, ...(c.tool.alike ?? []).flatMap((a) => a.ns)]) assert.ok(known.has(n), `no item ${n}`)
+    for (const [n, w] of Object.entries(c.tool.whyNot ?? {})) {
+      const d = c.decisions.find((x) => x.n === Number(n)), [yes, no, abstained] = ['for', 'against', 'abstained'].map((k) => Number(d?.plain.en.match(new RegExp(`(\\d+) ${k}`))?.[1] ?? 0))
+      assert.ok(d?.plain.mk.startsWith('Не помина') && yes > no, `item ${n}: not adopted, with more for than against`)
+      assert.ok(w.present >= yes + no + abstained, `item ${n}: not more votes than members present`)
+      assert.equal(yes > w.present / 2, !!w.still, `item ${n}: enough votes by the general rule needs its own sentence`)
+      assert.ok(c.tool.rule, 'the rule has its source')
+    }
+    assert.ok(c.tool.noVotes || c.decisions.every((d) => / Vote: /.test(d.plain.en)), 'it says why votes are missing')
+  })
+
   test(name('the page of digital contracts says the same as the list of all contracts, and stores amounts the English way (1,770,000)'), () => {
     const own = TOWN.contracts?.own, rows = TOWN.contractsAll?.contracts
     if (!own || !rows) return

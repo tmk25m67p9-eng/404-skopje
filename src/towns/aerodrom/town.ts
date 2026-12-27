@@ -30,6 +30,7 @@ import { LEGIBILITY } from './legibility'
 import { DOCUMENTS, DOC_TOPIC } from './documents'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { DECISIONS, GAZETTE_20_PAGE } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import { STORY_FACTS } from './storyFacts'
 import { LIMITS, FIXES, CONTEXT } from './notes'
 import { ASKS } from './asks'
@@ -77,6 +78,7 @@ const town: Town = {
     year: 2026, pdf: BUDGET_PDF, total: BUDGET_TOTAL, areas: BUDGET_AREAS, income: INCOME, namedProjects: [],
   },
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: U.sessionNotice,
     gazette: { n: '20/2026', url: GAZETTE_20_PAGE, session: '2026-11-26' },
     decisions: DECISIONS,

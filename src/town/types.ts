@@ -24,6 +24,35 @@ type LatestSessionData = {
 
 export type Decision = { n: number; topic: Topic; plain: T; title: string; you?: T }
 
+/** The council tool's own words for a place (src/towns/<town>/council.ts). Every part has a plain fallback, so a new place works without it. */
+export type CouncilTool = {
+  /** What the list is made from, after “Source:”. */
+  from: T
+  /** Only an agenda is published: what was decided is not known. */
+  agendaOnly?: true
+  /** Why no votes are shown; left out where they are. */
+  noVotes?: T
+  /** Three to five items to vote on, each as a neutral question that does not say how it ended. */
+  ask: { n: number; q: T }[]
+  /** Items that say the same about several bodies, folded into one row. */
+  alike?: { ns: number[]; name: T }[]
+  /** A better topic than the one in decisions.ts, by item number. */
+  topic?: Record<number, Topic>
+  /** Items recorded as not adopted although more voted for than against, by item number: what the minutes and the law say about it. */
+  whyNot?: Record<number, {
+    /** Members the minutes record as present right before this vote, and the page that says so. */
+    present: number; page: number
+    /** Said when the votes were enough by the general rule, and it was still not adopted. */
+    still?: T
+    /** Where `still` can be read. */
+    stillAt?: { label: T; href: string }
+    /** What was said before the vote, by role and without names. */
+    said: { t: T; page: number }[]
+  }>
+  /** The rule for how many votes are needed, as read. */
+  rule?: { label: T; href: string }
+}
+
 export type Notice = { when: T; title: T; why: T; topic: string; href: string; urgent?: boolean }
 
 import type { TopicId, ProblemId } from '../taxonomy'
@@ -188,6 +217,7 @@ export type Town = {
   }
   /** Check 4. */
   council?: {
+    tool?: CouncilTool
     sessionsPage?: string; decisions: Decision[]; routineCount?: number; hiddenPaymentsCount?: number; latest?: LatestSessionData
     /** label: the name of the source, where it is not a gazette issue (e.g. the session's minutes) */
     gazette: { n: string; url: string; session: string; label?: T }

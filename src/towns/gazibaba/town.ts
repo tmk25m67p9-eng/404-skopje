@@ -30,6 +30,7 @@ import { AGENCIES } from './agencies'
 import { REPORTING } from './reporting'
 import { SCHOOL_DUTIES } from './schools'
 import { DECISIONS, MINUTES_18 } from './decisions'
+import { COUNCIL_TOOL } from './council'
 import CONTRACTS_JSON from './contracts.json'
 import AMENDMENTS from './amendments.json'
 import AMENDMENT_FINDINGS from './amendment-findings.json'
@@ -54,6 +55,7 @@ const town: Town = {
   hiddenApps: ['izvestaj'], // switched off: remove the name to bring that app back
   schools: SCHOOL_DUTIES,
   council: {
+    tool: COUNCIL_TOOL,
     sessionsPage: U.minutes,
     gazette: { n: '18. седница', url: MINUTES_18, session: '2026-10-14', label: { mk: 'Записник од 18. седница', en: 'Minutes of the 18th session' } },
     decisions: DECISIONS,
