@@ -858,7 +858,7 @@
       "status": "standing",
       "topic": "privacy",
       "kind_of_problem": "wrong",
-      "importance": "important",
+      "importance": "small",
       "certainty": 80,
       "evidence": "likely",
       "institution": "council",

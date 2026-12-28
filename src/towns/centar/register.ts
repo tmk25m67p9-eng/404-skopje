@@ -31,7 +31,7 @@ export const ROWS: Record<number, Row> = {
   16: [3, 'decisions', 'on-record', 90, 'F', h('Седниците се снимаат, но сајтот не води до снимките', 'Sessions are recorded, but the site does not link to them')],
   17: [3, 'decisions', 'wrong', 90, 'J', h('Покана за „десетта седница“ свикува деветта', 'A “tenth session” invitation convenes the ninth')],
   18: [3, 'websites', 'cant-open', 90, 'B', h('Седум линкови на сајтот не се отвораат', 'Seven links on the site do not open')],
-  19: [2, 'websites', 'cant-open', 92, 'B', h('Десет линкови кон други сајтови водат до непостоечки страници', 'Ten links to other websites lead to missing pages')],
+  19: [2, 'websites', 'cant-open', 92, 'B', h('Десет линкови кон други сајтови не отвораат страница', 'Ten links to other websites open no page')],
   20: [3, 'websites', 'wrong', 92, 'J', h('Празни страници и образец „XXX“', 'Empty pages and an “XXX” placeholder')],
   21: [2, 'websites', 'wrong', 85, 'A', h('Ниту една тестирана страница не поминува', 'No tested page passes the access rules')],
   22: [2, 'websites', 'wrong', 90, 'A', h('Внатрешните страници се пошироки од телефонот', 'Inner pages are wider than a phone screen')],

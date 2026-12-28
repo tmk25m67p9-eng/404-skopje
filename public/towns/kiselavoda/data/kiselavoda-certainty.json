@@ -13,7 +13,7 @@
   "claim": "The older address kiselavoda.gov.mk, which pages on the site still use, does not send the full certificate chain: on 20 Dec 2026 the test gives “unable to verif",
   "certainty": 90,
   "how_checked": "a test of the secure connection, 20 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the old address answered HTTP 503 and the certificate chain could not be checked from here, so it is not marked “same”. Earlier (20.12.2026): first reading."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the old address still does not send the full certificate chain, and the new one does. The number of e-mail addresses (29) is not confirmed: we counted 21 on three pages. Earlier (20.12.2026): first reading."
  },
  {
   "kind": "finding",

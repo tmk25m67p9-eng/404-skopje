@@ -23,7 +23,7 @@ export const ROWS: Record<number, Row> = {
   16: [3, "money", "not-found", 90, "K", {"mk": "Нема граѓански буџет за 2025 и 2026 година", "en": "No citizens’ budget for 2025 or 2026"}],
   17: [3, "environment", "not-found", 92, "M", {"mk": "На насловната нема 112", "en": "No 112 on the home page"}],
   18: [3, "privacy", "wrong", 90, "I", {"mk": "Недостасуваат заштитни заглавија", "en": "Protective headers are missing"}],
-  19: [2, "privacy", "wrong", 80, "H", {"mk": "Фонтови од Google пред согласност", "en": "Google fonts before consent"}],
+  19: [3, "privacy", "wrong", 80, "H", {"mk": "Фонтови од Google пред согласност", "en": "Google fonts before consent"}],
   20: [2, "websites", "not-found", 80, "A", {"mk": "Не најдовме изјава за пристапност", "en": "We found no accessibility statement"}],
   21: [3, "money", "on-record", 92, "E", {"mk": "264 договори, околу 1.286 милиони денари", "en": "264 contracts, about 1,286 million denars"}],
   22: [1, "money", "cant-read", 97, "K", {"mk": "Буџетот за 2026 е скениран и не може да се пребара", "en": "The 2026 budget is a scan and cannot be searched"}],

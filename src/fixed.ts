@@ -13,6 +13,13 @@ export function repairs(changes: Changes | undefined = TOWN.changes): Repair[] {
   return [...last.values()].filter((c): c is Repair => c.status === 'fixed' || c.status === 'partly').sort((a, b) => b.date.localeCompare(a.date) || a.finding - b.finding)
 }
 
+/** Whether this entry only says again what the finding's entry before it said: a repair that was seen once more, not a new one. */
+export function seenAgain(entry: Change, changes: Changes | undefined = TOWN.changes): boolean {
+  if (entry.status !== 'fixed' && entry.status !== 'partly') return false
+  const before = inOrder(changes).filter((c) => c.finding === entry.finding && c.date < entry.date && !['corrected', 'disputed', 'confirmed'].includes(c.status)).pop()
+  return before?.status === entry.status
+}
+
 export type Mistake = Changes['method'][number] & { wrong: NonNullable<Changes['method'][number]['wrong']> }
 
 /** Our own mistakes: findings that were wrong, corrected or withdrawn, the newest first. */

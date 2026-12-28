@@ -154,10 +154,10 @@
  {
   "kind": "finding",
   "n": 34,
-  "claim": "Of nine school sites in Aerodrom, a contact for protected reporting was found on one (Dimitar Vlahov). On five none was found (Blaže Koneski, Dimitar Makedonski",
+  "claim": "Of nine addresses of school sites in Aerodrom, a contact for protected reporting was found on one (Dimitar Vlahov). On five none was found (Blaže Koneski, Dimit",
   "certainty": 80,
-  "how_checked": "checked on the schools’ websites, 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the “Dimitar Vlahov” site has a contact for protected reporting; on “Blaže Koneski”, “Dimitar Makedonski”, “Brakja Miladinovci”, “Aleksandar Makedonski” and “Gjorgjija Pulevski” we did not find one. The part about the three sites that were not read is not confirmed. Earlier: first reading on 22 Dec 2026."
+  "how_checked": "checked on the schools’ websites, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: only the “Dimitar Vlahov” site has a contact, and on five we did not find one. The other three addresses do not exist; it wrongly said before that they do not allow reading by a program."
  },
  {
   "kind": "finding",
@@ -189,7 +189,7 @@
   "claim": "The picture “Materials for the Council’s sessions” and the menu link lead to an address that asks for a sign-in: the answer is 401, “sign-in required”. Tried tw",
   "certainty": 92,
   "how_checked": "a test of the links, twice, 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the picture and the link on the home page still point to 88.85.97.30:81, but that address did not answer from here (connection refused). Earlier: first reading on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the picture and the link on the home page lead to the same address, which asks for a sign-in (401)."
  },
  {
   "kind": "finding",

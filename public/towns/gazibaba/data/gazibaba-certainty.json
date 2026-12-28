@@ -146,10 +146,10 @@
  {
   "kind": "finding",
   "n": 19,
-  "claim": "The national procurement portal lists 301 contracts of the Municipality of Gazi Baba from 15 Feb 2023 to 14 Dec 2026, about 2,297 million denars in all (value a",
+  "claim": "The national procurement portal lists 303 contracts of the Municipality of Gazi Baba from 15 Feb 2023 to 24 Dec 2026, about 2,299 million denars in all (value a",
   "certainty": 92,
-  "how_checked": "e-nabavki.gov.mk, 18 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the portal now lists 303 contracts from 15 Feb 2023 to 24 Dec 2026, about 2,299 million denars. The text of the finding and the contract tool are not yet updated. Earlier (24 Dec 2026): 301 contracts."
+  "how_checked": "e-nabavki.gov.mk, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the portal lists 303 contracts (301 before), about 2,299 million denars. Two contracts were added, of 21 and 24 December 2026."
  },
  {
   "kind": "finding",

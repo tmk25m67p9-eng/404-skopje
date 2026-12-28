@@ -34,7 +34,7 @@ const brw = { mk: "проверено во прелистувач, 18.12.2026", 
 const pdf = { mk: "документите преземени и читани, 18.12.2026", en: "documents downloaded and read, 18 Dec 2026" }
 const auto = { mk: "автоматска проверка во прелистувач (axe-core) и преку јавниот API на сајтот, 18.12.2026", en: "automatic check in a browser (axe-core) and through the site’s public API, 18 Dec 2026" }
 const head = { mk: "проверка на заглавија, 18.12.2026", en: "header check, 18 Dec 2026" }
-const portal = { mk: "e-nabavki.gov.mk, 18.12.2026", en: "e-nabavki.gov.mk, 18 Dec 2026" }
+const portal = { mk: "e-nabavki.gov.mk, 28.12.2026", en: "e-nabavki.gov.mk, 28 Dec 2026" }
 
 export const FINDINGS: Findings = {
   withdrawn: [28], // accurate, but it showed no problem (24 Dec 2026)
@@ -106,8 +106,8 @@ export const FINDINGS: Findings = {
         mk: "Страницата „Јавни набавки“ ги нуди годишните планови за 2023 и 2024 и индикаторите за 2023. Нема план за 2025 или 2026 ниту договори. Договорите се на националниот портал.",
         en: "The “Public procurement” page offers the annual plans for 2023 and 2024 and the indicators for 2023. There is no plan for 2025 or 2026 and no contracts. The contracts are on the national portal." } },
       { id: 19, kind: "record", source: portal, href: U.portal, what: {
-        mk: "На националниот портал за набавки има 301 договор на Општина Гази Баба од 15.2.2023 до 14.12.2026, вкупно околу 2.297 милиони денари (вредност според порталот). Порталот означува 4 од нив, вредни околу 40,6 милиони денари, како раскинати (проверено на 24.12.2026); и тие се во збирот.",
-        en: "The national procurement portal lists 301 contracts of the Municipality of Gazi Baba from 15 Feb 2023 to 14 Dec 2026, about 2,297 million denars in all (value as the portal shows it). The portal marks 4 of them, worth about 40.6 million denars, as terminated (checked on 24 Dec 2026); they are included in the total." } },
+        mk: "На националниот портал за набавки има 303 договори на Општина Гази Баба од 15.2.2023 до 24.12.2026, вкупно околу 2.299 милиони денари (вредност според порталот). Порталот означува 4 од нив, вредни околу 40,6 милиони денари, како раскинати (проверено на 28.12.2026); и тие се во збирот.",
+        en: "The national procurement portal lists 303 contracts of the Municipality of Gazi Baba from 15 Feb 2023 to 24 Dec 2026, about 2,299 million denars in all (value as the portal shows it). The portal marks 4 of them, worth about 40.6 million denars, as terminated (checked on 28 Dec 2026); they are included in the total." } },
     ] },
     { id: "rights", title: { mk: "Право на информација", en: "The right to know" }, items: [
       { id: 20, kind: "gap", source: pdf, href: U.infoList, what: {

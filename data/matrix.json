@@ -4463,7 +4463,7 @@
   },
   {
    "id": "RTK-10",
-   "v": 1,
+   "v": 2,
    "ask": "Are answers to information requests published?",
    "appliesTo": ["M", "S", "K", "C"],
    "basis": "OWN",
@@ -4473,6 +4473,7 @@
    "evidence": "Address, or the search record",
    "rating": 3,
    "recheck": "yearly",
+   "partly": "Answers older than a year.",
    "area": "The right to know",
    "level": "own standard",
    "about": "civic",
@@ -4482,7 +4483,8 @@
      "ask": "Дали се објавени одговорите на барањата за информации?",
      "sample": "Страницата за информации; ABSENT",
      "fail": "Не се објавени одговори.",
-     "evidence": "Адресата, или записот од пребарувањето"
+     "evidence": "Адресата, или записот од пребарувањето",
+     "partly": "Одговорите се постари од една година."
     },
     "requirement": {
      "mk": "Одговорите на барањата за информации се објавени, без лични податоци на барателот.",
@@ -4493,7 +4495,7 @@
     "who": {"mk": "Жители и новинари.", "en": "Residents and journalists."},
     "importance": {"mk": "Ситно: корисен додаток.", "en": "Small: a helpful extra."},
     "limits": {"mk": "Можно е да немало барања; се проверува годишниот извештај.", "en": "A body may have received no requests; check the annual report."},
-    "passes": {"mk": "Одговори се објавени.", "en": "Answers are published."}
+    "passes": {"mk": "Објавени се одговори од последната година.", "en": "Answers from the last year are published."}
    }
   },
   {

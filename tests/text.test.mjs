@@ -12,7 +12,7 @@ const { jsx } = await load('/src/text/jsx-runtime.ts')
 const { findQuotes } = await load('/src/text/quotes.ts')
 const { asLatin } = await load('/src/text/latin.ts')
 const { cut } = await load('/src/text/urls.ts')
-const { repairs, disputes } = await load('/src/fixed.ts')
+const { repairs, seenAgain, disputes } = await load('/src/fixed.ts')
 
 test('documents, laws and pages called by name are found in a text, and nothing else is', () => {
   const names = (text) => findNames(text).map(([a, b]) => text.slice(a, b))
@@ -64,6 +64,24 @@ test('the page of fixed findings holds each finding once, by its last change', (
     ],
   })
   assert.deepEqual(got.map((x) => [x.finding, x.status]), [[3, 'partly'], [1, 'fixed']])
+})
+
+test('a repair seen again is not shown as a new one', () => {
+  const e = (finding, status, date) => ({ finding, status, date, evidence: 'https://x.mk/' })
+  const findings = [
+    e(1, 'fixed', '2027-01-04'),
+    e(1, 'fixed', '2027-01-11'),
+    e(2, 'partly', '2027-01-04'),
+    e(2, 'fixed', '2027-01-11'),
+    e(3, 'fixed', '2027-01-04'),
+    e(3, 'worse', '2027-01-11'),
+    e(3, 'fixed', '2027-01-18'),
+    e(4, 'partly', '2027-01-04'),
+    e(4, 'corrected', '2027-01-11'),
+    e(4, 'partly', '2027-01-18'),
+  ]
+  const again = findings.filter((x) => seenAgain(x, { method: [], findings })).map((x) => [x.finding, x.date])
+  assert.deepEqual(again, [[1, '2027-01-11'], [4, '2027-01-18']])
 })
 
 test('words in quotation marks are found, and stand apart in a text', () => {

@@ -117,7 +117,7 @@
   "claim": "Three banners on the home page do not reach a page: shareworkspaceskopje.mk does not exist; the environment-plan survey ends at “the file does not exist”; and o",
   "certainty": 90,
   "how_checked": "link and address check (DNS and browser), 24 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: shareworkspaceskopje.mk does not exist and the environment-plan survey ends at a missing page. The certificate warning on the third banner cannot be checked from here. Earlier (24 Dec 2026): partly fixed."
+  "double_check": "2026-12-28: partly. Checked on 28 Dec 2026: the three banners still open no page: shareworkspaceskopje.mk does not exist, the environment-plan survey ends at a missing page, and on the adventure-park banner the certificate is not for that address."
  },
  {
   "kind": "finding",
@@ -125,7 +125,7 @@
   "claim": "The “My card” banner on the home page and the link on the Services page lead to mojkarpos.mk. The name is registered but leads to no website: it has no address ",
   "certainty": 88,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the banner and the link lead to mojkarpos.mk, which has no address record. Whether the name is registered was not checked. Earlier (24 Dec 2026): still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the banner and the link lead to mojkarpos.mk. The name is registered but has no address record."
  },
  {
   "kind": "finding",
@@ -149,7 +149,7 @@
   "claim": "The “Archive” link at the top of every page leads to arhiva.karpos.gov.mk. Over https its certificate expired on 9 Nov 2026 and the browser stops with a warning",
   "certainty": 93,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the archive answers with error 503, and the link on the site now goes over http. The certificate cannot be checked from here. Earlier (24 Dec 2026): still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the archive’s certificate expired on 9 Nov 2026, and the page answers with error 503. The link on the site now goes over http."
  },
  {
   "kind": "finding",
@@ -245,7 +245,7 @@
   "claim": "karpos.gov.mk now sends the protective header Strict-Transport-Security, but not Content-Security-Policy. The register of polluters sends neither. The domain’s ",
   "certainty": 90,
   "how_checked": "header and DNS record check, 24 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: karpos.gov.mk sends Strict-Transport-Security but not Content-Security-Policy, and the register of polluters sends neither. The DMARC rule cannot be checked from here. Earlier (24 Dec 2026): partly fixed."
+  "double_check": "2026-12-28: partly. Checked on 28 Dec 2026: karpos.gov.mk sends the header Strict-Transport-Security but not Content-Security-Policy. The register of polluters sends neither, and the DMARC rule still only monitors."
  },
  {
   "kind": "finding",
@@ -309,7 +309,7 @@
   "claim": "The municipality’s pages list ten primary schools and four kindergartens as its own. After the third revision of the 2026 budget, 573,421,000 denars are planned",
   "certainty": 90,
   "how_checked": "the municipality’s and the City of Skopje’s pages and the budget’s Excel tables, 29 Nov 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the budget amounts are confirmed, and the pages list ten schools and four kindergartens. The City's page on public companies was not opened. Earlier (24 Dec 2026): still the case, amounts not read again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the budget amounts, the ten schools and the four kindergartens are as in the finding. The City’s page lists the companies for water, cleaning, streets, parks and stray dogs."
  },
  {
   "kind": "finding",
@@ -421,7 +421,7 @@
   "claim": "Of the ten primary schools and four kindergartens, 47 pages on 11 websites were tested automatically: none passes all the accessibility rules (axe-core); each f",
   "certainty": 85,
   "how_checked": "automatic check of the websites in a browser (axe-core, addresses), 24 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: 48 pages on 11 sites were tested and none passes; a page fails 3 to 12 rules. The pages are not the same set, so the range of 2 to 14 is not confirmed. Earlier (24 Dec 2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the same 47 pages on 11 sites were tested again. None passes, and a page fails 2 to 14 rules."
  },
  {
   "kind": "finding",

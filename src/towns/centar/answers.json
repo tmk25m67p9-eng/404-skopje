@@ -40,7 +40,10 @@
   "ACC-02": {
    "outcomes": {
     "M": [
-     "not-tried"
+     "fail",
+     [
+      99
+     ]
     ],
     "W": [
      "not-tried"
@@ -1331,7 +1334,7 @@
   "RTK-10": {
    "outcomes": {
     "M": [
-     "fail",
+     "partly",
      [
       47
      ]
@@ -1495,7 +1498,10 @@
   "SRV-02": {
    "outcomes": {
     "M": [
-     "could-not-check"
+     "open",
+     [
+      98
+     ]
     ],
     "S": [
      "could-not-check"

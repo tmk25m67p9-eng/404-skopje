@@ -50,10 +50,10 @@
  {
   "kind": "finding",
   "n": 7,
-  "claim": "Of 456 different document addresses on the site’s pages and in its posts, 33 answer “not found” (404): 14 committee minutes, 7 land decisions from 2005, 6 minut",
+  "claim": "Of 458 different document addresses on the site’s pages and in its posts, 33 answer “not found” (404): 14 committee minutes, 7 land decisions from 2005, 6 minut",
   "certainty": 88,
-  "how_checked": "the document links, checked with a header request (nothing downloaded), 18 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the same 33 addresses answer 404, by kind as in the finding. The total of 456 could not be reproduced (we counted 448 on pages and in posts), so it is not marked “same”. Earlier (21 Dec 2026): not read again."
+  "how_checked": "the document links, checked with a header request (nothing downloaded), 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the site now has 458 different document addresses (456 before). The same 33 still answer “not found”."
  },
  {
   "kind": "finding",

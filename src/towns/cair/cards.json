@@ -222,14 +222,14 @@
   },
   "19": {
    "check": "PRV-02",
-   "outcome": "fail",
+   "outcome": "partly",
    "misses": {
-    "mk": "Проверката паѓа ако има барање за следење пред согласност.",
-    "en": "The check fails if there is a tracking request before consent."
+    "mk": "„Делумно“: на 28.12.2026 пред согласност се вчитуваа само фонтови од надворешна мрежа. Мерење на посети не беше забележано.",
+    "en": "“Partly”: on 28 December 2026 only fonts from an outside network loaded before consent. No visitor measurement was observed."
    },
    "unsure": {
-    "mk": "Видени се барањата во прелистувач при две читања; не видовме прозорец за согласност. Мерењето може да го додава Cloudflare, а не самиот сајт. Колачиња видливи за скрипти нема; тие што скриптите не ги гледаат не може да се видат на овој начин.",
-    "en": "The requests were seen in a browser on two readings; we saw no consent box. The measurement may be added by Cloudflare rather than by the site itself. There are no cookies that scripts can see; those hidden from scripts cannot be seen this way."
+    "mk": "Видени се барањата во прелистувач при две читања; не видовме прозорец за согласност. Мерењето видено порано може да го додавал Cloudflare, а не самиот сајт; едно читање не докажува дека е отстрането. Колачиња видливи за скрипти нема; тие што скриптите не ги гледаат не може да се видат на овој начин.",
+    "en": "The requests were seen in a browser on two readings; we saw no consent box. The measurement seen earlier may have been added by Cloudflare rather than by the site itself; one reading does not prove that it is gone. There are no cookies that scripts can see; those hidden from scripts cannot be seen this way."
    }
   },
   "20": {

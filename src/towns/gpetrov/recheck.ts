@@ -12,7 +12,7 @@ export const RECHECK: Recheck = {
   results: {
     1: { state: 'same', note: t("Проверено на 28.12.2026: и понатаму е така.", "Checked on 28 Dec 2026: still the case.") },
     2: { state: 'not', note: t("Оваа недела не беше на ред. Претходно (18.12.2026): исто.", "Not this week’s turn. Earlier (18.12.2026): same.") },
-    3: { state: 'not', note: t("Проверено на 28.12.2026: петте наведени документи се и понатаму такви. Другите 20 од 25-те не се проверени, затоа не е означено „исто“. Претходно (18.12.2026): same.", "Checked on 28 Dec 2026: the five documents named are still so. The other 20 of the 25 were not checked, so it is not marked “same”. Earlier (18.12.2026): same.") },
+    3: { state: 'same', note: t("Проверено на 28.12.2026: сите 25 документи се на истите адреси и со иста големина, а петте наведени и понатаму не се пребаруваат.", "Checked on 28 Dec 2026: all 25 documents are at the same addresses and of the same size, and the five named still cannot be searched.") },
     4: { state: 'not', note: t("Оваа недела не беше на ред. Претходно (18.12.2026): исто.", "Not this week’s turn. Earlier (18.12.2026): same.") },
     5: { state: 'not', note: t("Оваа недела не беше на ред. Претходно (18.12.2026): исто.", "Not this week’s turn. Earlier (18.12.2026): same.") },
     6: { state: 'not', note: t("Оваа недела не беше на ред. Претходно (18.12.2026): исто.", "Not this week’s turn. Earlier (18.12.2026): same.") },

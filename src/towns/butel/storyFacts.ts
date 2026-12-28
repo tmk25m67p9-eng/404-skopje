@@ -7,8 +7,8 @@ import type { StoryFacts } from '../../stories'
 export const STORY_FACTS: Record<string, StoryFacts> = {
   nowhere: {
     headline: { mk: 'Линкови кон документи што не се отвораат', en: 'Links to documents that do not open' },
-    gist: { mk: 'Од 456 проверени адреси на документи, 33 одговараат „не е пронајдено“.', en: 'Of 456 document addresses checked, 33 answer “not found”.' },
-    hook: { big: { mk: '33 од 456', en: '33 of 456' }, line: { mk: 'адреси на документи (записници, дневни редови, гласник) не се отвораат', en: 'document addresses (gazette, minutes, agendas) do not open' } },
+    gist: { mk: 'Од 458 проверени адреси на документи, 33 одговараат „не е пронајдено“.', en: 'Of 458 document addresses checked, 33 answer “not found”.' },
+    hook: { big: { mk: '33 од 458', en: '33 of 458' }, line: { mk: 'адреси на документи (записници, дневни редови, гласник) не се отвораат', en: 'document addresses (gazette, minutes, agendas) do not open' } },
     why: {
       mk: 'Записниците, дневните редови и гласниците се местото каде жителот чита што е одлучено. Кога линкот одговара „не е пронајдено“, не се знае дали документот постои. Меѓу овие се 20 записници од седници и комисии и два броја на службениот гласник (проверено на 18.12.2026).',
       en: 'The minutes, agendas and gazettes are where a resident reads what was decided. When a link answers “not found”, there is no way to tell whether the document exists. Among these are 20 minutes of sessions and committees and two issues of the official gazette (checked on 18 Dec 2026).',

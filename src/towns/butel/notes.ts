@@ -18,7 +18,7 @@ export const LIMITS: Record<number, T> = {
   18: l('Ова не значи дека целиот сајт не може да се користи со читач на екран; значи дека наведените линкови и слики немаат име или опис. Пробано е со автоматска алатка, а не со читач на екран.', 'This does not mean the whole site cannot be used with a screen reader; it means the links and images named have no name or description. It was checked with an automatic tool, not with a screen reader.'),
   5: l('Ова не значи дека целата страница на тимот не работи; значи дека линковите на насловната до страниците на поединечните членови одговараат со „не е пронајдено“.', 'This does not mean the team page as a whole is down; it means the links on the home page to the individual members’ pages answer “not found”.'),
   6: l('Ова не значи дека е потврдено што прават скриптите од другите адреси, ниту зошто се таму; тие не се превземени и не се извршени. Значи само дека кодот на страниците ги вчитува.', 'This does not mean it is confirmed what the scripts from the other addresses do, or why they are there; they were not downloaded or run. It means only that the pages’ code loads them.'),
-  7: l('Ова не значи дека документите не постојат; значи дека овие адреси одговорија „не е пронајдено“ на 18.12.2026. Еден линк што не одговара може да одговори подоцна.', 'This does not mean the documents do not exist; it means these addresses answered “not found” on 18 Dec 2026. A link that fails once may answer later.'),
+  7: l('Ова не значи дека документите не постојат; значи дека овие адреси одговорија „не е пронајдено“ на 28.12.2026. Еден линк што не одговара може да одговори подоцна.', 'This does not mean the documents do not exist; it means these addresses answered “not found” on 28 Dec 2026. A link that fails once may answer later.'),
   9: l('Ова не значи дека броевите 15 и 16 не се издадени; значи дека не се наведени на страницата.', 'This does not mean numbers 15 and 16 were not issued; it means they are not listed on the page.'),
   10: l('Ова не значи дека одлуките не се донесени; значи дека страниците без текст не се пребаруваат. Прочитани се сите девет броја што се отвораат.', 'This does not mean the decisions were not made; it means pages without text cannot be searched. All nine issues that open were read.'),
   11: l('Ова не значи дека документите се неточни; значи дека пребарување со кирилица не ги наоѓа зборовите во нив.', 'This does not mean the documents are wrong; it means a search in Cyrillic does not find the words in them.'),
@@ -63,6 +63,6 @@ export const FIXES: Record<number, T> = {
 
 /** One line of context beside a finding. */
 export const CONTEXT: Record<number, { text: T; source: number }> = {
-  7: { text: l('Од 456 проверени адреси на документи, 33 одговорија „не е пронајдено“.', 'Of 456 document addresses checked, 33 answered “not found”.'), source: 7 },
+  7: { text: l('Од 458 проверени адреси на документи, 33 одговорија „не е пронајдено“.', 'Of 458 document addresses checked, 33 answered “not found”.'), source: 7 },
   6: { text: l('104 од 158 страници носат блок со код што се однесува само на iPhone и iPad.', '104 of 158 pages carry a block of code that acts only for iPhone and iPad.'), source: 6 },
 }

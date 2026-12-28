@@ -108,8 +108,8 @@ export const FINDINGS: Findings = {
           en: 'On a first visit the home page transfers 3.5 to 4.0 MB (two measurements) in about 100 requests, more than 3 MB.' } },
         // 14
         { id: 14, station: 'izvestaj', kind: 'gap', source: browser, href: U.home, what: {
-          mk: 'Насловната, при прва посета и пред каков било избор, праќа барања до шест надворешни адреси, меѓу кои Facebook (19 барања до facebook.com и fbcdn.net). Не најдовме банер за колачиња ниту линк до изјава за приватност.',
-          en: 'The home page, on a first visit and before any choice, sends requests to six outside hosts, among them Facebook (19 requests to facebook.com and fbcdn.net). We found no cookie banner and no link to a privacy notice.' } },
+          mk: 'Насловната, при прва посета и пред каков било избор, праќа барања до шест надворешни адреси, меѓу кои Facebook (20 барања до facebook.com и fbcdn.net). Не најдовме банер за колачиња ниту линк до изјава за приватност.',
+          en: 'The home page, on a first visit and before any choice, sends requests to six outside hosts, among them Facebook (20 requests to facebook.com and fbcdn.net). We found no cookie banner and no link to a privacy notice.' } },
         // 15
         { id: 15, station: 'izvestaj', kind: 'gap', source: page, href: U.contact, what: {
           mk: 'Страницата „Контакт“ дава за раководител на сектор адреса на yahoo.com, а за уште две лица адреси на gmail.com, меѓу нив и за службеното лице за слободен пристап до информации од јавен карактер, а не на доменот на општината.',

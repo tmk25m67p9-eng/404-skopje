@@ -106,10 +106,10 @@
  {
   "kind": "finding",
   "n": 14,
-  "claim": "The home page, on a first visit and before any choice, sends requests to six outside hosts, among them Facebook (19 requests to facebook.com and fbcdn.net). We ",
+  "claim": "The home page, on a first visit and before any choice, sends requests to six outside hosts, among them Facebook (20 requests to facebook.com and fbcdn.net). We ",
   "certainty": 82,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the home page still connects to outside hosts, among them Facebook. The number of hosts and requests differs by one and may depend on the visit, so the text is not changed. Earlier (21.12.2026): not checked."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026, on three visits: requests to six outside hosts, 20 of them to Facebook (19 before). We found no cookie banner."
  },
  {
   "kind": "finding",

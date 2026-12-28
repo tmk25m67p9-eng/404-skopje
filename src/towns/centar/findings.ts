@@ -175,8 +175,8 @@ export const FINDINGS: Findings = {
           en: 'Of 1,118 links to files and pages on the municipality’s site, 7 answer “not found”: the four strategies (education, culture, social care and youth) and the “Contact” link on the list of information, the “List of temporarily engaged persons” on the Organisation page, and one urban project.' } },
         // 19
         { id: 19, station: 'izvestaj', kind: 'mistake', source: link, href: U.infoList, what: {
-          mk: 'Десет надворешни линкови враќаат „не е пронајдено“: седум на листата на информации (закони на министерства и една страница на општинското претпријатие за паркирање), две кон закони на страницата за урбанистичка регулатива и една на страницата на градоначалникот.',
-          en: 'Ten outside links answer “not found”: seven on the list of information (ministries’ pages on laws, and a page of the municipality’s own parking company), two to laws on the urban planning rules page, and one on the mayor’s page.' } },
+          mk: 'Десет надворешни линкови не отвораат страница: седум на листата на информации (закони на министерства и една страница на општинското претпријатие за паркирање), две кон закони на страницата за урбанистичка регулатива и една на страницата на градоначалникот. На 28.12.2026 осум одговараат „не е пронајдено“, адресата ams.gov.mk не постои, а mioa.gov.mk не одговори.',
+          en: 'Ten outside links open no page: seven on the list of information (ministries’ pages on laws, and a page of the municipality’s own parking company), two to laws on the urban planning rules page, and one on the mayor’s page. On 28 December 2026 eight answer “not found”, the address ams.gov.mk does not exist, and mioa.gov.mk did not answer.' } },
         // 20
         { id: 20, station: 'izvestaj', kind: 'mistake', source: page, href: U.fees, what: {
           mk: 'Страниците „Локални такси и други давачки“, „Граѓански организации“, „Пријави корупција“ и „Live Stream“ имаат само наслов. Во „Политика на приватност“ на местото на име стои „XXX“.',

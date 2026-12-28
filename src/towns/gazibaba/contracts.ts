@@ -1,7 +1,7 @@
 import type { Contracts, T } from '../../town/types'
 
 /**
- * The digital contracts among the municipality's published contracts (contracts.json, read from e-nabavki.gov.mk on 18 Dec 2026).
+ * The digital contracts among the municipality's published contracts (contracts.json, read from e-nabavki.gov.mk on 18 Dec 2026 and again on 28 Dec 2026).
  * The municipality's website footer says the site was developed by Sigmoid DOO; no contract in the portal names the main website itself, but five
  * contracts with that company are for digital platforms (the local-economy platform, an energy platform, the Invest in MGB portal, a business survey).
  * Companies appear under the names in the public record. Drafted by an unattended run; NOT reviewed by a person.
@@ -10,10 +10,10 @@ const body: T = { mk: 'Општина Гази Баба', en: 'Municipality of G
 const row = (mk: string, en: string, supplier: string, reg: string, mkd: string, date: string) => ({ body, subject: { mk, en }, supplier, reg, mkd, date })
 
 export const CONTRACTS: Contracts = {
-  portal: { name: 'e-nabavki.gov.mk', url: 'https://e-nabavki.gov.mk/PublicAccess/home.aspx#/contracts/0', checked: '2026-12-18', period: { mk: 'февруари 2023 до декември 2026', en: 'February 2023 to December 2026' } },
+  portal: { name: 'e-nabavki.gov.mk', url: 'https://e-nabavki.gov.mk/PublicAccess/home.aspx#/contracts/0', checked: '2026-12-28', period: { mk: 'февруари 2023 до декември 2026', en: 'February 2023 to December 2026' } },
   own: {
-    total: 301,
-    byYear: { '2023': 70, '2024': 87, '2025': 84, '2026': 60 },
+    total: 303,
+    byYear: { '2023': 70, '2024': 87, '2025': 84, '2026': 62 },
     websiteContracts: 2,
     digital: [
       row('ОГБ Паблик 24 часа - дигитална веб платформа со мобилна апликација', 'OGB Public 24 hours: a digital web platform with a mobile app', 'ЕДУСОФТ', '5122473', '599,548', '2023-10-30'),

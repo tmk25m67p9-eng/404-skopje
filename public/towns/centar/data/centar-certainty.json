@@ -146,10 +146,10 @@
  {
   "kind": "finding",
   "n": 19,
-  "claim": "Ten outside links answer “not found”: seven on the list of information (ministries’ pages on laws, and a page of the municipality’s own parking company), two to",
+  "claim": "Ten outside links open no page: seven on the list of information (ministries’ pages on laws, and a page of the municipality’s own parking company), two to laws ",
   "certainty": 92,
   "how_checked": "link check by headers and in a browser, 1 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: 8 links still answer “not found”; two more ministry sites did not answer that day, so not all ten are confirmed. Earlier (17.12.2026): not."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: eight of the ten links still answer “not found”, the address ams.gov.mk no longer exists, and mioa.gov.mk did not answer."
  },
  {
   "kind": "finding",
@@ -501,7 +501,7 @@
   "claim": "The automatic check found a serious failure on 58 of 61 tested pages across the 13 school, kindergarten and company sites: most often weak text contrast and a l",
   "certainty": 87,
   "how_checked": "automatic check in a browser (axe-core), 1 Dec 2026; Sv. Kiril i Metodij school on 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the home pages of 11 of 12 sites opened still show serious failures; the 61 pages were not tested again, and the Kočo Racin kindergarten’s site did not give its page. Earlier (22 Dec 2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the same 61 pages on 13 sites were tested again, and 58 have a serious failure."
  },
  {
   "kind": "finding",
@@ -557,7 +557,7 @@
   "claim": "Of 14 bodies (8 schools, 3 kindergartens, 3 companies), an information officer with a name, telephone and e-mail on a page was found at 3: the Dimitar Miladinov",
   "certainty": 74,
   "how_checked": "the websites of the schools, kindergartens and companies, checked 1 Dec 2026; Sv. Kiril i Metodij school on 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the Kočo Racin kindergarten’s site did not give its page, and the check of the other bodies was not completed. Earlier (22 Dec 2026): changed."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: at the Kočo Racin kindergarten the telephone is a digit short, as the finding says. On the “Contact” page of the Dimitar Miladinov school we did not find who the officer is, so the count is not confirmed. Earlier (22 Dec 2026): changed."
  },
  {
   "kind": "finding",
@@ -565,7 +565,7 @@
   "claim": "At none of the 14 bodies was a dated list of the information it holds found. The Korčagin and Kočo Racin kindergartens and the Sv. Kiril i Metodij school have a",
   "certainty": 70,
   "how_checked": "the websites of the schools, kindergartens and companies, checked 1 Dec 2026; Sv. Kiril i Metodij school on 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the Kočo Racin kindergarten’s site did not give its page, and the check of the other bodies was not completed. Earlier (22 Dec 2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: no dated list was found at any of the 14 bodies. Korčagin, Kočo Racin and Sv. Kiril i Metodij have an undated list, and Kole Nedelkovski a decision as a file."
  },
  {
   "kind": "finding",
@@ -573,7 +573,7 @@
   "claim": "A contact for protected reporting of wrongdoing was found at 1 of 14 bodies (the Korčagin kindergarten). The Dimitar Miladinov school puts a slash against that ",
   "certainty": 72,
   "how_checked": "the websites of the schools, kindergartens and companies, checked 1 Dec 2026; Sv. Kiril i Metodij school on 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the Kočo Racin kindergarten’s site did not give its page, and the check of the other bodies was not completed. Earlier (22 Dec 2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: only the Korčagin kindergarten has a contact for protected reporting. At 13 Noemvri the link for it leads to the privacy policy, which has no such contact."
  },
  {
   "kind": "finding",
@@ -581,7 +581,7 @@
   "claim": "No financial plan was found at any of the 8 schools or 3 kindergartens. No 2025 final account was found at the Pestalozzi school (newest on its documents page 2",
   "certainty": 72,
   "how_checked": "the websites of the schools, kindergartens and companies, checked 1 Dec 2026; Sv. Kiril i Metodij school on 22 Dec 2026",
-  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the Kočo Racin kindergarten’s site did not give its page, so not all 14 bodies were checked. Earlier (22 Dec 2026): not."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: no financial plan was found at any school or kindergarten, and the same four bodies as in the finding have no 2025 final account."
  },
  {
   "kind": "finding",

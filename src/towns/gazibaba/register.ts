@@ -28,7 +28,7 @@ export const ROWS: Record<number, Row> = {
   16: [3, "money", "on-record", 85, "E", h("Буџетот се објавува, на друг сајт", "The budget is published, on another site")],
   17: [2, "money", "only-part", 70, "E", h("Третиот квартален извештај за 2026 не е на страницата", "The third-quarter 2026 report is not on the page")],
   18: [2, "money", "out-of-date", 85, "E", h("Планови за набавки само за 2023 и 2024", "Procurement plans only for 2023 and 2024")],
-  19: [3, "money", "on-record", 92, "E", h("301 договор, околу 2.297 милиони денари", "301 contracts, about 2,297 million denars")],
+  19: [3, "money", "on-record", 92, "E", h("303 договори, околу 2.299 милиони денари", "303 contracts, about 2,299 million denars")],
   20: [1, "rights", "out-of-date", 90, "D", h("Листата на информации е од 2014", "The list of information is from 2014")],
   21: [2, "rights", "cant-read", 88, "K", h("Извештаите за барањата за информации се скенирани", "The reports on information requests are scans")],
   22: [1, "decisions", "only-part", 80, "F", h("Записниците запираат на 18-та седница", "The minutes stop at the 18th session")],
