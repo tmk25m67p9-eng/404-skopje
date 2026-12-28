@@ -68,7 +68,7 @@ test('a tablet on display forgets what the last visitor typed, also inside a too
   await page.goto(`${BASE}/index.html?kiosk=1`)
   await page.locator('main:not(.fallback) h1').waitFor()
   await page.goto(`${BASE}/apps/budzet/index.html`)
-  await page.locator('#view-h').waitFor()
+  await page.locator('.app__body').waitFor()
   await page.evaluate(() => { localStorage.setItem('sa-app-x-reports', 'typed'); localStorage.setItem('sa-lang', 'en') })
   await page.clock.fastForward(60_000)
   assert.equal(await page.evaluate(() => localStorage.getItem('sa-app-x-reports')), 'typed')

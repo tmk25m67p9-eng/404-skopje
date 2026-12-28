@@ -29,7 +29,7 @@ export default defineConfig({
     // browsers from March 2022, the first iPhone version with the <dialog> window that the menu and the search use; see scripts/check-dist.mjs
     target: ['safari15.4', 'chrome99', 'edge99', 'firefox98'],
     chunkSizeWarningLimit: 700, // each town's findings are one file, downloaded only when that town is opened
-    // the site and each prototype app (apps/<id>/index.html) are separate pages of one build
+    // the site, and the old address of each prototype tool (apps/<id>/index.html), which leads to its page in the site
     rollupOptions: { input: [fileURLToPath(new URL('./index.html', import.meta.url)), ...readdirSync(fileURLToPath(new URL('./apps', import.meta.url))).map((a) => fileURLToPath(new URL(`./apps/${a}/index.html`, import.meta.url)))] },
   },
   // If the port is taken the next free one is used, so several copies can run at once.

@@ -8,7 +8,7 @@ import { MULTI, PLACE, PLACES } from './town'
  *   #/karpos/naodi?id=12    a page of a place
  *   #/za-proektot           a page about the project, with no place open
  *   #/karpos/za-proektot    the same page inside a place, so that reading it does not lead out of the place
- *   apps/popravi/?m=karpos  a tool
+ *   #/karpos/kako-moze/budzet/iznos  a screen of a tool
  *
  * Pages and data write the short form (#/naodi), meaning "of the place that is open"; this file adds the place's name.
  * With a single town nothing is added, and the addresses stay short.
@@ -16,7 +16,9 @@ import { MULTI, PLACE, PLACES } from './town'
 
 /** Pages that exist only for a place. The pages about the project, "za-proektot…", "privatnost" and "pristapnost",
  *  are not listed: they are shown both ways. */
-export const OF_A_PLACE = ['obvrski', 'obvrski/zakon', 'obvrski/vetuvanja', 'obvrski/docni', 'obvrski/ucilishta', 'kako-moze', 'proverki', 'alatki', 'citlivost', 'pari-golemi', 'vetuvanja', 'problemi', 'institucii', 'zaednicki', 'ucilishta', 'dokumenti', 'dokumenti/izdanija', 'dokumenti/sednici', 'dokumenti/pari', 'dokumenti/pari/veb', 'dokumenti/citlivost', 'dokumenti/linkovi', 'sednici', 'nedostasuva', 'teme', 'oznaki', 'pari', 'znamenca', 'naodi', 'prashaj', 'popravi', 'hartija', 'budzet', 'sovet', 'vesti', 'izvestaj']
+const OF_A_PLACE = ['obvrski', 'obvrski/zakon', 'obvrski/vetuvanja', 'obvrski/docni', 'obvrski/ucilishta', 'kako-moze', 'proverki', 'alatki', 'citlivost', 'pari-golemi', 'vetuvanja', 'problemi', 'institucii', 'zaednicki', 'ucilishta', 'dokumenti', 'dokumenti/izdanija', 'dokumenti/sednici', 'dokumenti/pari', 'dokumenti/pari/veb', 'dokumenti/citlivost', 'dokumenti/linkovi', 'sednici', 'nedostasuva', 'teme', 'oznaki', 'pari', 'znamenca', 'naodi', 'prashaj', 'popravi', 'hartija', 'budzet', 'sovet', 'vesti', 'izvestaj']
+
+export const isOfAPlace = (page: string) => OF_A_PLACE.includes(page) || page.startsWith('kako-moze/')
 
 /** Sections whose subpages are pages of their own. */
 const NESTED = ['obvrski', 'dokumenti', 'za-proektot', 'kako-moze']
@@ -47,7 +49,7 @@ export function linkHref(href: string, here = PLACE?.slug): string {
 export function settle(hash: string, here = PLACE?.slug): string {
   if (!MULTI || !hash.startsWith('#/')) return hash
   const { slug, page, rest } = splitHash(hash)
-  if (slug || !OF_A_PLACE.includes(page)) return hash
+  if (slug || !isOfAPlace(page)) return hash
   return here ? inPlace(here, rest) : '#/'
 }
 

@@ -22,7 +22,7 @@ const AREA_PAGES = [
 ]
 const EVERY_PLACE = ['', 'naodi', 'naodi?v=fixed', 'naodi?id=1', 'obvrski']
 const MORE = ['naodi?v=all', 'obvrski/zakon', 'obvrski/docni', 'obvrski/ucilishta', 'dokumenti', 'kako-moze', 'prashaj', 'za-proektot/promeni']
-const TOOLS = ['budzet', 'popravi', 'sovet']
+const TOOLS = ['budzet', 'budzet/iznos', 'budzet/glasaj', 'popravi', 'popravi/karta', 'hartija', 'sovet', 'sovet/odluki']
 
 const { places } = JSON.parse(readFileSync('site.json', 'utf8'))
 const inFull = places.slice(0, 3)
@@ -31,7 +31,7 @@ const jobs = [
   ...places.flatMap((place) => EVERY_PLACE.map((page) => ({ path: `#/${place}/${page}`, width: PHONE, lang: 'mk' }))),
   ...inFull.flatMap((place) => MORE.map((page) => ({ path: `#/${place}/${page}`, width: PHONE, lang: 'mk' }))),
   ...inFull.flatMap((place) => [...EVERY_PLACE, ...MORE].map((page) => ({ path: `#/${place}/${page}`, width: DESKTOP, lang: 'en' }))),
-  ...inFull.flatMap((place) => TOOLS.map((tool) => ({ path: `apps/${tool}/?m=${place}`, width: PHONE, lang: 'mk' }))),
+  ...inFull.flatMap((place) => TOOLS.flatMap((tool) => [{ width: PHONE, lang: 'mk' }, { width: DESKTOP, lang: 'en' }].map((how) => ({ path: `#/${place}/kako-moze/${tool}`, ...how })))),
 ]
 
 const axe = readFileSync('node_modules/axe-core/axe.min.js', 'utf8')
@@ -50,6 +50,7 @@ async function check({ path, width, lang }) {
     await page.goto(server.resolvedUrls.local[0] + path)
     await page.waitForSelector('main h1')
     if (await page.evaluate(() => document.documentElement.lang) !== lang) throw new Error(`the page is not in ${lang}`)
+    await page.waitForSelector('.app__body, main:not(:has(.toolpage))') // a tool's code comes after its heading
     await page.waitForTimeout(250) // what a page loads after its heading
     await page.evaluate(axe)
     const found = await page.evaluate(

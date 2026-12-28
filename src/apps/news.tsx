@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { useT, type T } from '../i18n'
 import { TOWN } from '../town'
 import { Button } from '../ui/button'
-import { Chips, useStored, type AppDef, type View } from './Frame'
+import { Chips, useStored, type AppDef, type View } from './parts'
 import { byBody } from '../town/words'
 
 const NAMES: Record<string, T> = {
@@ -126,13 +126,12 @@ function Before() {
 }
 
 const views: View[] = [
-  { id: 'izvestuvanja', icon: 'bell', label: { mk: 'Известувања', en: 'Notices' }, title: { mk: 'Само она што ве засега', en: 'Only what affects you' }, lead: byBody({ mk: 'Важните известувања од општината, одвоени од вестите и настаните.', en: 'The municipality’s important notices, apart from news and events.' }, { mk: 'Важните известувања од градот, одвоени од вестите и настаните.', en: 'The City’s important notices, apart from news and events.' }), Page: Feed },
-  { id: 'pretplata', icon: 'send', label: { mk: 'Претплата', en: 'Subscribe' }, title: { mk: 'Нека стигне до вас', en: 'Let it come to you' }, Page: Subscribe },
-  ...(RUMOUR.length ? [{ id: 'glasina', icon: 'question-circle', label: { mk: 'Гласина или факт', en: 'Rumour or fact' }, title: { mk: 'Што стигнува прво?', en: 'Which arrives first?' }, Page: Rumour }] : []),
-  { id: 'proveri', icon: 'check-circle', label: { mk: 'Пред да споделите', en: 'Before you share' }, title: { mk: 'Пет проверки пред да споделите', en: 'Five checks before you share' }, Page: Before },
+  { id: 'izvestuvanja', label: { mk: 'Известувања', en: 'Notices' }, title: { mk: 'Само она што ве засега', en: 'Only what affects you' }, lead: byBody({ mk: 'Важните известувања од општината, одвоени од вестите и настаните.', en: 'The municipality’s important notices, apart from news and events.' }, { mk: 'Важните известувања од градот, одвоени од вестите и настаните.', en: 'The City’s important notices, apart from news and events.' }), Page: Feed },
+  { id: 'pretplata', label: { mk: 'Претплата', en: 'Subscribe' }, title: { mk: 'Нека стигне до вас', en: 'Let it come to you' }, Page: Subscribe },
+  ...(RUMOUR.length ? [{ id: 'glasina', label: { mk: 'Гласина или факт', en: 'Rumour or fact' }, title: { mk: 'Што стигнува прво?', en: 'Which arrives first?' }, Page: Rumour }] : []),
+  { id: 'proveri', label: { mk: 'Пред да споделите', en: 'Before you share' }, title: { mk: 'Пет проверки пред да споделите', en: 'Five checks before you share' }, Page: Before },
 ]
 
 export const news: AppDef = {
-  id: 'vesti', icon: 'bell', name: { mk: 'Известувања', en: 'Notices' },
   source: { label: { mk: host, en: host }, href: TOWN.site }, views,
 }

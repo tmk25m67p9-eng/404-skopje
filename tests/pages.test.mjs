@@ -20,6 +20,7 @@ const PAGES = [
   '#/dokumenti',
   '#/dokumenti/pari',
   '#/kako-moze',
+  ...(SLUG === 'karpos' ? ['#/kako-moze/budzet', '#/kako-moze/budzet/glasaj', '#/kako-moze/sovet', '#/kako-moze/popravi/karta', '#/kako-moze/hartija'] : []),
   '#/za-proektot',
   '#/za-proektot/metod',
   '#/privatnost',

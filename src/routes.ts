@@ -31,7 +31,9 @@ import { OpenSource } from './pages/OpenSource'
 import { Record } from './pages/Record'
 import { S5Ask } from './pages/S5Ask'
 import { HowItCouldBe } from './pages/HowItCouldBe'
-import { FACTS, MODE, TOWN } from './town'
+import { ToolPage } from './pages/ToolPage'
+import { appOf } from './apps/links'
+import { FACTS, MODE, TOWN, hasPlace } from './town'
 
 /** Pages about the project. With several places they open both inside the open place and without one; a single town shows them as its own. */
 const ABOUT_PAGES: Record<string, () => ReactElement> = {
@@ -67,8 +69,10 @@ const townPages = (): Record<string, () => ReactElement> => ({
   prashaj: S5Ask,
 })
 /** The page of each address, for the place that is open. */
-export const PAGES: Record<string, () => ReactElement> = {
+const PAGES: Record<string, () => ReactElement> = {
   ...ABOUT_PAGES,
   ...(METHOD_PREVIEW ? { metod: MethodRoute } : {}),
   ...(MODE === 'area' ? { '': AreaHome, ...(FACTS?.access ? { [LAW_PAGE]: LawOverall } : {}) } : MODE === 'unchecked' ? { '': Unchecked } : townPages()),
 }
+/** The page of an address. A tool draws all of its own screens, so going from one to another keeps the page. */
+export const pageOf = (route: string): (() => ReactElement) | undefined => PAGES[route] ?? (hasPlace() && appOf(route) ? ToolPage : undefined)

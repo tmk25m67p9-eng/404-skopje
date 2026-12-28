@@ -103,8 +103,7 @@ const still = () => new Promise((done) => {
   wait()
 })
 const open = () => { for (const d of document.querySelectorAll('details')) d.open = true; for (const b of document.querySelectorAll('.utrecht-accordion__button[aria-expanded="false"]')) b.click() }
-const APPS = ['budzet', 'popravi', 'vesti', 'hartija', 'sovet', 'izvestaj'].map((a) => `apps/${a}/index.html`)
-const queue = ['#/', '#/nema-takva-strana', ...APPS], seen = new Set(queue), found = new Map()
+const queue = ['#/', '#/nema-takva-strana'], seen = new Set(queue), found = new Map()
 let busy = 0, visited = 0
 
 async function worker() {
@@ -119,6 +118,7 @@ async function worker() {
       if (page.url().split('#')[0] === address) await page.evaluate((v) => { location.hash = v }, view)
       else await page.goto(view ? `${address}#${view}` : address)
       await page.locator('main:not(.fallback) :is(h1, h2)').first().waitFor()
+      await page.locator('.app__body, main:not(:has(.toolpage))').first().waitFor() // a tool's code comes after its heading
       await page.evaluate(still)
       await page.evaluate(open)
       await page.evaluate(still)
@@ -131,9 +131,7 @@ async function worker() {
         }
       }
       visited++
-      if (r.startsWith('apps/')) {
-        const views = await page.evaluate(() => [...document.querySelectorAll('a[href^="#"]')].map((a) => a.getAttribute('href').slice(1)).filter((h) => h && h !== 'view-h'))
-        for (const v of views) { const k = `${r.split('#')[0]}#${v}`; if (!seen.has(k)) { seen.add(k); queue.push(k) } }
+      if (r.startsWith('#/kako-moze/')) {
         // things that only appear once something is chosen or entered
         const pick = page.locator('.pick').first()
         if (await pick.count()) { await pick.click(); bad.push(...(await page.evaluate(faults))) }

@@ -7,8 +7,8 @@ import { isKiosk } from './kiosk'
 import { redirected } from './oldAddresses'
 import { NotFound } from './pages/NotFound'
 import { Unchecked } from './pages/Unchecked'
-import { OF_A_PLACE, splitHash } from './place'
-import { PAGES } from './routes'
+import { isOfAPlace, splitHash } from './place'
+import { pageOf } from './routes'
 import { rememberScroll } from './scrollMemory'
 import { MODE, TOWN } from './town'
 
@@ -48,11 +48,11 @@ export function App() {
   }, [lang])
 
   // a place that is not checked says so at every address that would hold its data, instead of "not found"
-  const Page = PAGES[route] || (MODE === 'unchecked' && OF_A_PLACE.includes(route) ? Unchecked : NotFound)
+  const own = pageOf(route), Page = own ?? (MODE === 'unchecked' && isOfAPlace(route) ? Unchecked : NotFound)
   return (
     <LangContext.Provider value={{ lang, setLang }}>
       <Shell kiosk={kiosk}>
-        {isAboutRoute(route) && PAGES[route] ? (
+        {isAboutRoute(route) && own ? (
           <div className="k-container aboutwrap"><AboutNav route={route} /><div className="aboutwrap__body"><Page /></div></div>
         ) : <Page />}
       </Shell>

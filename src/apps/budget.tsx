@@ -5,7 +5,7 @@ import { TOWN } from '../town'
 import { Button } from '../ui/button'
 import { NlIcon } from '../ui/nl'
 import { Calc, Disclosure, StepTitle } from '../smart/tool'
-import { Bar, Chips, Figures, Search, site, useStored, type AppDef } from './Frame'
+import { Bar, Chips, Figures, Search, useStored, type AppDef } from './parts'
 import { byBody } from '../town/words'
 import { useStepTop } from '../useStepTop'
 
@@ -258,22 +258,21 @@ function Sources() {
       <p>{t(B.sourceNote ?? byBody({ mk: 'Бројките се препишани од буџетот што го објави општината.', en: 'The figures are transcribed from the budget the municipality published.' }, { mk: 'Бројките се препишани од буџетот што го објави градот.', en: 'The figures are transcribed from the budget the City published.' }))}</p>
       <ul>
         <li><a href={B.pdf} target="_blank" rel="noreferrer">{t({ mk: 'Официјалниот PDF', en: 'The official PDF' })}</a></li>
-        {TOWN.documents?.some((d) => d.slug === `budzet-${B.year}`) && <li><a href={site(`#/dokumenti/izdanija?d=budzet-${B.year}`)}>{t({ mk: 'Читливата верзија', en: 'The readable edition' })}</a></li>}
+        {TOWN.documents?.some((d) => d.slug === `budzet-${B.year}`) && <li><a href={`#/dokumenti/izdanija?d=budzet-${B.year}`}>{t({ mk: 'Читливата верзија', en: 'The readable edition' })}</a></li>}
       </ul>
-      {B.amendment && <Notice kind="care"><p>{t(B.amendment)} {B.amendmentFinding && <a href={site(`#/naodi?id=${B.amendmentFinding}`)}>{t({ mk: 'Видете го наодот', en: 'See the finding' })}</a>}</p></Notice>}
+      {B.amendment && <Notice kind="care"><p>{t(B.amendment)} {B.amendmentFinding && <a href={`#/naodi?id=${B.amendmentFinding}`}>{t({ mk: 'Видете го наодот', en: 'See the finding' })}</a>}</p></Notice>}
     </div>
   )
 }
 
 export const budget: AppDef = {
-  id: 'budzet', icon: 'coins-hand', name: { mk: 'Каде оди денарот', en: 'Where the denar goes' },
   source: { label: B.proposed ? { mk: `Предлог-буџет за ${B.year}`, en: `Proposed budget for ${B.year}` } : { mk: `Буџет за ${B.year}`, en: `Budget for ${B.year}` }, href: B.pdf },
   views: [
-    { id: 'pregled', icon: 'coins-hand', label: { mk: 'Преглед', en: 'Overview' }, title: B.proposed ? { mk: `Предлог-буџетот за ${B.year}`, en: `The proposed ${B.year} budget` } : { mk: `Буџетот за ${B.year}`, en: `The ${B.year} budget` }, lead: B.proposed ? { mk: 'Колку пари се предложени и за што. Ова не е усвоениот буџет.', en: 'How much money is proposed, and for what. This is not the adopted budget.' } : { mk: 'Колку пари има и на што се трошат.', en: 'How much money there is, and what it is spent on.' }, Page: Overview },
-    { id: 'iznos', icon: 'person', label: { mk: 'Вашиот износ', en: 'Your amount' }, title: { mk: 'Каде би отишол вашиот износ', en: 'Where your amount would go' }, Page: Mine },
-    { id: 'proekti', icon: 'search', label: { mk: 'Проекти', en: 'Projects' }, title: { mk: 'Сите ставки и проекти', en: 'Every line and project' }, Page: Projects },
-    { id: 'prihodi', icon: 'trend-up', label: { mk: 'Приходи', en: 'Income' }, title: { mk: 'Од каде доаѓаат парите', en: 'Where the money comes from' }, Page: Income },
-    { id: 'glasaj', icon: 'check-circle', label: { mk: 'Гласајте', en: 'Vote' }, title: { mk: 'Вие одлучувате за 10 милиони денари', en: 'You decide on 10 million denars' }, lead: { mk: 'Во многу европски градови жителите сами гласаат за дел од буџетот.', en: 'In many European towns residents vote on part of the budget themselves.' }, Page: Vote },
-    { id: 'izvori', icon: 'file-text', label: { mk: 'Извори', en: 'Sources' }, title: { mk: 'Извори и белешки', en: 'Sources and notes' }, Page: Sources },
+    { id: 'pregled', label: { mk: 'Преглед', en: 'Overview' }, title: B.proposed ? { mk: `Предлог-буџетот за ${B.year}`, en: `The proposed ${B.year} budget` } : { mk: `Буџетот за ${B.year}`, en: `The ${B.year} budget` }, lead: B.proposed ? { mk: 'Колку пари се предложени и за што. Ова не е усвоениот буџет.', en: 'How much money is proposed, and for what. This is not the adopted budget.' } : { mk: 'Колку пари има и на што се трошат.', en: 'How much money there is, and what it is spent on.' }, Page: Overview },
+    { id: 'iznos', label: { mk: 'Вашиот износ', en: 'Your amount' }, title: { mk: 'Каде би отишол вашиот износ', en: 'Where your amount would go' }, Page: Mine },
+    { id: 'proekti', label: { mk: 'Проекти', en: 'Projects' }, title: { mk: 'Сите ставки и проекти', en: 'Every line and project' }, Page: Projects },
+    { id: 'prihodi', label: { mk: 'Приходи', en: 'Income' }, title: { mk: 'Од каде доаѓаат парите', en: 'Where the money comes from' }, Page: Income },
+    { id: 'glasaj', label: { mk: 'Гласајте', en: 'Vote' }, title: { mk: 'Вие одлучувате за 10 милиони денари', en: 'You decide on 10 million denars' }, lead: { mk: 'Во многу европски градови жителите сами гласаат за дел од буџетот.', en: 'In many European towns residents vote on part of the budget themselves.' }, Page: Vote },
+    { id: 'izvori', label: { mk: 'Извори', en: 'Sources' }, title: { mk: 'Извори и белешки', en: 'Sources and notes' }, Page: Sources },
   ],
 }

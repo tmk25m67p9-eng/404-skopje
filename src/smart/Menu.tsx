@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useLang, useT } from '../i18n'
 import { AREA, MULTI, TOWN, hasPlace } from '../town'
 import { NlIcon } from '../ui/nl'
-import { REQUEST, sections, toArea } from './nav'
+import { REQUEST, isIn, sections, toArea } from './nav'
 import { Logo } from './Logo'
 
 /** МК / EN. In the header on wide screens; on narrow ones in the menu bar. */
@@ -46,7 +46,7 @@ export function Menu({ open, route, onClose }: { open: boolean; route: string; o
           <ul>
             {all.map((s) => (
               <li key={s.id}>
-                <button type="button" aria-expanded={at === s.id} aria-controls="sm-sub" className={s.routes.includes(route) ? 'is-here' : ''} onClick={() => setAt(at === s.id ? null : s.id)}>
+                <button type="button" aria-expanded={at === s.id} aria-controls="sm-sub" className={isIn(s, route) ? 'is-here' : ''} onClick={() => setAt(at === s.id ? null : s.id)}>
                   {t(s.label)} <NlIcon name="arrow-right" size="md" />
                 </button>
               </li>

@@ -10,7 +10,7 @@ export function useStepTop<E extends HTMLElement>(step: unknown) {
     last.current = step
     const el = ref.current
     if (!el) return
-    const head = document.querySelector<HTMLElement>('.app__head, .sm-top')
+    const head = document.querySelector<HTMLElement>('.sm-top')
     window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.scrollY - (head?.offsetHeight ?? 0) - 12))
     const h = el.querySelector<HTMLElement>('.flow__card h2') ?? el.querySelector<HTMLElement>('h2')
     h?.setAttribute('tabindex', '-1')

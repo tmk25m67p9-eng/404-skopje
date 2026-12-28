@@ -5,6 +5,7 @@ import { register } from '../record'
 import { severityOf } from '../priority'
 import { MODE, TOWN, hasPlace } from '../town'
 import { appHref } from '../apps/links'
+import { isTool } from '../tools'
 import { TOPICS, topicById } from '../taxonomy'
 import { agencies } from '../agencies'
 import { NlIcon } from '../ui/nl'
@@ -80,7 +81,7 @@ export function Search({ open, onClose }: { open: boolean; onClose: () => void }
           <a href={h.href} onClick={onClose} {...toArea(h)}>
             <span>
               {t(h.label)}
-              {h.href.startsWith('apps/') && (
+              {isTool(h.href) && (
                 <>
                   {' '}
                   <small>· {t(KIND.tools.chip)}</small>

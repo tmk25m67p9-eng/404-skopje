@@ -48,3 +48,25 @@ describe('a letter opened from a page of the site leads back to it', { concurren
     })
   }
 })
+
+// the tools were pages of their own until 28 December 2026: links to them, made by others, must open the same screen inside the site
+const MOVED = {
+  'apps/budzet/?m=karpos': '#/kako-moze/budzet',
+  'apps/budzet/index.html?m=karpos#iznos': '#/kako-moze/budzet/iznos',
+  'apps/popravi/?m=karpos#prijava/1041': '#/kako-moze/popravi/prijava?id=1041',
+  'apps/sovet/?m=karpos&lang=en#odluki': '#/kako-moze/sovet/odluki',
+}
+describe('the old address of a tool leads to its page', { concurrency: 4 }, () => {
+  for (const [from, to] of Object.entries(MOVED)) {
+    test(from, { skip: SLUG !== 'karpos' }, async () => {
+      const page = await context.newPage()
+      await page.goto(`${BASE}/${from}`)
+      await page.locator('.app__body').waitFor()
+      const now = new URL(page.url())
+      assert.deepEqual([now.pathname, now.hash], ['/', to])
+      assert.equal(await page.evaluate(() => document.documentElement.lang), from.includes('lang=en') ? 'en' : 'mk')
+      assert.match(await page.locator('.toollabel').innerText(), /Алатка прототип|Prototype tool/)
+      await page.close()
+    })
+  }
+})

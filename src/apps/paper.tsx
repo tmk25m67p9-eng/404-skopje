@@ -4,7 +4,7 @@ import { useT, type T } from '../i18n'
 import { TOWN } from '../town'
 import { Button } from '../ui/button'
 import { Calc } from '../smart/tool'
-import { Figures, useStored, type AppDef } from './Frame'
+import { Figures, screen, useStored, type AppDef } from './parts'
 import { byBody } from '../town/words'
 import { useStepTop } from '../useStepTop'
 
@@ -77,7 +77,7 @@ function Apply() {
             <h2>{t({ mk: 'Барањето е примено (пример)', en: 'Request received (example)' })}</h2>
             <p className="bigref">{ref}</p>
             <p>{t({ mk: 'Состојбата може да ја следите во „Моето барање“. Предлог: решение и уплата најдоцна за 15 дена, со СМС при секоја промена.', en: 'Follow it under “My request”. Proposed: decision and payment within 15 days, with a text message at every change.' })}</p>
-            <div className="btnrow"><a className="utrecht-button utrecht-button--primary-action" href="#moe">{t({ mk: 'Следете го барањето', en: 'Follow the request' })}</a><Button variant="subtle" onClick={() => { setStep(0); setAgree(false) }}>{t({ mk: 'Ново барање', en: 'New request' })}</Button></div>
+            <div className="btnrow"><a className="utrecht-button utrecht-button--primary-action" href={screen('hartija', 'moe')}>{t({ mk: 'Следете го барањето', en: 'Follow the request' })}</a><Button variant="subtle" onClick={() => { setStep(0); setAgree(false) }}>{t({ mk: 'Ново барање', en: 'New request' })}</Button></div>
           </>
         )}
       </div>
@@ -89,7 +89,7 @@ function Apply() {
 function Mine() {
   const t = useT()
   const [c, setCase] = useStored<Case | null>('case', null)
-  if (!c) return <div className="empty"><p>{t({ mk: 'Сè уште немате поднесено барање.', en: 'You have not sent a request yet.' })}</p><a className="utrecht-button utrecht-button--primary-action" href="#baranje">{t({ mk: 'Поднесете барање', en: 'Send a request' })}</a></div>
+  if (!c) return <div className="empty"><p>{t({ mk: 'Сè уште немате поднесено барање.', en: 'You have not sent a request yet.' })}</p><a className="utrecht-button utrecht-button--primary-action" href={screen('hartija', 'baranje')}>{t({ mk: 'Поднесете барање', en: 'Send a request' })}</a></div>
   return (
     <div className="card2">
       <p className="tag">{c.ref}</p>
@@ -147,12 +147,11 @@ function Fieldwork() {
 }
 
 export const paper: AppDef = {
-  id: 'hartija', icon: 'file-text', name: { mk: 'Барања преку интернет', en: 'Applications online' },
   source: { label: { mk: `Услугите на ${new URL(TOWN.site).host}`, en: `Services on ${new URL(TOWN.site).host}` }, href: FACTS.find((f) => f.href)?.href ?? TOWN.site },
   views: [
-    { id: 'baranje', icon: 'send', label: { mk: 'Ново барање', en: 'New request' }, title: { mk: 'Паричен надоместок за новороденче', en: 'Payment for a newborn' }, lead: { mk: 'Истото барање, без печатење, копирање и чекање.', en: 'The same request, without printing, copying or queuing.' }, Page: Apply },
-    { id: 'moe', icon: 'folder-check', label: { mk: 'Моето барање', en: 'My request' }, title: { mk: 'Каде е моето барање', en: 'Where my request is' }, Page: Mine },
-    { id: 'denes', icon: 'slash-circle', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се поднесува денес', en: 'How it is done today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
-    { id: 'teren', icon: 'printer', label: { mk: 'За копирање', en: 'For copiers' }, title: { mk: 'Дневник од терен', en: 'Fieldwork log' }, lead: { mk: 'За оној што ќе го прави ова во друг град: пополнете го кога вистински ќе поднесувате барање.', en: 'For whoever does this in another town: fill it in during a real application.' }, Page: Fieldwork },
+    { id: 'baranje', label: { mk: 'Ново барање', en: 'New request' }, title: { mk: 'Паричен надоместок за новороденче', en: 'Payment for a newborn' }, lead: { mk: 'Истото барање, без печатење, копирање и чекање.', en: 'The same request, without printing, copying or queuing.' }, Page: Apply },
+    { id: 'moe', label: { mk: 'Моето барање', en: 'My request' }, title: { mk: 'Каде е моето барање', en: 'Where my request is' }, Page: Mine },
+    { id: 'denes', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се поднесува денес', en: 'How it is done today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
+    { id: 'teren', label: { mk: 'За копирање', en: 'For copiers' }, title: { mk: 'Дневник од терен', en: 'Fieldwork log' }, lead: { mk: 'За оној што ќе го прави ова во друг град: пополнете го кога вистински ќе поднесувате барање.', en: 'For whoever does this in another town: fill it in during a real application.' }, Page: Fieldwork },
   ],
 }

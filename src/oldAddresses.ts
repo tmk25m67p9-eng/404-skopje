@@ -49,7 +49,7 @@ export function redirected(hash: string): string | null {
   if (MODE === 'area' || MODE === 'unchecked') return null
   if (m[1] === 'proverki' || m[1] === 'alatki') return '#/kako-moze'
   if (m[1] === 'zaednicki') return '#/naodi#po-institucija' // the page of findings shared by several institutions is gone (1 Dec 2026)
-  // each tool is its own page: its old page address leads there (or to the list, where this town doesn't have it)
+  // the tools are pages of "How it could be": their old addresses lead there (or to the list, where this town doesn't have it)
   if (isStation(m[1]) && m[1] !== 'prashaj') return appHref(m[1]) ?? '#/kako-moze'
   // topics and institutions are filters of the findings (3 Dec 2026). A topic or institution that is not there goes to its list.
   const q = new URLSearchParams(m[2] ?? '')

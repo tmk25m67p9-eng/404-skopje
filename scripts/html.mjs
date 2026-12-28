@@ -2,7 +2,7 @@
  * What every page of the build carries before any script runs: its title and share picture, a message for a browser in which the site cannot
  * start, and the protective headers.
  */
-import { existsSync, readdirSync } from 'node:fs'
+import { existsSync } from 'node:fs'
 import { PAGE_CSS, LANGS, pageCss, pathOf, placePages, redirectsOf, servePlacePages } from './place-pages.mjs'
 import { readSite } from './site.mjs'
 
@@ -61,11 +61,12 @@ function shareImage(site) {
 
 /** The full address of the site (site.json), for search engines. A build of one place, or a copy without an address, has none and leaves all of this out. */
 const addressOf = (site) => (site.multi && site.area.address ? `${site.area.address.replace(/\/+$/, '')}/` : '')
-const TOOLS = readdirSync('apps').filter((a) => existsSync(`apps/${a}/index.html`)).sort()
 const tablesOf = (site) => site.places.filter((p) => p.hasData).map((p) => ({ ...p, csv: `towns/${p.slug}/data/${p.slug}-findings.csv`, json: `towns/${p.slug}/data/${p.slug}-findings.json` }))
 
 /** What a search engine reads in the head: the one address of the page and, on the home page, what the site and its open data are. */
 function forSearch(site, path) {
+  // the old addresses of the tools only lead on to the new ones (src/apps/moved.ts)
+  if (path.startsWith('/apps/')) return '<meta name="robots" content="noindex" />'
   const base = addressOf(site)
   if (!base) return ''
   const url = base + path.replace(/^\/|index\.html$/g, ''), words = head(site)
@@ -102,7 +103,7 @@ function searchFiles(site, plain) {
   const one = (url, more = '') => `  <url><loc>${url}</loc>${more}</url>`
   // a place's page says when its findings were last looked at, and that it exists in two languages
   const both = (slug) => LANGS.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${base}${pathOf(slug, l)}"/>`).join('')
-  const pages = [one(base), ...plain.map((p) => one(base + p.path, `<lastmod>${p.updated}</lastmod>${both(p.slug)}`)), ...TOOLS.map((a) => one(`${base}apps/${a}/`))]
+  const pages = [one(base), ...plain.map((p) => one(base + p.path, `<lastmod>${p.updated}</lastmod>${both(p.slug)}`))]
   const nameOf = (slug) => site.places.find((p) => p.slug === slug).fullName.en
   return {
     'robots.txt': `User-agent: *\nAllow: /\n\nSitemap: ${base}sitemap.xml\n`,

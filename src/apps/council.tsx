@@ -8,7 +8,7 @@ import { Calc, Disclosure } from '../smart/tool'
 import { NlIcon } from '../ui/nl'
 import { byBody } from '../town/words'
 import { useStepTop } from '../useStepTop'
-import { Chips, Figures, Search, site, type AppDef, type View } from './Frame'
+import { Chips, Figures, Search, screen, type AppDef, type View } from './parts'
 import './council.css'
 
 /** Vote on real questions that were before the council, then see what it did. The second screen has every item by topic. */
@@ -182,7 +182,7 @@ function AskForVotes() {
     <section className="cr-ask">
       <h2>{t(P?.agendaOnly ? { mk: 'Прашајте што одлучи Советот', en: 'Ask what the council decided' } : { mk: 'Прашајте како гласаа советниците', en: 'Ask how the councillors voted' })}</h2>
       <p>{t(P.noVotes)} {t({ mk: 'Записникот можете да го побарате со писмо.', en: 'You can ask for the minutes with a letter.' })}</p>
-      <a className="sm-btn sm-btn--blue" href={site('#/prashaj')}>{t({ mk: 'Напишете барање', en: 'Write a request' })} <NlIcon name="arrow-right" size="md" /></a>
+      <a className="sm-btn sm-btn--blue" href="#/prashaj">{t({ mk: 'Напишете барање', en: 'Write a request' })} <NlIcon name="arrow-right" size="md" /></a>
     </section>
   )
 }
@@ -207,7 +207,7 @@ function YouVote() {
             {ASK.map((a, i) => <li key={a.n}><p>{t(a.q)}</p><p><span>{t({ mk: 'Вие:', en: 'You:' })} <i className={`cr-key cr-key--${mine[i]}`} aria-hidden="true" /><strong>{t(MINE[mine[i]])}</strong></span> <Result item={a.item} /></p></li>)}
           </ul>
           <div className="btnrow">
-            <a className="sm-btn sm-btn--blue" href="#odluki">{t({ mk: `Видете ги сите ${ITEMS.length} точки по тема`, en: `See all ${ITEMS.length} items by topic` })}</a>
+            <a className="sm-btn sm-btn--blue" href={screen('sovet', 'odluki')}>{t({ mk: `Видете ги сите ${ITEMS.length} точки по тема`, en: `See all ${ITEMS.length} items by topic` })}</a>
             <button type="button" className="sm-textbtn" onClick={() => { setMine([]); setAt(0) }}>{t({ mk: 'Од почеток', en: 'Start again' })}</button>
           </div>
         </div>
@@ -322,10 +322,10 @@ function Status() {
 }
 
 const views: View[] = [
-  ...(ASK.length ? [{ id: 'glasajte', icon: 'check-circle', label: { mk: 'Гласајте', en: 'Vote' }, title: { mk: 'Како би гласале вие?', en: 'How would you vote?' }, lead: P?.agendaOnly ? { mk: `${ASK.length} вистински предлози од дневниот ред. Гласајте, а исходот од Советот не е објавен.`, en: `${ASK.length} real proposals from the agenda. Vote; the council’s own outcome is not published.` } : { mk: `${ASK.length} вистински прашања што беа пред Советот. Гласајте, па видете што одлучија советниците.`, en: `${ASK.length} real questions that were before the council. Vote, then see what the councillors decided.` }, Page: YouVote }] : []),
-  { id: 'odluki', icon: 'search', label: { mk: 'По тема', en: 'By topic' }, title: P?.agendaOnly ? { mk: 'Што беше пред Советот?', en: 'What was put to the council?' } : { mk: 'Што одлучи Советот за вас?', en: 'What did the council decide for you?' }, lead: P?.agendaOnly ? { mk: 'Изберете што ве интересира и видете што беше предложено. Што е одлучено, не е објавено.', en: 'Choose what matters to you and see what was proposed. What was decided is not published.' } : { mk: 'Изберете што ве интересира и видете што е одлучено и како се гласало.', en: 'Choose what matters to you and see what was decided and how the vote went.' }, Page: ByTopic },
-  ...(L ? [{ id: 'sednica', icon: 'bank-fill', label: { mk: 'Последна седница', en: 'Latest session' }, title: { mk: 'Што одлучи Советот', en: 'What the council decided' }, lead: byBody({ mk: 'Точките се земени само од веста што општината ја објавила по седницата.', en: 'The points are taken only from the municipality’s news post published after the session.' }, { mk: 'Точките се земени само од веста на градот, објавена по седницата.', en: 'The points are taken only from the City’s news post published after the session.' }), Page: Latest }] : []),
-  { id: 'sostojba', icon: 'dash-circle', label: { mk: 'Што недостасува', en: 'What is missing' }, title: { mk: 'Што има, а што недостасува', en: 'What exists and what is missing' }, Page: Status },
+  ...(ASK.length ? [{ id: 'glasajte', label: { mk: 'Гласајте', en: 'Vote' }, title: { mk: 'Како би гласале вие?', en: 'How would you vote?' }, lead: P?.agendaOnly ? { mk: `${ASK.length} вистински предлози од дневниот ред. Гласајте, а исходот од Советот не е објавен.`, en: `${ASK.length} real proposals from the agenda. Vote; the council’s own outcome is not published.` } : { mk: `${ASK.length} вистински прашања што беа пред Советот. Гласајте, па видете што одлучија советниците.`, en: `${ASK.length} real questions that were before the council. Vote, then see what the councillors decided.` }, Page: YouVote }] : []),
+  { id: 'odluki', label: { mk: 'По тема', en: 'By topic' }, title: P?.agendaOnly ? { mk: 'Што беше пред Советот?', en: 'What was put to the council?' } : { mk: 'Што одлучи Советот за вас?', en: 'What did the council decide for you?' }, lead: P?.agendaOnly ? { mk: 'Изберете што ве интересира и видете што беше предложено. Што е одлучено, не е објавено.', en: 'Choose what matters to you and see what was proposed. What was decided is not published.' } : { mk: 'Изберете што ве интересира и видете што е одлучено и како се гласало.', en: 'Choose what matters to you and see what was decided and how the vote went.' }, Page: ByTopic },
+  ...(L ? [{ id: 'sednica', label: { mk: 'Последна седница', en: 'Latest session' }, title: { mk: 'Што одлучи Советот', en: 'What the council decided' }, lead: byBody({ mk: 'Точките се земени само од веста што општината ја објавила по седницата.', en: 'The points are taken only from the municipality’s news post published after the session.' }, { mk: 'Точките се земени само од веста на градот, објавена по седницата.', en: 'The points are taken only from the City’s news post published after the session.' }), Page: Latest }] : []),
+  { id: 'sostojba', label: { mk: 'Што недостасува', en: 'What is missing' }, title: { mk: 'Што има, а што недостасува', en: 'What exists and what is missing' }, Page: Status },
 ]
 
-export const council: AppDef = { id: 'sovet', icon: 'bank-fill', name: { mk: 'Што одлучи Советот', en: 'What the council decided' }, source: SOURCE, views }
+export const council: AppDef = { source: SOURCE, views }

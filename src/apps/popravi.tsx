@@ -7,7 +7,7 @@ import { longDate, useLang, useT, type T } from '../i18n'
 import { TOWN } from '../town'
 import { Button } from '../ui/button'
 import { NlIcon } from '../ui/nl'
-import { Chips, useStored, type AppDef } from './Frame'
+import { Chips, screen, useStored, type AppDef } from './parts'
 import { byBody } from '../town/words'
 import { useStepTop } from '../useStepTop'
 
@@ -127,7 +127,7 @@ function MapView({ reports = [], pin, onPick, center = R.center, zoom = 14, labe
           alt: r.title,
           keyboard: true,
         }).on('click', () => {
-          window.location.hash = `prijava/${r.id}`
+          window.location.hash = screen('popravi', 'prijava', r.id)
         }),
       ),
     ).addTo(map.current!)
@@ -210,7 +210,7 @@ function Report() {
           <h2 tabIndex={-1}>{t({ mk: 'Пробната пријава е зачувана', en: 'Your trial report is saved' })}</h2>
           <p className="bigref">#{sent}</p>
           <p>{t({ mk: `Во вистинска услуга пријавата би стигнала до ${body} и би била јавна. Овде останува само во овој прелистувач.`, en: `In a real service it would go to ${body} and be public. Here it stays in this browser only.` })}</p>
-          <div className="btnrow"><a className="utrecht-button utrecht-button--primary-action" href={`#prijava/${sent}`}>{t({ mk: 'Видете ја пријавата', en: 'View the report' })}</a><Button variant="subtle" onClick={() => { setSent(undefined); setPin(null); setKind(''); setTitle(''); setText(''); setPhoto(undefined); to(0) }}>{t({ mk: 'Нова пријава', en: 'New report' })}</Button></div>
+          <div className="btnrow"><a className="utrecht-button utrecht-button--primary-action" href={screen('popravi', 'prijava', sent)}>{t({ mk: 'Видете ја пријавата', en: 'View the report' })}</a><Button variant="subtle" onClick={() => { setSent(undefined); setPin(null); setKind(''); setTitle(''); setText(''); setPhoto(undefined); to(0) }}>{t({ mk: 'Нова пријава', en: 'New report' })}</Button></div>
         </div>
       </div>
     )
@@ -301,7 +301,7 @@ function All() {
           {shown.map((r) => (
             <li key={r.id} className="card2 pr-card">
               <p className="tag">{t(category(r.categoryId).label)} · {longDate(localDay(r.createdAt), lang)}</p>
-              <h2><a href={`#prijava/${r.id}`}>{r.title}</a></h2>
+              <h2><a href={screen('popravi', 'prijava', r.id)}>{r.title}</a></h2>
               <Tags r={r} />
             </li>
           ))}
@@ -317,14 +317,14 @@ function One() {
   const { lang } = useLang()
   const { list, change } = useReports()
   const [note, setNote] = useState('')
-  const r = list.find((x) => x.id === window.location.hash.split('/')[1])
+  const r = list.find((x) => x.id === new URLSearchParams(window.location.hash.split('?')[1]).get('id'))
   // biome-ignore lint/correctness/useExhaustiveDependencies: rebuilt only when the report or its status changes, so the map does not redraw on every render
   const spot = useMemo(() => (r ? [r] : []), [r?.id, r?.status])
-  if (!r) return <div className="empty"><p>{t({ mk: 'Пријавата не е пронајдена.', en: 'Report not found.' })}</p><a className="utrecht-button utrecht-button--primary-action" href="#karta">{t({ mk: 'Сите пријави', en: 'All reports' })}</a></div>
+  if (!r) return <div className="empty"><p>{t({ mk: 'Пријавата не е пронајдена.', en: 'Report not found.' })}</p><a className="utrecht-button utrecht-button--primary-action" href={screen('popravi', 'karta')}>{t({ mk: 'Сите пријави', en: 'All reports' })}</a></div>
   const body = t(R.bodies[category(r.categoryId).body].name)
   return (
     <>
-      <p><a href="#karta">← {t({ mk: 'Сите пријави', en: 'All reports' })}</a></p>
+      <p><a href={screen('popravi', 'karta')}>← {t({ mk: 'Сите пријави', en: 'All reports' })}</a></p>
       <div className="pr-split">
         <div className="card2">
           <p className="tag">#{r.id} · {t(category(r.categoryId).label)} · {longDate(localDay(r.createdAt), lang)}</p>
@@ -393,12 +393,11 @@ function Today() {
 }
 
 export const popravi: AppDef = {
-  id: 'popravi', icon: 'exclamation-circle', name: { mk: 'Пријавете проблем', en: 'Report a problem' },
   source: { label: { mk: new URL(TOWN.site).host, en: new URL(TOWN.site).host }, href: TOWN.site },
   views: [
-    { id: 'prijavi', icon: 'send', label: { mk: 'Нова пријава', en: 'New report' }, title: { mk: 'Пријавете проблем', en: 'Report a problem' }, lead: { mk: 'Дупка, темна улица или полн контејнер: означете каде е и опишете го.', en: 'A pothole, a dark street or a full bin: mark where it is and describe it.' }, Page: Report },
-    { id: 'karta', icon: 'signpost-split', label: { mk: 'Сите пријави', en: 'All reports' }, title: { mk: 'Пријавени проблеми', en: 'Reported problems' }, lead: { mk: 'Како би изгледала јавна карта. Примерите се измислени.', en: 'What a public map could look like. The examples are made up.' }, Page: All },
-    { id: 'prijava', hidden: true, icon: 'file-text', label: { mk: 'Пријава', en: 'Report' }, title: { mk: 'Пријава', en: 'Report' }, Page: One },
-    { id: 'denes', icon: 'slash-circle', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се пријавува денес', en: 'How it is reported today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
+    { id: 'prijavi', label: { mk: 'Нова пријава', en: 'New report' }, title: { mk: 'Пријавете проблем', en: 'Report a problem' }, lead: { mk: 'Дупка, темна улица или полн контејнер: означете каде е и опишете го.', en: 'A pothole, a dark street or a full bin: mark where it is and describe it.' }, Page: Report },
+    { id: 'karta', label: { mk: 'Сите пријави', en: 'All reports' }, title: { mk: 'Пријавени проблеми', en: 'Reported problems' }, lead: { mk: 'Како би изгледала јавна карта. Примерите се измислени.', en: 'What a public map could look like. The examples are made up.' }, Page: All },
+    { id: 'prijava', within: 'karta', label: { mk: 'Пријава', en: 'Report' }, title: { mk: 'Пријава', en: 'Report' }, Page: One },
+    { id: 'denes', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се пријавува денес', en: 'How it is reported today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
   ],
 }

@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { numLocale, useLang, useT, type T } from '../i18n'
 import { TOWN } from '../town'
 import { NlIcon } from '../ui/nl'
-import { Chips, Figures, type AppDef, type View } from './Frame'
+import { Chips, Figures, type AppDef, type View } from './parts'
 
 const GRADES = TOWN.reportCard?.grades ?? []
 const FACTS = TOWN.today.izvestaj ?? []
@@ -109,12 +109,11 @@ function Reader() {
 }
 
 const views: View[] = [
-  { id: 'rezultati', icon: 'slash-circle', label: { mk: 'Резултати', en: 'Results' }, title: { mk: 'Што не работи на официјалните страници', en: 'What does not work on the official sites' }, lead: { mk: 'Кај секој пример има линк, за да проверите сами.', en: 'Every example has a link, so you can check it yourself.' }, Page: Results },
-  { id: 'brojki', icon: 'trend-up', label: { mk: 'Бројки', en: 'Numbers' }, title: { mk: 'Во бројки', en: 'In numbers' }, Page: Numbers },
-  { id: 'chitac', icon: 'eye-slash', label: { mk: 'Читач на екран', en: 'Screen reader' }, title: { mk: 'Чујте како слеп жител ја „чита“ страницата', en: 'Hear the page as a blind resident does' }, Page: Reader },
+  { id: 'rezultati', label: { mk: 'Резултати', en: 'Results' }, title: { mk: 'Што не работи на официјалните страници', en: 'What does not work on the official sites' }, lead: { mk: 'Кај секој пример има линк, за да проверите сами.', en: 'Every example has a link, so you can check it yourself.' }, Page: Results },
+  { id: 'brojki', label: { mk: 'Бројки', en: 'Numbers' }, title: { mk: 'Во бројки', en: 'In numbers' }, Page: Numbers },
+  { id: 'chitac', label: { mk: 'Читач на екран', en: 'Screen reader' }, title: { mk: 'Чујте како слеп жител ја „чита“ страницата', en: 'Hear the page as a blind resident does' }, Page: Reader },
 ]
 
 export const report: AppDef = {
-  id: 'izvestaj', icon: 'laptop', name: { mk: 'Проверка на страниците', en: 'Site report card' },
   source: { label: { mk: new URL(TOWN.site).host, en: new URL(TOWN.site).host }, href: TOWN.site }, views,
 }

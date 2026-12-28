@@ -65,6 +65,9 @@ export function sections(): Section[] {
 
 export const toArea = (l: { area?: boolean }) => (l.area ? { 'data-area': true } : {})
 
+/** A page belongs to the section that lists it or the page above it: a tool's screens belong to the section of the tools. */
+export const isIn = (s: Section, route: string) => s.routes.some((r) => route === r || route.startsWith(`${r}/`))
+
 /** aria-current for a section's link: "page" on its own page, "true" on a page inside it. */
 export const currentIn = (s: Section, route: string): 'page' | 'true' | undefined =>
-  !s.routes.includes(route) ? undefined : s.href.replace(/^#\/?/, '').split(/[?#]/)[0] === route ? 'page' : 'true'
+  !isIn(s, route) ? undefined : s.href.replace(/^#\/?/, '').split(/[?#]/)[0] === route ? 'page' : 'true'

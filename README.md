@@ -58,7 +58,7 @@ Every finding has a public source, a date and one of three labels: **Mistake** (
 | `site.json` | The list of places this site holds |
 | `src/towns/<place>/` | Everything found about one place. Its evidence, photograph and data downloads are in `public/towns/<place>/` |
 | `src/` | The site: React and TypeScript, built with Vite, on the NL Design System |
-| `src/apps/`, `apps/` | The prototype tools that open on their own, and their entry pages |
+| `src/apps/`, `apps/` | The prototype tools, shown by `src/pages/ToolPage.tsx`, and the pages that lead their old addresses there |
 | `kit/` | Tools that read a municipality's website: the draft, saved evidence, measurements, contracts |
 | `scripts/` | Checks that run before a build, and the anonymity tools |
 | `tests/` | `npm test` checks the data and the tools; `npm run test:pages` and `npm run test:style` open the built site |

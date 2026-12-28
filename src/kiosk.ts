@@ -3,7 +3,7 @@ import { useEffect } from 'react'
 const IDLE_MS = 120_000
 const FLAG = 'sa-kiosk'
 
-/** Kiosk mode starts with ?kiosk=1 and holds until the tab is closed: a prototype tool is a page of its own, whose address does not say it. */
+/** Kiosk mode starts with ?kiosk=1 and holds until the tab is closed, also when a later address does not say it. */
 export function isKiosk(): boolean {
   const asked = new URLSearchParams(window.location.search).has('kiosk')
   try {
@@ -12,7 +12,7 @@ export function isKiosk(): boolean {
   } catch { return asked }
 }
 
-/** Forgets what a visitor typed or chose; the prototype tools keep it under "sa-app-" (useStored in src/apps/Frame.tsx). */
+/** Forgets what a visitor typed or chose; the prototype tools keep it under "sa-app-" (useStored in src/apps/parts.tsx). */
 function forgetVisitor() {
   try {
     sessionStorage.clear()

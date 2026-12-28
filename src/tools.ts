@@ -1,5 +1,6 @@
 import { SHOW_DRAFTS, TOWN, hasPlace, visibleStations } from './town'
-import { appHref } from './apps/links'
+import { appHref, appOf } from './apps/links'
+import { splitHash } from './place'
 import type { T } from './i18n'
 import { byBody } from './town/words'
 
@@ -30,5 +31,8 @@ export function tools(): Tool[] {
   })
 }
 
+export const toolTitle = (id: string): T => ABOUT[id].title
+/** Whether an address opens a prototype tool. */
+export const isTool = (href: string) => !!appOf(splitHash(href).page)
 /** The prototypes only: the letter tool, the readable documents and the sessions are real and live elsewhere. */
-export const prototypes = () => tools().filter((x) => x.href.startsWith('apps/'))
+export const prototypes = () => tools().filter((x) => isTool(x.href))
