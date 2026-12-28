@@ -18,7 +18,7 @@ export const SEVERITY: NonNullable<Town['severity']> = {
   },
   9: {
     headline: { mk: 'Линкови и слики на сајтот немаат име или опис', en: 'Links and pictures on the site have no name or description' },
-    why: { mk: 'Читач на екран чита линк без име како „линк“, па слепиот или слабовидниот не знае каде води. На насловната 39 линкови немаат име, а од прочитаните слики во библиотеката на сајтот 4.738 од 4.794 немаат опис.', en: 'A screen reader reads a link with no name as just “link”, so a blind or low-vision person does not know where it leads. On the home page 39 links have no name, and of the pictures read in the site’s library 4,738 of 4,794 have no description.' },
+    why: { mk: 'Читач на екран чита линк без име како „линк“, па слепиот или слабовидниот не знае каде води. На насловната 39 линкови немаат име, а од прочитаните слики во библиотеката на сајтот 4.763 од 4.819 немаат опис.', en: 'A screen reader reads a link with no name as just “link”, so a blind or low-vision person does not know where it leads. On the home page 39 links have no name, and of the pictures read in the site’s library 4,763 of 4,819 have no description.' },
     who: { mk: 'Слепите и слабовидните жители што го користат сајтот со читач на екран.', en: 'Blind and low-vision residents who use the site with a screen reader.' },
   },
   15: {
@@ -42,7 +42,7 @@ export const SEVERITY: NonNullable<Town['severity']> = {
     who: { mk: "Вработените и жителите што сакаат да пријават злоупотреба.", en: "Employees and residents who want to report wrongdoing." },
   },
   58: {
-    headline: { mk: "Едно училиште не објавува кому да се пријави злоупотреба", en: "One school does not publish whom to report wrongdoing to" },
+    headline: { mk: "На четири училишта не најдовме кому да се пријави злоупотреба", en: "Four schools: no contact for reporting wrongdoing was found" },
     why: { mk: "Вработен или родител што забележал злоупотреба во училиште треба да знае кому безбедно да му каже.", en: "An employee or parent who notices wrongdoing at a school needs to know whom to tell safely." },
     who: { mk: "Вработените во училиштата, учениците и родителите.", en: "School staff, pupils and parents." },
   },

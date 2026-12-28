@@ -753,8 +753,8 @@
    "check": "DEC-05",
    "outcome": "open",
    "misses": {
-    "mk": "Проверката брои само седници што не се вонредни. Тие не се одвоени, па правилото уште не може да се примени. Тринаесет од 16 покани се појавиле 2 до 6 дена порано.",
-    "en": "The check counts only sessions that are not extraordinary. These were not separated, so the rule cannot yet be applied. Thirteen of 16 invitations appeared 2 to 6 days ahead."
+    "mk": "Проверката брои само седници што не се вонредни. Тие не се одвоени, па правилото уште не може да се примени. Четиринаесет од 17 покани се појавиле 2 до 6 дена порано.",
+    "en": "The check counts only sessions that are not extraordinary. These were not separated, so the rule cannot yet be applied. Fourteen of 17 invitations appeared 2 to 6 days ahead."
    },
    "unsure": {
     "mk": "Датумите се тие што ги покажува сајтот. Огласната табла, каде што статутот ја смета објавата, не е набљудувана, па ова не покажува дали законската објава била навреме. Статутот е читан од машинско читање на скенираниот документ.",

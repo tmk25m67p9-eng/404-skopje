@@ -15,7 +15,7 @@ Working name: **404** (the page-not-found error). Set in `src/brand.ts`. A fork 
 ## What has and has not been checked
 - The findings were made from public pages and documents with the help of an AI assistant. **Most have not been read by a person.**
 - “Findings published” beside a municipality means only that its findings are on the site. “Checked” with a date beside a finding means that the page or document was opened on that day, mostly by a program or by the AI assistant.
-- Not every finding has saved evidence. Of the 528 findings that stand (24 December 2026), 369 have a saved picture of the cited page, 151 have only a technical record (address, date and the server’s answer) and 8 have nothing saved.
+- Not every finding has saved evidence. Of the 529 findings that stand (28 December 2026), 367 have a saved picture of the cited page, 151 have only a technical record (address, date and the server’s answer) and 11 have nothing saved.
 <!-- end -->
 
 ## The central question

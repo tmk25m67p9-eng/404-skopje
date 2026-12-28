@@ -5,7 +5,7 @@
   "claim": "The City’s 2026 budget (66 pages) and three of the four amendments to it (60, 61 and 62 pages) are scanned documents: not one page has searchable text. The same",
   "certainty": 92,
   "how_checked": "documents downloaded from the site and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the five files (2026 budget, three amendments, 2025 budget) were downloaded: 66, 60, 61, 62 and 66 pages, none with text."
  },
  {
   "kind": "finding",
@@ -13,7 +13,7 @@
   "claim": "The annual account of the City’s budget for 2025 (47 pages), the newest on the list, is a scanned document: no page has searchable text. The final accounts on t",
   "certainty": 92,
   "how_checked": "documents downloaded from the site and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the 2025 annual account (47 pages) has no text on any page and is the newest on the list."
  },
  {
   "kind": "finding",
@@ -21,7 +21,7 @@
   "claim": "On the page “Reports on budget execution” the third report for 2026 is titled “for the period 01.01-31.09.2026”. The report itself (22 pages) covers 01.01 – 30.",
   "certainty": 92,
   "how_checked": "documents downloaded from the site and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the title still says “31.09.2026”; the report (22 pages) covers 01.01 – 30.09.2026."
  },
  {
   "kind": "finding",
@@ -29,7 +29,7 @@
   "claim": "The national procurement portal lists 318 concluded contracts for the City of Skopje, about 4,205 million denars in all (dated June 2021 to December 2026, nearl",
   "certainty": 90,
   "how_checked": "e-nabavki.gov.mk, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -37,7 +37,7 @@
   "claim": "The “Council” page lists the Council’s members (45) for the current and earlier terms, with official e-mail addresses. We found no agenda, minutes, decisions or",
   "certainty": 70,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -45,7 +45,7 @@
   "claim": "We found no number 112 on the home page, and no emergency warning. The link “Important telephones” at the foot leads to a list with 192, 193, 194 and 195, but n",
   "certainty": 85,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026 in a browser: the home page shows no “112”, in its text or its pictures."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): same."
  },
  {
   "kind": "finding",
@@ -53,7 +53,7 @@
   "claim": "In the Macedonian version the “Report a problem” button on the “Citizens ask” page opens nothing, and the address /mk/naslovna/prijavi-problem/ answers “not fou",
   "certainty": 85,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the button opens nothing (tried in a browser), the address answers 404, the English and Albanian pages have a form, and “Civic initiative” leads to a Macedonian form with a code. Nothing was filled in."
  },
  {
   "kind": "finding",
@@ -61,7 +61,7 @@
   "claim": "The report-a-problem form (English and Albanian versions) asks for a name, surname, telephone and e-mail. On the page we found no personal-data notice: who hold",
   "certainty": 70,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -69,7 +69,7 @@
   "claim": "The “Youth Card” button on the home page leads to a page that answers “not found” (404). Of the 64 links to the same site we checked on the home page, this is t",
   "certainty": 95,
   "how_checked": "check of addresses and headers, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the page answers 404; of 64 links to the same site on the home page only this one does not open."
  },
  {
   "kind": "finding",
@@ -77,7 +77,7 @@
   "claim": "On the home page 13 of 32 images have no alt attribute, and 6 more have an empty one, although each is the only content of a link, so none is decoration. The au",
   "certainty": 80,
   "how_checked": "automatic check in a browser (axe-core 4.14.1), 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: 13 of 32 images without alt, 6 with an empty one; 13 links and one button without a name."
  },
  {
   "kind": "finding",
@@ -85,7 +85,7 @@
   "claim": "The automatic check found accessibility-rule failures on all five pages tested (9 rules on the home page, 7 to 8 on the others), including critical ones (button",
   "certainty": 85,
   "how_checked": "automatic check in a browser (axe-core 4.14.1), 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the home page fails 9 rules; four other pages (mayor, Council, news, contact) 7 to 8."
  },
  {
   "kind": "finding",
@@ -93,7 +93,7 @@
   "claim": "At phone width (375 pixels) three of the five pages are wider than the screen: the home page (390), the mayor’s page (388) and the Council page (515). On all fi",
   "certainty": 85,
   "how_checked": "automatic check in a browser (axe-core 4.14.1), 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -101,7 +101,7 @@
   "claim": "The home page transfers 8.8 MB (54 requests). The “News” page transfers 35 MB (31 requests), the largest of the five pages tested.",
   "certainty": 85,
   "how_checked": "the page’s requests in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -109,7 +109,7 @@
   "claim": "The City’s official gazette is at an address that starts with “http://” (ipserver1.skopje.gov.mk), in a page of frames. On the home page seven links lead to fou",
   "certainty": 88,
   "how_checked": "check of addresses and headers, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -117,7 +117,7 @@
   "claim": "The site sends no protective settings (Strict-Transport-Security, Content-Security-Policy, X-Frame-Options, X-Content-Type-Options). The browser is not told to ",
   "certainty": 90,
   "how_checked": "check of addresses and headers, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Tried again on 21 Dec 2026: the home page again sends none of the four protective settings. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the home page sends none of the four protective settings."
  },
  {
   "kind": "finding",
@@ -125,7 +125,7 @@
   "claim": "The home page loads fonts and code from outside networks (Google Fonts, Font Awesome, jQuery) before the visitor chooses. We found no cookie notice and no link ",
   "certainty": 85,
   "how_checked": "the page’s requests in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -133,7 +133,7 @@
   "claim": "On 19 December 2026 we looked through the links on the home page and searched the site for “пристапност”, “pristapnost” and “accessibility”. We found no accessi",
   "certainty": 80,
   "how_checked": "a search of the site, by a script, 19 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): not."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -141,15 +141,15 @@
   "claim": "On the national portal data.gov.mk the City has 14 datasets. By their titles, the budget, the property and the procurement plan are for 2021. No open-data page ",
   "certainty": 85,
   "how_checked": "checked on data.gov.mk, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
   "n": 21,
-  "claim": "The yearly reports on access to information are published, including the one for 2025. But on the pages read we did not find who the information officer is, wit",
+  "claim": "The yearly reports on access to information are published, including the one for 2025. The information officer is named with an e-mail on the “Contact” page, un",
   "certainty": 78,
-  "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 23 Dec 2026: the pages “Announcements”, “Contact” and “Important telephones” still show neither."
+  "how_checked": "checked on the page, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the officer is named with an e-mail on the “Contact” page; the telephone field is empty and we found no list of information."
  },
  {
   "kind": "finding",
@@ -157,15 +157,15 @@
   "claim": "“Internal control” is a form that asks for a name, telephone and document number. It names no body outside the City where a report can be made. Checked on 22 De",
   "certainty": 82,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the “Internal control” form asks for name, surname, telephone, e-mail, document number and message and names no body outside the City."
  },
  {
   "kind": "finding",
   "n": 23,
-  "claim": "At 16 of the City’s 22 secondary schools no contact for protected reporting was found on the pages read. Two have it, one in part, and three could not be read. ",
+  "claim": "At 18 of the City’s 22 secondary schools no contact for protected reporting was found on the pages read. Two have it, one in part, and one could not be read. Ea",
   "certainty": 85,
   "how_checked": "checked on the schools’ websites, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the two sites that could not be read before (Josip Broz Tito and Koco Racin) now open, with no contact on the pages read. 18 of 22 schools have no contact found, two have it, one in part, one could not be read."
  },
  {
   "kind": "finding",
@@ -173,7 +173,7 @@
   "claim": "Contract 08519/2024 (upkeep of the secondary schools, concluded on 14 August 2024) was increased by an annex from 56,999,998 to 68,091,998 denars: 19% more, and",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and skopje.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -181,6 +181,6 @@
   "claim": "Contract 13670/2024 (upkeep of street lighting, concluded on 10 October 2024) was increased by an annex from 7,000,000 to 8,399,999 denars: 20% more, and above ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and skopje.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. The search on skopje.gov.mk for “annex” still returns nothing today, so whether the amendment is published there is not established."
  }
 ]

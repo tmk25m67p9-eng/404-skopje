@@ -67,27 +67,27 @@ export const FINDINGS: Findings = {
       { id: 6, kind: "gap", source: brw, href: U.reports, what: {
         mk: "Страницата „Отчети на работењето“ на градоначалникот има два извештаја: „Отчет 2021-2022“ и „Отчет 2021-2023“. Датотеката е качена во март 2023. Нема извештај за подоцнешни години.",
         en: "The mayor’s page “Reports on the work” has two reports: “Report 2021-2022” and “Report 2021-2023”. The file was uploaded in March 2023. There is no report for later years." } },
-      { id: 7, kind: "gap", source: brw, href: U.home, what: {
-        mk: "Јазичното мени на насловната е додаток на Google Translate со околу сто јазика. Не најдовме страници на англиски пишувани од општината. Сајтот „Бизнис инфо центар“ има англиска верзија (/en/).",
-        en: "The language menu on the home page is a Google Translate add-on with about a hundred languages. We found no English pages written by the municipality. The “Business info centre” site has an English version (/en/)." } },
+      { id: 7, kind: "gap", source: { mk: "проверено во прелистувач, 28.12.2026", en: "checked in a browser, 28 Dec 2026" }, href: U.home, what: {
+        mk: "Јазичното мени на насловната е додаток на Google Translate со 42 јазика за избор. Не најдовме страници на англиски пишувани од општината. Сајтот „Бизнис инфо центар“ има англиска верзија (/en/).",
+        en: "The language menu on the home page is a Google Translate add-on with 42 languages to choose from. We found no English pages written by the municipality. The “Business info centre” site has an English version (/en/)." } },
       { id: 8, kind: "mistake", source: auto, href: U.home, what: {
-        mk: "На насловната, автоматската проверка (axe-core 4.14.1) нарушува 16 правила, од кои 8 се „сериозни“ или „критични“: премала контраст на боите (13 места), линкови без име (39), премали допирни површини (20), копчиња во копчиња (10) и слика без опис (1). Четири други страници од сајтот нарушуваат по 11 правила. Сајтот „Бизнис инфо центар“ нарушува 5 или 6.",
-        en: "On the home page the automatic check (axe-core 4.14.1) breaks 16 rules, 8 of them rated “serious” or “critical”: too little colour contrast (13 places), links without a name (39), touch targets that are too small (20), buttons inside buttons (10) and a picture without a description (1). Four other pages of the site break 11 rules each. The “Business info centre” site breaks 5 or 6." } },
+        mk: "На насловната, автоматската проверка (axe-core 4.14.1) нарушува 16 правила, од кои 8 се „сериозни“ или „критични“: премала контраст на боите (13 места), линкови без име (39), премали допирни површини (22), копчиња во копчиња (10) и слика без опис (1). Четири други страници од сајтот нарушуваат по 11 правила. Сајтот „Бизнис инфо центар“ нарушува 5 или 6.",
+        en: "On the home page the automatic check (axe-core 4.14.1) breaks 16 rules, 8 of them rated “serious” or “critical”: too little colour contrast (13 places), links without a name (39), touch targets that are too small (22), buttons inside buttons (10) and a picture without a description (1). Four other pages of the site break 11 rules each. The “Business info centre” site breaks 5 or 6." } },
       { id: 9, kind: "mistake", source: auto, href: U.home, what: {
-        mk: "На насловната, 39 линкови немаат име што го чита читач на екран и една слика нема опис. Во библиотеката на сајтот, од прочитаните 7.216 од 7.966 датотеки, 4.738 од 4.794 слики немаат опис (alt текст).",
-        en: "On the home page, 39 links have no name that a screen reader can read and one picture has no description. In the site’s media library, of the 7,216 of 7,966 files read, 4,738 of 4,794 pictures have no description (alt text)." } },
+        mk: "На насловната, 39 линкови немаат име што го чита читач на екран и една слика нема опис. Во библиотеката на сајтот, од прочитаните 7.242 од 7.995 датотеки, 4.763 од 4.819 слики немаат опис (alt текст).",
+        en: "On the home page, 39 links have no name that a screen reader can read and one picture has no description. In the site’s media library, of the 7,242 of 7,995 files read, 4,763 of 4,819 pictures have no description (alt text)." } },
       { id: 10, kind: "mistake", source: auto, href: U.home, what: {
-        mk: "Насловната пренесува околу 6,9 MB низ 161 барање и се вчита за околу 4,3 секунди на оваа врска. Правилото е најмногу 3 MB.",
-        en: "The home page transfers about 6.9 MB in 161 requests and loaded in about 4.3 seconds on this connection. The rule is 3 MB at most." } },
+        mk: "Насловната пренесува околу 7,7 MB низ 167 барања и се вчита за 5 до 6 секунди на оваа врска. Правилото е најмногу 3 MB.",
+        en: "The home page transfers about 7.7 MB in 167 requests and loaded in 5 to 6 seconds on this connection. The rule is 3 MB at most." } },
       { id: 11, kind: "gap", source: brw, href: U.home, what: {
         mk: "Не најдовме изјава за пристапност ниту начин да се пријави пречка: ниту во долниот дел („Услови за користење“, „Импресум“, „Сајт мапа“), ниту во менито. Насловната вчитува надворешна алатка за пристапност (cdn.userway.org).",
         en: "We found no accessibility statement and no way to report a barrier: not in the footer (“Terms of use”, “Imprint”, “Site map”) and not in the menu. The home page loads an outside accessibility tool (cdn.userway.org)." } },
       { id: 12, kind: "gap", source: head, href: U.home, what: {
         mk: "Сајтот gazibaba.gov.mk и сајтот business.gazibaba.gov.mk не испраќаат заглавија за заштита на прелистувачот: недостасуваат Strict-Transport-Security и Content-Security-Policy.",
         en: "gazibaba.gov.mk and business.gazibaba.gov.mk do not send the browser-protection headers: Strict-Transport-Security and Content-Security-Policy are missing." } },
-      { id: 13, kind: "gap", source: auto, href: U.home, what: {
-        mk: "Насловната вчитува код и фонтови од надворешни мрежи (Google Translate, Google Fonts, cdn.userway.org) и слики од YouTube. Има банер за колачиња. Не најдовме реклами ниту алатки за следење.",
-        en: "The home page loads code and fonts from outside networks (Google Translate, Google Fonts, cdn.userway.org) and pictures from YouTube. There is a cookie banner. We found no advertising or tracking." } },
+      { id: 13, kind: "gap", source: { mk: "автоматска проверка во прелистувач (axe-core) и преку јавниот API на сајтот, 28.12.2026", en: "automatic check in a browser (axe-core) and through the site’s public API, 28 Dec 2026" }, href: U.home, what: {
+        mk: "Насловната вчитува код и фонтови од надворешни мрежи (Google Translate, Google Fonts, cdn.userway.org) и слики од YouTube. Банер за колачиња не видовме. Не најдовме реклами ниту алатки за следење.",
+        en: "The home page loads code and fonts from outside networks (Google Translate, Google Fonts, cdn.userway.org) and pictures from YouTube. We saw no cookie banner. We found no advertising or tracking." } },
       { id: 14, kind: "gap", source: { mk: "страниците, прочитани на 18.12.2026 и одново на 24.12.2026", en: "the pages, read on 18 Dec 2026 and again on 24 Dec 2026" }, href: U.mayorForm, what: {
         mk: "Во формуларот „Прашање до градоначалникот“ задолжителни се името и е-поштата, а има и полиња за адреса, телефон, образование и работен статус. Во контакт-формуларот задолжителни се името и е-поштата. Не најдовме известување за приватност на овие страници. Според Законот за заштита на личните податоци (чл. 17), тој што собира податоци во тој момент кажува, меѓу другото, кој е, зошто ги собира и колку долго ги чува, освен ако лицето веќе го знае тоа. Страницата за лицето за лични податоци нуди закон и решение, не известување за формулар.",
         en: "The “Question to the mayor” form requires a name and an e-mail, and also has fields for address, telephone, education and employment status. The contact form requires a name and an e-mail. We found no privacy notice on these pages. Under the Law on Personal Data Protection (Art. 17), whoever collects data says at that moment, among other things, who they are, why they collect it and how long they keep it, unless the person already knows. The page for the personal-data officer offers a law and a decision, not a notice for a form." } },
@@ -119,8 +119,8 @@ export const FINDINGS: Findings = {
     ] },
     { id: "decisions", title: { mk: "Одлуки", en: "Decisions" }, items: [
       { id: 22, kind: "gap", source: brw, href: U.minutes, what: {
-        mk: "Страницата „Записници од седници“ за мандатот 2025-2029 запира на 18-та седница (одржана на 14.10.2026). Страницата „Архива на седници“ има и 19-та седница, а „Материјали за советници“ има материјали за 21-та седница. Записникот од 18-та седница (5 страници) се пребарува.",
-        en: "The “Minutes of sessions” page for the 2025-2029 term stops at the 18th session (held on 14 Oct 2026). The “Archive of sessions” page also lists a 19th session, and “Materials for councillors” has materials for the 21st. The minutes of the 18th session (5 pages) can be searched." } },
+        mk: "Страницата „Записници од седници“ за мандатот 2025-2029 запира на 18-та седница (одржана на 14.10.2026). Страницата „Архива на седници“ има и 19-та седница, а „Материјали за советници“ има материјали за 22-ра седница. Записникот од 18-та седница (5 страници) се пребарува.",
+        en: "The “Minutes of sessions” page for the 2025-2029 term stops at the 18th session (held on 14 Oct 2026). The “Archive of sessions” page also lists a 19th session, and “Materials for councillors” has materials for the 22nd. The minutes of the 18th session (5 pages) can be searched." } },
       { id: 23, kind: "record", source: brw, href: U.gazette, what: {
         mk: "Службениот гласник на општината е објавен: за 2026 броевите од 1 до 15, а за 2025 до број 22 и регистар. Читан е само списокот, не и содржината.",
         en: "The municipality’s Official Gazette is published: issues 1 to 15 for 2026, and up to issue 22 and a register for 2025. Only the list was read, not the issues." } },
@@ -163,9 +163,9 @@ export const FINDINGS: Findings = {
           mk: "Страницата „Заштитено внатрешно пријавување“, до која води „Пријави неправилности“, наведува само лице во општината. Тело надвор од општината не е наведено како место за пријавување. Проверено на 22.12.2026.",
           en: "The “Protected internal reporting” page, which “Report irregularities” leads to, names only a person at the municipality. No body outside the municipality is given as a place to report to. Checked on 22 December 2026." } },
         // 58
-        { id: 58, station: "izvestaj", kind: "gap", source: { mk: "проверено на сајтовите на училиштата, 22.12.2026", en: "checked on the schools’ websites, 22 Dec 2026" }, href: "https://ounjegos.edu.mk/", what: {
-          mk: "На сајтот на „Његош“ не најдовме контакт за заштитено пријавување. На осум други училишта во Гази Баба го има. „Вера Јоциќ“ не дозволува читање со програма. Проверено на 22.12.2026.",
-          en: "On the site of Njegoš no contact for protected reporting was found. Eight other schools in Gazi Baba have one. Vera Jocikj does not allow reading by a program. Checked on 22 December 2026." } },
+        { id: 58, station: "izvestaj", kind: "gap", source: { mk: "проверено на сајтовите на училиштата, 28.12.2026", en: "checked on the schools’ websites, 28 Dec 2026" }, href: "https://ounjegos.edu.mk/", what: {
+          mk: "На сајтовите на „Његош“, „Крсте Мисирков“, „Глигор Прличев“ и „25 Мај“ не најдовме контакт за заштитено пријавување. Кај последните три списокот на информации од јавен карактер го најавува, но линкот води до страница на која е наведено само лицето за информации од јавен карактер. На шест други училишта во Гази Баба контактот го има. „Вера Јоциќ“ не дозволува читање со програма. Проверено на 28.12.2026.",
+          en: "On the sites of Njegoš, Krste Misirkov, Gligor Prlicev and 25 Maj no contact for protected reporting was found. On the last three, the list of public information announces one, but the link leads to a page that names only the officer for public information. Six other schools in Gazi Baba have one. Vera Jocikj does not allow reading by a program. Checked on 28 December 2026." } },
         // 59
         { id: 59, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://gazibaba.gov.mk/prashane-do-gradonachalnik/", what: {
           mk: "На „Прашање до градоначалникот“ може да се испрати прашање, но објавени прашања и одговори не најдовме. Проверено на 22.12.2026.",

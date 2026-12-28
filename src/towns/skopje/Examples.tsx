@@ -2,7 +2,7 @@ import { useT, type T } from '../../i18n'
 import { AREA, FACTS, PLACES } from '../../town'
 import type { BudgetLine } from '../../town/types'
 
-const NEWS = 16 // pictures described as „1“ on the home page (Centar, finding 99)
+const NEWS = 15 // pictures described as „1“ on the home page (Centar, finding 99)
 const PAGES = 36 // pages opened, each with the hidden links (Gazi Baba, finding 1)
 const MIXED = 14 // pages with words of mixed letters (Aerodrom, finding 14)
 
@@ -33,7 +33,7 @@ const HIGHLIGHTS: Highlight[] = [
     id: 'hearing',
     place: { mk: 'Чаир', en: 'Čair' },
     title: { mk: 'Расправа во вторник. Објавена во понеделник.', en: 'A hearing on Tuesday. Announced on Monday.' },
-    text: { mk: 'Во ноември 2025 година Чаир ги праша жителите што мислат за планот за развој до 2029. Расправата беше на пладне, во работен ден.', en: 'In November 2025 Čair asked residents what they think of its development plan until 2029. The hearing was at noon, on a working day.' },
+    text: { mk: 'Во ноември 2025 година Чаир ги праша жителите што мислат за планот за развој до 2029. Расправата беше закажана на пладне, во работен ден.', en: 'In November 2025 Čair asked residents what they think of its development plan until 2029. The hearing was set for noon, on a working day.' },
   },
   {
     id: 'vote',
@@ -87,7 +87,7 @@ function budgetCard(line: BudgetLine): Highlight | null {
   }
 }
 
-/** The findings are listed in examples.json. A finding marked fixed takes its card away, and the first cards widen so that the last row stays full. */
+/** The findings are listed in examples.json. A finding marked fixed or partly fixed takes its card away, and the first cards widen so that the last row stays full. */
 export default function Examples({ budget }: { budget?: BudgetLine }) {
   const t = useT()
   const first = budget && budgetCard(budget)

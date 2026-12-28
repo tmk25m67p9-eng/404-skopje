@@ -28,7 +28,7 @@ export const LIMITS: Record<number, T> = {
   13: l('Ова не значи дека сајтот е бавен за секого: зависи од врската. Значи дека страниците се тешки за телефонска врска.', 'This does not mean the site is slow for everyone: it depends on the connection. It means the pages are heavy for a phone connection.'),
   14: l('Ова не значи дека гласникот е небезбеден за читање. Значи дека врската до него не е заштитена.', 'This does not mean the gazette is unsafe to read. It means the connection to it is not protected.'),
   20: l("Ова не значи дека Градот нема поновни податоци; значи дека на порталот не ги најдовме.", "This does not mean the City has no newer data; it means we did not find it on the portal."),
-  21: l("Ова не значи дека лице не е определено; значи дека не го најдовме на сајтот.", "This does not mean no officer was appointed; it means we did not find one on the site."),
+  21: l("Ова не значи дека список на информации нема; значи дека не го најдовме на прегледаните страници.", "This does not mean there is no list of information; it means we did not find one on the pages read."),
   22: l("Ова не значи дека пријава не може да се поднесе; значи дека страницата не кажува каде надвор од институцијата.", "This does not mean a report cannot be made; it means the page does not say where outside the institution."),
   23: l("Ова не значи дека училиштето нема овластено лице; значи дека контактот не го најдовме на прочитаните страници.", "This does not mean a school has no authorised person; it means we did not find the contact on the pages read."),
 }
@@ -42,7 +42,7 @@ export const FIXES: Record<number, T> = {
   7: l('Копчето да води до страницата за пријава на проблем на македонски.', 'Make the button lead to a report-a-problem page in Macedonian.'),
   9: l('Линкот да се поправи или отстрани.', 'Fix or remove the link.'),
   20: l("На порталот да се додадат буџетот, имотот и набавките за 2026.", "Add the 2026 budget, property and procurement to the portal."),
-  21: l("Лицето за информации, неговиот контакт и списокот да стојат на една страница во менито.", "Put the information officer, the contact and the list on one page in the menu."),
+  21: l("Покрај името и е-поштата на лицето за информации да стои и телефонот, а списокот на информации да се објави.", "Give the information officer’s telephone beside the name and e-mail, and publish the list of information."),
   22: l("На страницата за пријавување да се додаде и надворешно тело, на пример Државната комисија за спречување на корупцијата, со контакт.", "Add an outside body to the reporting page, for example the State Commission for Prevention of Corruption, with its contact."),
   23: l("Секое училиште да го објави контактот на лицето за заштитено пријавување.", "Every school should publish the contact of the person for protected reporting."),
 }

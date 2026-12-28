@@ -20,8 +20,8 @@ export const STORY_FACTS: Record<string, StoryFacts> = {
     gist: { mk: 'Буџетите и завршната сметка за 2025 не се пребаруваат, а дел од извештаите и плановите не се пронајдени.', en: 'The budgets and the 2025 final account can’t be searched, and some reports and plans weren’t found.' },
     hook: { big: { mk: '0 од 320', en: '0 of 320' }, line: { mk: 'страници од пет буџетски документи имаат текст што се пребарува', en: 'pages of five budget documents have text that can be searched' } },
     why: {
-      mk: 'Ниту на една од 320-те страници од буџетите, предлогот и измената нема текст, завршната сметка за 2025 е скенирана, а 182 од 892 страници во гласниците за 2026 се скенирани на кои се пребарува само заглавието. Финансиски план не е пронајден кај ниту едно од 7-те училишта и 3-те градинки.',
-      en: 'Not one of the 320 pages of the budgets, the draft and the revision has any text, the 2025 final account is a scan, and 182 of the 892 pages of the 2026 gazettes are scans on which only the header can be searched. No financial plan was found at any of the 7 schools or 3 kindergartens.',
+      mk: 'Ниту на една од 320-те страници од буџетите, предлогот и измената нема текст, завршната сметка за 2025 е скенирана, а 180 од 892 страници во гласниците за 2026 се скенирани на кои се пребарува само заглавието. Финансиски план не е пронајден кај ниту едно од 7-те училишта и 3-те градинки.',
+      en: 'Not one of the 320 pages of the budgets, the draft and the revision has any text, the 2025 final account is a scan, and 180 of the 892 pages of the 2026 gazettes are scans on which only the header can be searched. No financial plan was found at any of the 7 schools or 3 kindergartens.',
     },
     lever: {
       text: {

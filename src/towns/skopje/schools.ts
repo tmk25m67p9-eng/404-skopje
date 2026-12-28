@@ -133,11 +133,11 @@ export const SCHOOL_DUTIES: (SchoolDuty & { cells: Record<SchoolId, Cell> })[] =
   { id: 'whistle', basis: ZU, short: { mk: 'Укажувачи', en: 'Whistleblowing' }, what: { mk: 'Контакт на лицето за заштитено внатрешно пријавување (или на раководното лице, ако нема овластено лице)', en: 'Contact of the person for protected internal reporting (or of the head, if none is authorised)' }, cells: {
     'sugs-nikola-karev': c('missing', 'Насловот води кон општата страница за контакт, каде лице не е наведено.', 'The heading leads to the general contact page, which names no authorised person.'),
     'sugs-korcagin': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
-    'sugs-josip-broz-tito': c('unchecked', 'Сајтот одговара со грешка на robots.txt (500), па ништо не е прочитано.', 'The site answers robots.txt with an error (500), so nothing was read.'),
+    'sugs-josip-broz-tito': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
     'sugs-mihajlo-pupin': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
     'sugs-boro-petrusevski': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
     'sugs-orce-nikolov': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
-    'sugs-koco-racin': c('unchecked', 'Наместо сајтот стои известување на давателот дека е суспендиран; ништо не е прочитано.', 'A notice from the host that the site is suspended stands in its place; nothing was read.'),
+    'sugs-koco-racin': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
     'sugs-pance-arsovski': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
     'sugs-georgi-dimitrov': c('missing', 'Контакт не е пронајден на прочитаните страници.', 'No contact was found on the pages read.'),
     'sugs-vasil-antevski': c('present', 'Именувано лице, со телефон или е-пошта.', 'A named person, with a telephone or e-mail.'),

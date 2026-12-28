@@ -416,8 +416,8 @@
    "check": "ACT-05",
    "outcome": "fail",
    "misses": {
-    "mk": "Проверката паѓа ако може да се праша, а ниту едно прашање или одговор не е прикажан.",
-    "en": "The check fails if there is a way to ask and no question or answer is shown."
+    "mk": "Проверката паѓа ако може да се праша, а ниту едно прашање или одговор не е прикажан. Објавени прашања од граѓани со одговори не најдовме, освен едно барање за информации со одговор од 2023 година.",
+    "en": "The check fails if there is a way to ask and no question or answer is shown. We found no published questions from residents with answers, apart from one request for information and its answer from 2023."
    },
    "unsure": {
     "mk": "Прегледани се страниците од менито. Пребарувањето на сајтот не е користено: правилата на сајтот за машини не го дозволуваат. Пребарани се и 30 страници вести. Мобилната апликација не е прегледана.",
@@ -558,14 +558,14 @@
   },
   "47": {
    "check": "RTK-10",
-   "outcome": "fail",
+   "outcome": "partly",
    "misses": {
-    "mk": "Проверката паѓа ако нема објавени одговори.",
-    "en": "The check fails if no answers are published."
+    "mk": "Проверката паѓа ако нема објавени одговори. Најдовме само еден, од 16 март 2023 година, како скениран документ; понови не најдовме.",
+    "en": "The check fails if no answers are published. We found only one, dated 16 March 2023, as a scan; we found none newer."
    },
    "unsure": {
-    "mk": "Листата на информации набројува „барање и одговор“ меѓу видовите информации по сектори; приложените датотеки не се отворени.",
-    "en": "The list of information names “request and answer” among the kinds of information of one department; the attached files were not opened."
+    "mk": "Пребарувањето на сајтот не е користено: правилата на сајтот за машини не го дозволуваат.",
+    "en": "The site’s own search was not used: the site’s rules for machines do not allow it."
    }
   },
   "48": {

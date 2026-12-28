@@ -124,18 +124,6 @@
         "en": "Five pages were tested with pictures blocked and outside hosts blocked; the other pages in the menu were not tested."
       }
     },
-    "11": {
-      "check": "BAS-05",
-      "outcome": "fail",
-      "misses": {
-        "mk": "Проверката паѓа ако јавна страница е празна. „Карта“ и „Структура“ имаат само наслов.",
-        "en": "The check fails if a public page is empty. “Map” and “Structure” have only a title."
-      },
-      "unsure": {
-        "mk": "Прочитани се и преку интерфејсот на сајтот и како страници; можеби содржината се вчитува со скрипта што не работи при читање.",
-        "en": "Read both through the site’s data interface and as pages; the content may be loaded by a script that does not run when reading."
-      }
-    },
     "12": {
       "check": "PRV-03",
       "outcome": "fail",

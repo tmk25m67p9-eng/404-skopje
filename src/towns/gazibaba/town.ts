@@ -116,10 +116,10 @@ const town: Town = {
   "today": {
     "izvestaj": [
       {
-        "big": "4.738 / 4.794",
+        "big": "4.763 / 4.819",
         "label": {
-          "mk": "слики во библиотеката на сајтот немаат опис (alt текст), меѓу прочитаните 7.216 од 7.966 датотеки.",
-          "en": "images in the site’s media library have no description (alt text), among the 7,216 of 7,966 files read."
+          "mk": "слики во библиотеката на сајтот немаат опис (alt текст), меѓу прочитаните 7.242 од 7.995 датотеки.",
+          "en": "images in the site’s media library have no description (alt text), among the 7,242 of 7,995 files read."
         },
         "source": {
           "mk": "Преглед на gazibaba.gov.mk, 18.12.2026",

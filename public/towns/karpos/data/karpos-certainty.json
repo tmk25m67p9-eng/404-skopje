@@ -2,10 +2,10 @@
  {
   "kind": "finding",
   "n": 1,
-  "claim": "Of the 19 official gazettes of 2026 (1,681 pages), three can be searched from start to end (nos. 11, 14 and 15). About 1,410 pages cannot be searched in Macedon",
+  "claim": "Of the 19 official gazettes of 2026 (1,681 pages), three can be searched from start to end (nos. 11, 14 and 15). About 1,450 pages cannot be searched in Macedon",
   "certainty": 85,
   "how_checked": "documents downloaded and read, 29 Nov 2026; the new no. 12 on 24 Dec 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: gazette no. 12 was published again (15 Dec 2026): 139 of its 143 pages can be searched, instead of 86 of 156. The other 18 files are the same."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: all 1,681 pages were counted. 233 have searchable text, the first pages of all 19 issues included."
  },
  {
   "kind": "finding",
@@ -13,7 +13,7 @@
   "claim": "The 2026 budget (30 pages) is stored as Latin codes: its pages read “BILANS NA PRIHODI” and “DANO^NI PRIHODI”. Searching it for the Macedonian words for revenue",
   "certainty": 92,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The file is the same, by size and date, as the one read on 29 Nov 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The budget (30 pages) is stored as Latin codes and none of the Macedonian words for revenue, expenditure or budget is found."
  },
  {
   "kind": "finding",
@@ -21,7 +21,7 @@
   "claim": "The annual report on carrying out the budget and the annual account for 2025 (25 pages, 7.2 MB) cannot be searched: no page has any text apart from its header, ",
   "certainty": 92,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The file is the same, by size and date, as the one read on 29 Nov 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The report (25 pages) has no text apart from the header."
  },
  {
   "kind": "finding",
@@ -29,7 +29,7 @@
   "claim": "The municipality’s Statute (29 pages) has no text that can be searched, and the Council’s Rules of Procedure (33 pages) carry text with the wrong letters. Neith",
   "certainty": 90,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The files are the same, by size and date, as those read on 29 Nov 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -37,7 +37,7 @@
   "claim": "The list of public information offered on the site is the one adopted in January 2019 (the file is dated 13 Oct 2026). It is a scan and its text has the wrong l",
   "certainty": 82,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The file is the same, by size and date, as the one read on 29 Nov 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The list is a scan adopted in January 2019; the file is dated 13 Oct 2026."
  },
  {
   "kind": "finding",
@@ -45,7 +45,7 @@
   "claim": "The 2025 annual report on requests for information is a single picture (JPG), and the 2024 one is a page with no searchable text. According to the 2025 report, ",
   "certainty": 88,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The files are the same, by size and date, as those read on 29 Nov 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -53,7 +53,7 @@
   "claim": "The Budget page offers the 2026 budget and revisions, Excel tables, and annual reports with the annual account for 2023, 2024 and 2025.",
   "certainty": 92,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The page offers the same documents."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The Budget page offers the same documents."
  },
  {
   "kind": "finding",
@@ -61,7 +61,7 @@
   "claim": "The procurement portal shows 631 contracts of the municipality from 9 Mar 2023 to 7 Dec 2026, about 1,508 million denars in total as the portal shows them. The ",
   "certainty": 88,
   "how_checked": "e-nabavki.gov.mk, 24 Dec 2026",
-  "double_check": "2026-12-24: changed. Checked on 24 Dec 2026: the portal shows 631 contracts, up from 620."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -69,7 +69,7 @@
   "claim": "The pages that collect the council session documents stop at the 18th session (28 Sep and 1 Oct 2026): agendas, session summaries and links to recordings. The 1",
   "certainty": 90,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: the documents of the 19th and 20th sessions are now on their pages. Agendas are published up to the 22nd session (21 Dec 2026), summaries up to the 20th (6 Nov 2026) and links to recordings up to the 21st (10 Dec 2026)."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): fixed."
  },
  {
   "kind": "finding",
@@ -77,7 +77,7 @@
   "claim": "The list of minutes has none for the 14th session (11 Jun 2026), while those for the 13th and 15th are there.",
   "certainty": 85,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The list has the minutes of the 13th, 15th, 16th, 17th and 18th sessions."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -85,7 +85,7 @@
   "claim": "The Council page says the Council has 23 members. The minutes of the 17th session (27 Aug 2026) count 27 members, and the councillors’ page lists 27 official ad",
   "certainty": 90,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The page says 23 members, the minutes of the 17th session count 27, and the councillors' page lists 27 official addresses."
  },
  {
   "kind": "finding",
@@ -93,7 +93,7 @@
   "claim": "The minutes of the 17th (34 pages) and 18th (74 pages) sessions can be searched on every page. There is also a page of links to recordings of the sessions.",
   "certainty": 92,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The files are the same, by size and date, as those read on 29 Nov 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -101,7 +101,7 @@
   "claim": "The councillors’ page lists an official address on the karpos.gov.mk domain for all 27, with no private mailboxes.",
   "certainty": 90,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -109,7 +109,7 @@
   "claim": "On the Contact page, the message form is replaced by its code: [caldera_form id=…]. The telephone numbers, address and e-mail are on the page.",
   "certainty": 95,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: the form’s code is gone from the Contact page. The telephone numbers, address and e-mail are there."
+  "double_check": "2026-12-28: fixed. Checked on 28 Dec 2026: the form's code is gone from the Contact page."
  },
  {
   "kind": "finding",
@@ -117,7 +117,7 @@
   "claim": "Three banners on the home page do not reach a page: shareworkspaceskopje.mk does not exist; the environment-plan survey ends at “the file does not exist”; and o",
   "certainty": 90,
   "how_checked": "link and address check (DNS and browser), 24 Dec 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: the banners on waste and on the inspectorate now open pages. The other three still do not reach a page."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: shareworkspaceskopje.mk does not exist and the environment-plan survey ends at a missing page. The certificate warning on the third banner cannot be checked from here. Earlier (24 Dec 2026): partly fixed."
  },
  {
   "kind": "finding",
@@ -125,7 +125,7 @@
   "claim": "The “My card” banner on the home page and the link on the Services page lead to mojkarpos.mk. The name is registered but leads to no website: it has no address ",
   "certainty": 88,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. There is no address record for mojkarpos.mk."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the banner and the link lead to mojkarpos.mk, which has no address record. Whether the name is registered was not checked. Earlier (24 Dec 2026): still the case."
  },
  {
   "kind": "finding",
@@ -133,7 +133,7 @@
   "claim": "The map portal (GIS) and “Places of interest”, which home page banners lead to, did not answer in several tries early on Sunday 29 Nov 2026, by program and by h",
   "certainty": 82,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The portal did not answer, by script or in a browser (at night)."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. Both portal addresses refuse the connection."
  },
  {
   "kind": "finding",
@@ -141,7 +141,7 @@
   "claim": "On the Services page, the “Report a problem” link (pp.e-uslugi.mk) did not answer, by program or by hand in a browser, and the address behind “Prijavi.mk” (mk.p",
   "certainty": 80,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. Neither address answered (at night)."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. mk.prijavi.mk does not resolve and the server at pp.e-uslugi.mk answers with error 503."
  },
  {
   "kind": "finding",
@@ -149,7 +149,7 @@
   "claim": "The “Archive” link at the top of every page leads to arhiva.karpos.gov.mk. Over https its certificate expired on 9 Nov 2026 and the browser stops with a warning",
   "certainty": 93,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the archive answers with error 503, and the link on the site now goes over http. The certificate cannot be checked from here. Earlier (24 Dec 2026): still the case."
  },
  {
   "kind": "finding",
@@ -157,7 +157,7 @@
   "claim": "The newest entry on the “Notice board”, linked from the Services page, is dated 30 Jan 2025. Newer public calls are on another page, “Public calls 2026”.",
   "certainty": 88,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: the notice board has been redone: it has a search and an archive, and its newest entry is from 14 Dec 2026."
+  "double_check": "2026-12-28: fixed. Checked on 28 Dec 2026: the notice board has a search and an archive, and its newest entry is from 25 Dec 2026."
  },
  {
   "kind": "finding",
@@ -165,7 +165,7 @@
   "claim": "Five pages show only a title or nothing: the school sports leagues for 2026/27 and 2025/26 (linked from the menu), “Manuals”, “Materials for councillors” and “M",
   "certainty": 92,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The five pages have only a title."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -173,7 +173,7 @@
   "claim": "Left-over pages are public: one with “Lorem ipsum” template text and a video code, a page “caldera” with only a form’s code, and an old copy of the home page th",
   "certainty": 92,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: the pages still answer “404”."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the “Lorem ipsum” page and the page “caldera” answer “404”. The old copy of the home page was not opened, as its address is not recorded. Earlier (24 Dec 2026): fixed."
  },
  {
   "kind": "finding",
@@ -181,7 +181,7 @@
   "claim": "One link on the home page to the same site ends at “Page not found” (?page_id=56303).",
   "certainty": 90,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The link is on the home page and ends in “404”."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The link is on the home page and ends in “404”."
  },
  {
   "kind": "finding",
@@ -189,7 +189,7 @@
   "claim": "On the page about public information, the e-mail address of one of the three information officers is set up as a web address (“http://…”), so clicking it does n",
   "certainty": 90,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The e-mail of one of the three officers is set up as a web address (http)."
  },
  {
   "kind": "finding",
@@ -197,7 +197,7 @@
   "claim": "The organisation chart page shows a picture of the chart, uploaded in December 2020, and a download whose name points to 2016 (Organogram-2016-2.pdf).",
   "certainty": 72,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -205,7 +205,7 @@
   "claim": "On the home page 7 of 104 images have no description, down from 76 on 22 Dec 2026. The banners now have descriptions. Three picture links still have none (“SL-0",
   "certainty": 85,
   "how_checked": "the home page pictures, checked in a browser on 24 Dec 2026; the media library, read automatically through the public API on 29 Nov 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: the banners on the home page now have descriptions: 7 of 104 images have none, down from 76. The gallery pictures and the media library still have no real descriptions."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: on the home page 7 of 104 images have no description, the three picture links still have none, and 16 gallery pictures have names that say nothing. The media library numbers were not read again. Earlier (24 Dec 2026): partly fixed."
  },
  {
   "kind": "finding",
@@ -213,7 +213,7 @@
   "claim": "None of the five pages tested on the municipality’s site passes all the automatic accessibility rules (axe-core): each fails 2 or 3, down from between 6 and 8 o",
   "certainty": 85,
   "how_checked": "automatic check in a browser (axe-core), 24 Dec 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: the links with no name, the weak contrast and the missing main heading are fixed on the five tested pages. Each still fails 2 or 3 rules, and on “Симболи” a picture button has no description."
+  "double_check": "2026-12-28: partly. Checked on 28 Dec 2026: each of six tested pages fails 2 or 3 rules, and on “Симболи” a picture button has no description."
  },
  {
   "kind": "finding",
@@ -221,7 +221,7 @@
   "claim": "Parts of the Macedonian site are in English: the sign-up form at the foot asks for “Name” and “Email”, and the page for a missing address says “Oops! That page ",
   "certainty": 95,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: the labels are still in Macedonian."
+  "double_check": "2026-12-28: fixed. Checked on 28 Dec 2026: the sign-up form and the page for a missing address are in Macedonian."
  },
  {
   "kind": "finding",
@@ -229,7 +229,7 @@
   "claim": "Before the visitor chooses, the home page loads fonts from Google (fonts.googleapis.com and fonts.gstatic.com), so the browser contacts an outside network. Cook",
   "certainty": 90,
   "how_checked": "checked in a browser, 24 Dec 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: no cookies are set before the choice any more, YouTube and the advertising network are no longer contacted, and the notice offers “necessary only”. Google fonts still load at once."
+  "double_check": "2026-12-28: partly. Checked on 28 Dec 2026: no cookies are set before the choice, the notice offers “necessary only”, and Google fonts still load at once."
  },
  {
   "kind": "finding",
@@ -237,7 +237,7 @@
   "claim": "The “Privacy policy” is one sentence: data will not be misused, published or shared. It does not say why data is collected and on what basis, how long it is kep",
   "certainty": 92,
   "how_checked": "checked in a browser, 24 Dec 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: a separate cookie policy is published, with the outside services and how long cookies last. The “Privacy policy” itself is still one sentence."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): partly fixed."
  },
  {
   "kind": "finding",
@@ -245,7 +245,7 @@
   "claim": "karpos.gov.mk now sends the protective header Strict-Transport-Security, but not Content-Security-Policy. The register of polluters sends neither. The domain’s ",
   "certainty": 90,
   "how_checked": "header and DNS record check, 24 Dec 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: karpos.gov.mk now sends the Strict-Transport-Security header. The other header is missing, and the register of polluters sends neither."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: karpos.gov.mk sends Strict-Transport-Security but not Content-Security-Policy, and the register of polluters sends neither. The DMARC rule cannot be checked from here. Earlier (24 Dec 2026): partly fixed."
  },
  {
   "kind": "finding",
@@ -253,7 +253,7 @@
   "claim": "The register of polluters announces that it runs on PHP 7.4.33. That version has had no security fixes since November 2022.",
   "certainty": 85,
   "how_checked": "header and DNS record check, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -261,7 +261,7 @@
   "claim": "In the 2026 Openness Index of the Metamorphosis Foundation and the Rural Coalition, Karpoš scores 64%. The average of the 81 local governments is 39%. The index",
   "certainty": 92,
   "how_checked": "Metamorphosis Foundation, checked 29 Nov 2026, published 25 Sep 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The page of the index opens; its figures were not read again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The article gives 64% for Karpoš and an average of 39% for 81 municipalities."
  },
  {
   "kind": "finding",
@@ -269,7 +269,7 @@
   "claim": "The news post of 6 Nov 2026 on the third budget revision says the total goes down somewhat, because funds allocated by the Government are 67,315 denars lower. T",
   "certainty": 90,
   "how_checked": "the municipality’s news post and Official Gazette 19/2026, read 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The post has not been changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The post and Official Gazette 19/2026 give the same amounts: from 2,213,425,333 to 2,213,758,018 denars."
  },
  {
   "kind": "finding",
@@ -277,7 +277,7 @@
   "claim": "The quarterly budget report for 1 Jan to 30 Sep 2026, which the Council adopted on 22 Oct 2026, is printed in Official Gazette 18/2026 (26 Oct), with its text s",
   "certainty": 88,
   "how_checked": "the page, and each file’s name, size and date, checked 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The latest on the page is the report to 30 June 2026. The report to 30 Sep 2026 is in Official Gazette 18/2026."
  },
  {
   "kind": "finding",
@@ -285,7 +285,7 @@
   "claim": "The news post of 22 Oct 2026 on the third quarter gives 1,377,715,599 denars as planned income and 548,496,348 denars as the amount received “for the second qua",
   "certainty": 90,
   "how_checked": "the municipality’s news post and Official Gazette 18/2026, read 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The post has not been changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The amounts in the post are the main budget's income from 1 Jan to 30 Sep 2026 in Official Gazette 18/2026."
  },
  {
   "kind": "finding",
@@ -293,7 +293,7 @@
   "claim": "In the list of quarterly reports, 2022 has only the first quarter and the nine months, 2019 only one report for the whole year, and 2016 to 2018 none. The three",
   "certainty": 90,
   "how_checked": "the page, and each file’s name, size and date, checked 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -301,7 +301,7 @@
   "claim": "The “Quarterly reports” page offers reports that open for all four periods of 2023, 2024 and 2025 and the first two of 2026.",
   "certainty": 90,
   "how_checked": "the page, and each file’s name, size and date, checked 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -309,7 +309,7 @@
   "claim": "The municipality’s pages list ten primary schools and four kindergartens as its own. After the third revision of the 2026 budget, 573,421,000 denars are planned",
   "certainty": 90,
   "how_checked": "the municipality’s and the City of Skopje’s pages and the budget’s Excel tables, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: the pages list the same schools and kindergartens. The budget amounts were not read again."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the budget amounts are confirmed, and the pages list ten schools and four kindergartens. The City's page on public companies was not opened. Earlier (24 Dec 2026): still the case, amounts not read again."
  },
  {
   "kind": "finding",
@@ -317,7 +317,7 @@
   "claim": "The municipality’s page about the “Prolet” kindergarten points to www.gradinkaprolet.mk. That address does not exist (it does not resolve), so no website of the",
   "certainty": 92,
   "how_checked": "link and address check (DNS and browser), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. www.gradinkaprolet.mk does not exist."
  },
  {
   "kind": "finding",
@@ -325,7 +325,7 @@
   "claim": "One page of the municipality lists links to 69 recordings of Council sessions on YouTube, from April 2023 to the session of 10 Dec 2026.",
   "certainty": 90,
   "how_checked": "checked in a browser, 24 Dec 2026",
-  "double_check": "2026-12-24: changed. Checked on 24 Dec 2026: the list has grown from 65 to 69 recordings."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -333,7 +333,7 @@
   "claim": "The Law on Primary Education (Art. 130) asks for schools’ self-evaluation results to be on the municipality’s website too. None was found on the municipality’s ",
   "certainty": 80,
   "how_checked": "the school websites, checked in a browser (up to 45 pages of each), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. Searched by page and file name through the site’s public search."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -341,7 +341,7 @@
   "claim": "On the protected reporting page of the “Vojdan Černodrinski” primary school, a template stands where the appointed person should be: “Name Surname”, telephone 0",
   "certainty": 95,
   "how_checked": "the school websites, checked in a browser (up to 45 pages of each), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The page shows “Name Surname”, 070 000 000 and primer@gmail.com."
  },
  {
   "kind": "finding",
@@ -349,7 +349,7 @@
   "claim": "Of the ten primary schools, a contact for the person for protected internal reporting was found on one only (“Vera Ciriviri Trena”). It was not found on the oth",
   "certainty": 85,
   "how_checked": "the school websites, checked in a browser (up to 45 pages of each), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. A contact was found at only one of the ten schools."
  },
  {
   "kind": "finding",
@@ -357,7 +357,7 @@
   "claim": "On the websites of seven of the ten primary schools we found no list of the public information the school holds. The other three, “Vera Ciriviri Trena”, “Vojdan",
   "certainty": 85,
   "how_checked": "the school websites, read on 29 Nov 2026 (up to 45 pages of each) and again on 24 Dec 2026",
-  "double_check": "2026-12-24: changed. Checked on 24 Dec 2026: three of the ten schools have a page with a list of information. None was found at the other seven. The text is corrected."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -365,7 +365,7 @@
   "claim": "Of the ten primary schools, an information officer with telephone and e-mail was found on three sites, a name only on one, and no officer on six.",
   "certainty": 85,
   "how_checked": "the school websites, checked in a browser (up to 45 pages of each), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. An officer with telephone and e-mail was found at three schools, a name only at one, and none at six."
  },
  {
   "kind": "finding",
@@ -373,7 +373,7 @@
   "claim": "The staff page is empty, showing only its heading, at the “Bratstvo” school (“Staff”) and at the “Avram Pisevski” school (“Teaching staff”).",
   "certainty": 92,
   "how_checked": "the school websites, read on 24 Dec 2026; the files they link to, 29 Nov 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: the “Teaching staff” page of the “Petar Pop Arsov” school now offers a file with staff details. At the other two schools the page is still empty."
+  "double_check": "2026-12-28: partly. Checked on 28 Dec 2026: the staff page is empty at the “Bratstvo” and “Avram Pisevski” schools, and “Petar Pop Arsov” offers a file."
  },
  {
   "kind": "finding",
@@ -381,7 +381,7 @@
   "claim": "An annual programme for the 2026/27 school year was found at five of the ten primary schools. The newest found is for 2025/26 at “Bratstvo”, “Vlado Tasevski”, “",
   "certainty": 82,
   "how_checked": "the school websites, checked in a browser (up to 45 pages of each), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same programmes were found."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -389,7 +389,7 @@
   "claim": "Of the ten primary schools, we found a financial plan at one only, and it is a proposal: in December 2026 the “Hristijan Todorovski Karpoš” school published its",
   "certainty": 82,
   "how_checked": "the school websites, read on 24 Dec 2026; the files they link to, 29 Nov 2026",
-  "double_check": "2026-12-24: partly. Checked on 24 Dec 2026: the “Hristijan Todorovski Karpoš” school has published a proposed spending plan for 2027. No financial plan was found at the other nine schools."
+  "double_check": "2026-12-28: partly. Checked on 28 Dec 2026: a financial plan was found only as the 2027 proposal of the “Hristijan Todorovski Karpoš” school. Final accounts for 2025 are on nine sites, and at one the newest are for 2024."
  },
  {
   "kind": "finding",
@@ -397,7 +397,7 @@
   "claim": "On the contact page of the “Avram Pisevski” school, the map says it cannot load correctly; below it is a form, with no address or e-mail.",
   "certainty": 95,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The map still does not load correctly, and below it there is only a form."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -405,7 +405,7 @@
   "claim": "A free private mailbox (Gmail or Yahoo) is given as the school’s contact, on its contact or profile page, at “Bratstvo”, “Vera Ciriviri Trena”, “Vlado Tasevski”",
   "certainty": 88,
   "how_checked": "the school websites, checked in a browser (up to 45 pages of each), 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. A private mailbox is given as contact at the same five schools."
  },
  {
   "kind": "finding",
@@ -413,7 +413,7 @@
   "claim": "The free access to information page of the “Lazo Trpovski” primary school says information can be obtained from “the kindergarten”.",
   "certainty": 95,
   "how_checked": "checked in a browser, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -421,7 +421,7 @@
   "claim": "Of the ten primary schools and four kindergartens, 47 pages on 11 websites were tested automatically: none passes all the accessibility rules (axe-core); each f",
   "certainty": 85,
   "how_checked": "automatic check of the websites in a browser (axe-core, addresses), 24 Dec 2026",
-  "double_check": "2026-12-24: changed. Checked on 24 Dec 2026: the same 47 pages were tested again and none passes. The most rules failed on one page is 14, instead of 13."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: 48 pages on 11 sites were tested and none passes; a page fails 3 to 12 rules. The pages are not the same set, so the range of 2 to 14 is not confirmed. Earlier (24 Dec 2026): changed."
  },
  {
   "kind": "finding",
@@ -429,7 +429,7 @@
   "claim": "The home pages of “Avram Pisevski”, “Bratstvo”, “Dimo Hadži Dimov”, “Jan Amos Komenski”, “Petar Pop Arsov” and “Hristijan Todorovski Karpoš” are in Macedonian b",
   "certainty": 90,
   "how_checked": "automatic check of the websites in a browser (axe-core, addresses), 24 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -437,7 +437,7 @@
   "claim": "On a phone (375 wide), the home pages of the “Raspeana Mladost” kindergarten (991) and of the “Dimo Hadži Dimov” school (1,032) are wider than the screen, so th",
   "certainty": 90,
   "how_checked": "automatic check of the websites in a browser (axe-core, addresses), 24 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. On a phone the home pages are 991 and 1,032 wide."
  },
  {
   "kind": "finding",
@@ -445,7 +445,7 @@
   "claim": "The websites of “Avram Pisevski”, “Jan Amos Komenski” and “Petar Pop Arsov” do not redirect to a secure address (https): opened over http, they stay on http.",
   "certainty": 90,
   "how_checked": "automatic check of the websites in a browser (axe-core, addresses), 24 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. Opened over http, the three sites stay on http."
  },
  {
   "kind": "finding",
@@ -453,7 +453,7 @@
   "claim": "The quarterly reports for 2023 to June 2026 can hardly be searched in Macedonian: of the 470 pages in the 14 reports, 3 can; on 422 the text is in Latin codes o",
   "certainty": 88,
   "how_checked": "documents downloaded and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. All 14 files are the same, by size, as those read on 29 Nov 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -461,7 +461,7 @@
   "claim": "The final accounts opened for the “Bratstvo” (2024 and 2025) and “Jan Amos Komenski” primary schools are scans with no text, so no amount can be searched, copie",
   "certainty": 90,
   "how_checked": "files downloaded from the school websites and read, 29 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The pages lead to the same files."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The accounts opened for “Bratstvo” (2024 and 2025) and “Jan Amos Komenski” (2025) are scans with no text."
  },
  {
   "kind": "finding",
@@ -469,7 +469,7 @@
   "claim": "Four of the 69 Council session recordings that the municipality’s page links to are private on YouTube: the 28th session (17 May 2023), the second part of the 3",
   "certainty": 95,
   "how_checked": "each recording checked on YouTube without signing in, 24 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same four recordings are private."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. Of 69 recordings, the same four are private."
  },
  {
   "kind": "finding",
@@ -477,7 +477,7 @@
   "claim": "The “Report corruption” page names two people at the municipality, one for protected reporting (internal and external) and one for integrity, with telephone and",
   "certainty": 90,
   "how_checked": "checked in a browser and through the site’s public API, 30 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: still the case. The page names two people at the municipality and no outside body."
  },
  {
   "kind": "finding",
@@ -485,15 +485,15 @@
   "claim": "The main forms page offers requests as files to download (60 links to PDF, Word and Excel files) and has no form that can be filled in or sent online. For some ",
   "certainty": 80,
   "how_checked": "checked in a browser and through the site’s public API, 30 Nov 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
   "n": 63,
-  "claim": "Of the 16 invitations to Council sessions published on the site, for the 7th to the 22nd session (January to December 2026), 13 appeared 2 to 6 days before the ",
+  "claim": "Of the 17 invitations to Council sessions published on the site, for the 7th to the 23rd session (January to December 2026), 14 appeared 2 to 6 days before the ",
   "certainty": 85,
   "how_checked": "checked in a browser, 24 Dec 2026",
-  "double_check": "2026-12-24: changed. Checked on 24 Dec 2026: there are two more invitations, for the 21st and 22nd sessions."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: there is one more invitation, for the extraordinary 23rd session (28 Dec 2026), posted three days before it. Of 17 invitations, 14 appeared 2 to 6 days before the session."
  },
  {
   "kind": "finding",
@@ -501,7 +501,7 @@
   "claim": "Tried with the keyboard alone on 19 December 2026. Menu: Tab never reaches “Профил”, “Администрација”, “Урбанизам” or “Образование” (they are not links), so the",
   "certainty": 88,
   "how_checked": "tried with the keyboard alone, by a script in a browser, 19 Dec 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: tab now reaches all the parts of the menu that were tried, and Enter opens them. The cookie notice closes from the keyboard, and the link to the gazette and the sign-up button show a frame when selected. Tried by a script, with the keyboard alone; nothing was sent."
+  "double_check": "2026-12-28: fixed. Checked on 28 Dec 2026: Tab reaches the menu parts, Enter opens them, the cookie notice closes from the keyboard, and the gazette link and sign-up button show a frame."
  },
  {
   "kind": "finding",
@@ -509,7 +509,7 @@
   "claim": "On 19 December 2026 we looked through the links on the home page and searched the site for “пристапност”, “pristapnost” and “accessibility”, and looked through ",
   "certainty": 80,
   "how_checked": "a search of the site, by a script, 19 Dec 2026",
-  "double_check": "2026-12-24: fixed. Checked on 24 Dec 2026: the municipality has published an accessibility statement, dated 20 Dec 2026. It says what on the site is not accessible, why and what alternative there is, where to report a barrier and whom to turn to if the answer does not satisfy you. Whether its description is right was not checked."
+  "double_check": "2026-12-28: fixed. Checked on 28 Dec 2026: the accessibility statement dated 20 Dec 2026 is published."
  },
  {
   "kind": "finding",
@@ -517,7 +517,7 @@
   "claim": "Contract 15345/2023 (finishing works on the administration building, concluded on 30 October 2023) was increased by an annex from 27,883,373 to 33,344,603 denar",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -525,7 +525,7 @@
   "claim": "Contract 14226/2023 (the facade at 49 Yuri Gagarin Street, concluded on 4 October 2023) was increased by an annex from 7,063,598 to 8,303,956 denars: 18% more; ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on karpos.gov.mk."
  },
  {
   "kind": "finding",
@@ -533,7 +533,7 @@
   "claim": "Contract 13873/2023 (the facade at 47 Yuri Gagarin Street, concluded on 25 September 2023) was increased by an annex from 4,569,078 to 5,464,533 denars: 20% mor",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -541,7 +541,7 @@
   "claim": "Contract 10365/2023 (the facade at 1 Bradford Street, concluded on 14 July 2023) was increased by an annex from 4,516,450 to 5,208,575 denars: 15% more, and abo",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -549,7 +549,7 @@
   "claim": "Contract 13309/2024 (Street 6 in Bardovci, concluded on 25 September 2024) was increased by an annex from 1,480,083 to 1,566,662 denars: 5.8% more; the estimate",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -557,7 +557,7 @@
   "claim": "Contract 13245/2024 (Street 2 in Bardovci, concluded on 24 September 2024) was increased by an annex from 1,125,059 to 1,279,097 denars: 14% more; the estimated",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on karpos.gov.mk."
  },
  {
   "kind": "finding",
@@ -565,7 +565,7 @@
   "claim": "Contract 01375/2025 (lifts and finishing works on the municipal building, concluded on 12 March 2025) was increased by an annex from 32,333,533 to 36,867,948 de",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -573,7 +573,7 @@
   "claim": "Contract 09249/2025 (the facade at 1 Zhelevo Street, concluded on 8 July 2025) was increased by an annex from 2,485,703 to 2,966,657 denars: 19% more, and above",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -581,7 +581,7 @@
   "claim": "Contract 10199/2024 (the facade at 70 Mile Pop Jordanov Street, concluded on 30 July 2024) was increased by an annex from 4,877,199 to 5,803,521 denars: 19% mor",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -589,7 +589,7 @@
   "claim": "Contract 10766/2025 (the facade at 2 Neveska Street, concluded on 18 July 2025) was increased by an annex from 3,478,864 to 4,173,203 denars: 20% more, and abov",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on karpos.gov.mk."
  },
  {
   "kind": "finding",
@@ -597,7 +597,7 @@
   "claim": "Contract 00564/2025 (sewers and water supply on new streets E and Z, concluded on 26 February 2025) was increased by an annex from 11,098,330 to 13,317,993 dena",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -605,7 +605,7 @@
   "claim": "Contract 15759/2025 (the sewer at 14 Skupi Street, Zlokukjani, concluded on 17 September 2025) was increased by an annex from 1,000,000 to 1,132,406 denars: 13%",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  },
  {
   "kind": "finding",
@@ -613,6 +613,6 @@
   "claim": "Contract 07426/2025 (the Majski Cvet kindergarten, concluded on 16 June 2025) was increased by an annex from 108,678,000 to 126,630,008 denars: 17% more, and ab",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and karpos.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-24: same. Checked on 24 Dec 2026: still the case. The same 38 amendment notices are on the portal, with the same amounts."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (24.12.2026): same."
  }
 ]

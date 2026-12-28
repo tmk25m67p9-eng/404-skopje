@@ -41,9 +41,9 @@ export const LIMITS: Record<number, T> = {
   29: l('Ова не значи дека извештаите не се објавени: сите четири за 2025 се на страницата. Значи дека повеќето страници се со латинични кодови.', 'This does not mean the reports are unpublished: all four for 2025 are on the page. It means most pages are stored as Latin codes.'),
   30: l('Ова не значи дека гласниците не се објавени: објавени се. Страниците се броени програмски; страница чиј запишан текст има латински зборови, а нема кирилица, се брои како латинични кодови.', 'This does not mean the gazettes are unpublished: they are. Pages were counted by program; a page whose stored text has Latin words and no Cyrillic counts as Latin codes.'),
   26: l('Формуларот не е испратен, па не знаеме што се случува со пријава. Не значи дека пријавите се игнорираат.', 'The form was not sent, so we do not know what happens to a report. It does not mean reports are ignored.'),
-  39: l("Ова не значи дека општината нема вакви податоци; значи дека не ги најдовме објавени во облик што може да се обработува.", "This does not mean the municipality has no such data; it means we did not find it published in a form that can be processed."),
+  39: l("Ова не значи дека општината нема понови податоци; значи дека не ги најдовме објавени во облик што може да се обработува.", "This does not mean the municipality has no newer data; it means we did not find it published in a form that can be processed."),
   40: l("Ова не значи дека записници не се водат; значи дека не ги најдовме на сајтот. Одлуките се печатат во службениот гласник.", "This does not mean no minutes are kept; it means we did not find them on the site. The decisions are printed in the official gazette."),
-  41: l("Ова не значи дека советниците не може да се најдат; значи дека на сајтот нема службена адреса за секого.", "This does not mean councillors cannot be reached; it means the site has no official address for each of them."),
+  41: l("Ова не значи дека адреси нема: тие се на насловната. Не знаеме од кога се таму. Ниту една порака не е испратена.", "This does not mean there are no addresses: they are on the home page. We do not know since when. No message was sent."),
   42: l("Ова не значи дека училиштето нема овластено лице; значи дека контактот не го најдовме на прочитаните страници.", "This does not mean a school has no authorised person; it means we did not find the contact on the pages read."),
 }
 
@@ -62,9 +62,9 @@ export const FIXES: Record<number, T> = {
   28: l('Завршната сметка да се објави од оригиналниот документ, со кирилица во Уникод фонт.', 'Publish the final account from the original document, in Cyrillic with Unicode fonts.'),
   30: l('Табелите во гласниците да се објавуваат со кирилица во Уникод фонт.', 'Publish the tables in the gazettes in Cyrillic with Unicode fonts.'),
   25: l('Број 112 и дел за предупредувања да се ставаат на насловната.', 'Put 112 and a section for warnings on the home page.'),
-  39: l("Буџетот, договорите и дозволите да се објават како табели (на пример Excel или CSV).", "Publish the budget, contracts and permits as tables (for example Excel or CSV)."),
+  39: l("Буџетот за секоја година, договорите и дозволите да се објават како табели (на пример Excel или CSV).", "Publish every year's budget, the contracts and permits as tables (for example Excel or CSV)."),
   40: l("Записникот од секоја седница да се објави откако ќе се усвои.", "Publish the minutes of every session once they are adopted."),
-  41: l("Секој советник да добие службена е-пошта и таа да се објави покрај името.", "Give every councillor an official e-mail address and publish it beside the name."),
+  41: l("Адресата на секој советник да стои и покрај името на страницата за Советот, а адресите да се најдат и на „Контакти на вработени“.", "Put each councillor’s address beside the name on the Council page, and list the addresses on the staff contacts page too."),
   42: l("Секое училиште да го објави контактот на лицето за заштитено пријавување.", "Every school should publish the contact of the person for protected reporting."),
 }
 

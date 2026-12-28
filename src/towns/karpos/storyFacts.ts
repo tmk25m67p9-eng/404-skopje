@@ -43,8 +43,8 @@ export const STORY_FACTS: Record<string, StoryFacts> = {
     headline: { mk: 'Тешко е да се следи што расправа Советот', en: 'It is hard to follow what the Council discusses' },
     gist: { mk: 'Повеќето покани се објавени помалку од 7 дена пред седницата, а дел од записите недостасуваат.', en: 'Most invitations appear less than 7 days before the session, and some records are missing.' },
     why: {
-      mk: 'Од 16 објавени покани за седници, 13 се појавиле 2 до 6 дена пред седницата. Нема записник од 14. седница, а 4 од 69 снимки се приватни. Меѓу вестите не е пронајдена најава за јавна расправа во 2026.',
-      en: 'Of 16 published invitations to sessions, 13 appeared 2 to 6 days before the session. There are no minutes for the 14th, and 4 of 69 recordings are private. No 2026 announcement of a public hearing was found among the news.',
+      mk: 'Од 17 објавени покани за седници, 14 се појавиле 2 до 6 дена пред седницата. Нема записник од 14. седница, а 4 од 69 снимки се приватни. Меѓу вестите не е пронајдена најава за јавна расправа во 2026.',
+      en: 'Of 17 published invitations to sessions, 14 appeared 2 to 6 days before the session. There are no minutes for the 14th, and 4 of 69 recordings are private. No 2026 announcement of a public hearing was found among the news.',
     },
     lever: {
       text: {

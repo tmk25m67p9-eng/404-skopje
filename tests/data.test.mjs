@@ -168,11 +168,11 @@ test('the .gitignore a new copy gets is this one', () => {
 // The first card of the home page must not fall with the first municipality that fixes its budget (scripts/home-examples.mjs)
 test('when what the first card of the home page shows is fixed, the next backup takes its place', () => {
   const keys = ['a/1', 'b/2', 'c/3'], state = (told) => (k) => told[k] ?? 'not'
-  assert.deepEqual(standing('budget', keys, state({})), keys)
-  assert.equal(standing('budget', keys, state({ [keys[0]]: 'fixed' }))[0], keys[1])
-  assert.equal(standing('budget', keys, state({ [keys[0]]: 'changed', [keys[1]]: 'fixed' }))[0], keys[2], 'a changed one steps aside too')
-  assert.deepEqual(standing('news', ['a/1'], state({ 'a/1': 'changed' })), ['a/1'], 'other examples leave only when fixed')
-  assert.deepEqual(standing('news', ['a/1'], () => undefined), [], 'a finding that does not exist is never shown')
+  assert.deepEqual(standing(keys, state({})), keys)
+  assert.equal(standing(keys, state({ [keys[0]]: 'fixed' }))[0], keys[1])
+  assert.equal(standing(keys, state({ [keys[0]]: 'partly', [keys[1]]: 'fixed' }))[0], keys[2], 'a partly fixed one steps aside too')
+  assert.deepEqual(standing(['a/1'], state({ 'a/1': 'changed' })), ['a/1'], 'a change that fixes nothing keeps the card')
+  assert.deepEqual(standing(['a/1'], () => undefined), [], 'a finding that does not exist is never shown')
 })
 
 test('every budget on the first card of the home page, and every backup, has its own line that gives no results', { skip: TOP.some((k) => !SLUGS.includes(k.split('/')[0])) }, () => {

@@ -140,8 +140,8 @@
    "check": "ACC-02",
    "outcome": "fail",
    "misses": {
-    "mk": "Проверката паѓа ако линкувана слика нема име или слика што носи информација нема опис. На насловната 10 од 12 линкувани слики немаат опис.",
-    "en": "The check fails if a linked picture has no name, or a picture that carries information has no description. On the home page 10 of 12 linked pictures have none."
+    "mk": "Проверката паѓа ако линкувана слика нема име или слика што носи информација нема опис. На насловната 13 од 15 линкувани слики немаат опис.",
+    "en": "The check fails if a linked picture has no name, or a picture that carries information has no description. On the home page 13 of 15 linked pictures have none."
    },
    "unsure": {
     "mk": "Прашање на проценка; втор независен одговор (18.12.2026): паѓа. Не е гледано кои слики се само украс.",
@@ -192,8 +192,8 @@
     "en": "The check fails if over 10 words mix Latin and Cyrillic. 22 were found."
    },
    "unsure": {
-    "mk": "Зборовите се броени програмски во текстот на страниците; не секој збор е гледан.",
-    "en": "The words were counted by program in the page text; not every word was looked at."
+    "mk": "Зборовите се броени програмски во страниците и во 600-те најнови објави; не секој збор е гледан.",
+    "en": "The words were counted by program in the pages and the newest 600 posts; not every word was looked at."
    }
   },
   "17": {
@@ -462,7 +462,7 @@
   },
   "39": {
    "check": "OPD-01",
-   "outcome": "fail",
+   "outcome": "partly",
    "misses": {
     "mk": "Проверката паѓа ако нема податоци што може да ги чита програма.",
     "en": "The check fails if there is no machine-readable data."
@@ -486,14 +486,14 @@
   },
   "41": {
    "check": "ACT-01",
-   "outcome": "fail",
+   "outcome": "partly",
    "misses": {
     "mk": "Проверката паѓа ако некој советник нема адреса или има само приватно сандаче.",
     "en": "The check fails if any councillor has no address or only a private mailbox."
    },
    "unsure": {
-    "mk": "Прочитани се страниците за Советот и насловната. Датотеките не се отворени.",
-    "en": "The council pages and the home page were read. The files were not opened."
+    "mk": "Прочитани се насловната и страниците за Советот и „Контакти на вработени“. Датотеките не се отворени.",
+    "en": "The home page, the council pages and the staff contacts page were read. The files were not opened."
    }
   },
   "42": {

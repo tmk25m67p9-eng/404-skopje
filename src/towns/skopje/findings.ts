@@ -136,17 +136,17 @@ export const FINDINGS: Findings = {
           mk: "На националниот портал data.gov.mk Градот има 14 збирки податоци. Според насловите, буџетот, имотот и планот за јавни набавки се за 2021 година. На сајтот на Градот страница со отворени податоци не најдовме. Проверено на 22.12.2026.",
           en: "On the national portal data.gov.mk the City has 14 datasets. By their titles, the budget, the property and the procurement plan are for 2021. No open-data page was found on the City’s own site. Checked on 22 December 2026." } },
         // 21
-        { id: 21, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://skopje.gov.mk/mk/objavi/", what: {
-          mk: "Годишните извештаи за слободен пристап до информации се објавени, и за 2025. Но на прочитаните страници не најдовме кој е службеното лице за информации, со телефон и е-пошта, ни список на информации. Проверено на 22.12.2026.",
-          en: "The yearly reports on access to information are published, including the one for 2025. But on the pages read we did not find who the information officer is, with telephone and e-mail, or a list of the information held. Checked on 22 December 2026." } },
+        { id: 21, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 28.12.2026", en: "checked on the page, 28 Dec 2026" }, href: "https://skopje.gov.mk/mk/objavi/", what: {
+          mk: "Годишните извештаи за слободен пристап до информации се објавени, и за 2025. Службеното лице за информации е наведено со име и е-пошта на страницата „Контакт“, под „Корисни контакти“, што се отвора со клик; полето за телефон е празно. Список на информации на прегледаните страници не најдовме. Проверено на 28.12.2026.",
+          en: "The yearly reports on access to information are published, including the one for 2025. The information officer is named with an e-mail on the “Contact” page, under “Useful contacts” (“Корисни контакти”), which opens with a click; the telephone field is empty. We found no list of the information held on the pages read. Checked on 28 December 2026." } },
         // 22
         { id: 22, station: "izvestaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://skopje.gov.mk/mk/", what: {
           mk: "„Внатрешна контрола“ е формулар што бара име, телефон и број на документ. Не наведува тело надвор од Градот каде може да се пријави. Проверено на 22.12.2026.",
           en: "“Internal control” is a form that asks for a name, telephone and document number. It names no body outside the City where a report can be made. Checked on 22 December 2026." } },
         // 23
         { id: 23, station: "izvestaj", kind: "gap", source: { mk: "проверено на сајтовите на училиштата, 22.12.2026", en: "checked on the schools’ websites, 22 Dec 2026" }, href: "https://skopje.gov.mk/mk/", what: {
-          mk: "На 16 од 22 средни училишта на Градот не најдовме контакт за заштитено пријавување на прочитаните страници. Две го имаат, едно делумно, а три не можеа да се прочитаат. Поединечно е во табелата за училиштата.",
-          en: "At 16 of the City’s 22 secondary schools no contact for protected reporting was found on the pages read. Two have it, one in part, and three could not be read. Each one is in the schools table." } },
+          mk: "На 18 од 22 средни училишта на Градот не најдовме контакт за заштитено пријавување на прочитаните страници. Две го имаат, едно делумно, а едно не можеше да се прочита. Поединечно е во табелата за училиштата.",
+          en: "At 18 of the City’s 22 secondary schools no contact for protected reporting was found on the pages read. Two have it, one in part, and one could not be read. Each one is in the schools table." } },
       ],
     },
   ],  walk: [], leftOut: [], ideas: [],

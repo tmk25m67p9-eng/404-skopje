@@ -128,8 +128,8 @@ export const FINDINGS: Findings = { ...{
      },
      "href": "https://cair.gov.mk/ova_doc/buxheti-i-komunes-cair-per-vitin-2025/?lang=mk",
      "what": {
-      "mk": "Повеќе објави меѓу финансиските документи немаат датотека, иако датотеката е во библиотеката на сајтот. Такви се буџетите за 2022 и 2024 година и завршната сметка за 2021 година, на двата јазика, и македонските објави за буџетите за 2025 и 2026 година; објавите на албански за 2025 и 2026 година ја нудат датотеката. Ни објавата „Годишен план“ нема датотека.",
-      "en": "Several entries among the financial documents offer no file, although the file is in the site’s media library. These are the budgets for 2022 and 2024 and the final account for 2021, in both languages, and the Macedonian entries for the 2025 and 2026 budgets; the Albanian entries for 2025 and 2026 do offer the file. The entry “Annual plan” has no file either."
+      "mk": "Повеќе објави меѓу финансиските документи немаат датотека, иако датотеката е во библиотеката на сајтот. Такви се буџетите за 2022 и 2024 година и завршната сметка за 2021 година, на двата јазика, и македонските објави за буџетите за 2025 и 2026 година; објавите на албански за 2025 и 2026 година ја нудат датотеката. Ни објавата „Годишен план“, во делот за образование, нема датотека.",
+      "en": "Several entries among the financial documents offer no file, although the file is in the site’s media library. These are the budgets for 2022 and 2024 and the final account for 2021, in both languages, and the Macedonian entries for the 2025 and 2026 budgets; the Albanian entries for 2025 and 2026 do offer the file. Nor does the entry “Annual plan”, filed under Education."
      }
     },
     {
@@ -230,7 +230,7 @@ export const FINDINGS: Findings = { ...{
      },
      "href": "https://cair.gov.mk/konsultim-publik-per-planin-e-zhvillimit-lokal-2025-2029/",
      "what": {
-      "mk": "Јавната консултација за Планот за локален развој 2025–2029 е објавена на сајтот на 24 ноември 2025 година, а се одржала следниот ден, вторник, во 12:00 часот. Објавата повикува граѓани да дадат мислења за нацртот, но не води до самиот нацрт.",
+      "mk": "Јавната консултација за Планот за локален развој 2025–2029 е објавена на сајтот на 24 ноември 2025 година, а е закажана за следниот ден, вторник, во 12:00 часот. Објавата повикува граѓани да дадат мислења за нацртот, но не води до самиот нацрт.",
       "en": "The public consultation on the Local Development Plan 2025–2029 was announced on the site on 24 November 2025 and set for the next day, a Tuesday, at 12:00. The post invites residents to comment on the draft, but does not link to the draft."
      }
     }
@@ -369,8 +369,8 @@ export const FINDINGS: Findings = { ...{
      },
      "href": "https://cair.gov.mk/kontakt/?lang=mk",
      "what": {
-      "mk": "На македонската верзија, насловите и ознаките на контактната страница се на албански, страницата за грешка 404 е на англиски, а во подножјето на секоја страница стои „BUDGET OF 2018“ од шаблонот, што води до насловната.",
-      "en": "On the Macedonian version, the headings and labels of the contact page are in Albanian, the 404 error page is in English, and the footer of every page shows a leftover “BUDGET OF 2018” that leads to the home page."
+      "mk": "На македонската верзија, насловите и ознаките на контактната страница се на албански, страницата за грешка 404 е на англиски, а во подножјето на секоја страница стои „BUDGET OF 2018“ од шаблонот. На контактната страница не води никаде.",
+      "en": "On the Macedonian version, the headings and labels of the contact page are in Albanian, the 404 error page is in English, and the footer of every page shows a leftover “BUDGET OF 2018”. On the contact page it leads nowhere."
      }
     },
     {
@@ -425,8 +425,8 @@ export const FINDINGS: Findings = { ...{
      },
      "href": "https://cair.gov.mk/?lang=mk",
      "what": {
-      "mk": "Насловната страница, пред каков било избор на посетителот, повикува мерење на посети од Cloudflare (static.cloudflareinsights.com) и фонтови од Google.",
-      "en": "Before the visitor chooses anything, the home page calls Cloudflare’s visitor measurement (static.cloudflareinsights.com) and fonts from Google."
+      "mk": "Насловната страница, пред каков било избор на посетителот, повикува фонтови од Google. Мерењето на посети од Cloudflare, видено порано, на 28.12.2026 не беше забележано.",
+      "en": "Before the visitor chooses anything, the home page calls fonts from Google. The Cloudflare visitor measurement seen earlier was not observed on 28 December 2026."
      }
     },
     {
@@ -453,8 +453,8 @@ export const FINDINGS: Findings = { ...{
      },
      "href": "https://cair.gov.mk/aipage/",
      "what": {
-      "mk": "На сајтот останала јавна пробна страница („AIPage“) со наслови „Template 1“ до „Template 4“ и англиски текст од шаблонот. Меѓу вестите има и пробна објава од 2018 година на англиски, за селски куќи низ светот.",
-      "en": "A public test page (“AIPage”) is still on the site, with headings “Template 1” to “Template 4” and English text from the template. The news also has a demonstration post of 2018 in English, about country houses around the world."
+      "mk": "На сајтот останала јавна пробна страница („AIPage“) со наслови „Template 1“ до „Template 5“ и англиски текст од шаблонот. Меѓу вестите има и пробна објава од 2018 година на англиски, за селски куќи низ светот.",
+      "en": "A public test page (“AIPage”) is still on the site, with headings “Template 1” to “Template 5” and English text from the template. The news also has a demonstration post of 2018 in English, about country houses around the world."
      }
     }
    ]

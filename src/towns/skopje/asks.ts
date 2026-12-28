@@ -14,7 +14,7 @@ export const ASKS: Record<number, T> = {
   7: a('(1) каде жител што чита на македонски може да пријави проблем на улица или во јавен простор; (2) колку пријави се примени оваа година и колку се решени.', '(1) where a resident reading in Macedonian can report a street or public-space problem; (2) how many reports were received this year and how many were resolved.'),
   9: a('(1) каде е објавена информацијата за Младинската картичка; (2) кој го одржува списокот на линкови на насловната.', '(1) where the information on the Youth Card is published; (2) who maintains the list of links on the home page.'),
   10: a('(1) последниот преглед или проверка на пристапноста на сајтот, ако постои; (2) кој го одржува сајтот и како може да се пријави пречка.', '(1) the latest accessibility review or test of the site, if there is one; (2) who maintains the site and how a barrier can be reported.'),
-  21: a("1. Кое е службеното лице за информации, со телефон и е-пошта? 2. Важечкиот список на информации.", "1. Who is the information officer, with telephone and e-mail? 2. The current list of the information held."),
+  21: a("1. Кој е телефонот на службеното лице за информации? 2. Важечкиот список на информации.", "1. What is the telephone number of the information officer? 2. The current list of the information held."),
   22: a("1. Каде надвор од институцијата може да се пријави корупција? 2. Кога тоа ќе биде наведено на страницата?", "1. Where outside the institution can corruption be reported? 2. When will the page say so?"),
   23: a("1. Кое е овластеното лице за заштитено пријавување во секое училиште? 2. Кога контактите ќе се објават?", "1. Who is the authorised person for protected reporting at each school? 2. When will the contacts be published?"),
 }

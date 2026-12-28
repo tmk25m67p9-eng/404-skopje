@@ -156,8 +156,8 @@
     "en": "The check is “partly” if only fonts or code from outside networks are loaded. We found no tracking."
    },
    "unsure": {
-    "mk": "Не е проверено што се случува по кликот на банерот; еден колаче на сајтот (од додаток за видео) не е оценето како задолжително или не.",
-    "en": "We did not check what happens after the banner is clicked; one cookie from a video add-on was not judged essential or not."
+    "mk": "Банер за колачиња не видовме (28.12.2026). Едно колаче на сајтот (од додаток за видео) не е оценето како задолжително или не.",
+    "en": "We saw no cookie banner (28 December 2026). One cookie from a video add-on was not judged essential or not."
    }
   },
   "14": {

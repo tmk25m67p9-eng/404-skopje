@@ -5,7 +5,7 @@
   "claim": "On each of the 36 pages of the site that we opened there is, after the end of the page’s code, a hidden block (display:none) of 19 links to 19 unrelated outside",
   "certainty": 92,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the hidden block of 19 links is on all 190 pages opened that load."
  },
  {
   "kind": "finding",
@@ -13,7 +13,7 @@
   "claim": "Three links in the home-page menu do not open and show “404”: “Secretary”, one “Head” page (the sector for communal works, building and traffic) and “Regulation",
   "certainty": 95,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the same three menu links show “404”; the site search did not find them at another address."
  },
  {
   "kind": "finding",
@@ -21,7 +21,7 @@
   "claim": "Four pages in the menu are empty: “Organogram”, “Public procurement” (under the finance sector), “Sport” and “Youth/NGOs”. They show only the footer of the site",
   "certainty": 95,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the four pages show only the footer; the home page’s procurement link leads to a different page with documents."
  },
  {
   "kind": "finding",
@@ -29,7 +29,7 @@
   "claim": "The code of the page “Council committees” holds a placeholder heading in English, “This is the title”, above the list of committees. We did not see it on screen",
   "certainty": 70,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -37,7 +37,7 @@
   "claim": "The “Programmes” page of the finance sector shows “Budget of the municipality for 2023” and two 2023 decisions as the newest items. The current 2026 budget is o",
   "certainty": 88,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -45,15 +45,15 @@
   "claim": "The mayor’s page “Reports on the work” has two reports: “Report 2021-2022” and “Report 2021-2023”. The file was uploaded in March 2023. There is no report for l",
   "certainty": 88,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
   "n": 7,
-  "claim": "The language menu on the home page is a Google Translate add-on with about a hundred languages. We found no English pages written by the municipality. The “Busi",
+  "claim": "The language menu on the home page is a Google Translate add-on with 42 languages to choose from. We found no English pages written by the municipality. The “Bu",
   "certainty": 82,
-  "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "how_checked": "checked in a browser, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: The language menu offers 42 languages; the rest holds."
  },
  {
   "kind": "finding",
@@ -61,23 +61,23 @@
   "claim": "On the home page the automatic check (axe-core 4.14.1) breaks 16 rules, 8 of them rated “serious” or “critical”: too little colour contrast (13 places), links w",
   "certainty": 90,
   "how_checked": "automatic check in a browser (axe-core) and through the site’s public API, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the home page again breaks 16 rules, 8 serious or critical; four other pages 11 or 12, the business site 5. The touch targets that are too small are now 22, not 20."
  },
  {
   "kind": "finding",
   "n": 9,
-  "claim": "On the home page, 39 links have no name that a screen reader can read and one picture has no description. In the site’s media library, of the 7,216 of 7,966 fil",
+  "claim": "On the home page, 39 links have no name that a screen reader can read and one picture has no description. In the site’s media library, of the 7,242 of 7,995 fil",
   "certainty": 85,
   "how_checked": "automatic check in a browser (axe-core) and through the site’s public API, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: 39 links without a name and one picture without a description, as before. In the media library 7,242 of 7,995 files were read, and 4,763 of 4,819 pictures have no description."
  },
  {
   "kind": "finding",
   "n": 10,
-  "claim": "The home page transfers about 6.9 MB in 161 requests and loaded in about 4.3 seconds on this connection. The rule is 3 MB at most.",
+  "claim": "The home page transfers about 7.7 MB in 167 requests and loaded in 5 to 6 seconds on this connection. The rule is 3 MB at most.",
   "certainty": 85,
   "how_checked": "automatic check in a browser (axe-core) and through the site’s public API, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the home page transferred about 7.7 MB in 167 requests and loaded in 5 to 6 seconds."
  },
  {
   "kind": "finding",
@@ -85,7 +85,7 @@
   "claim": "We found no accessibility statement and no way to report a barrier: not in the footer (“Terms of use”, “Imprint”, “Site map”) and not in the menu. The home page",
   "certainty": 75,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: we found no accessibility statement and no way to report a barrier; the userway tool is still loaded."
  },
  {
   "kind": "finding",
@@ -93,15 +93,15 @@
   "claim": "gazibaba.gov.mk and business.gazibaba.gov.mk do not send the browser-protection headers: Strict-Transport-Security and Content-Security-Policy are missing.",
   "certainty": 85,
   "how_checked": "header check, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: both sites send no Strict-Transport-Security and no Content-Security-Policy."
  },
  {
   "kind": "finding",
   "n": 13,
-  "claim": "The home page loads code and fonts from outside networks (Google Translate, Google Fonts, cdn.userway.org) and pictures from YouTube. There is a cookie banner. ",
+  "claim": "The home page loads code and fonts from outside networks (Google Translate, Google Fonts, cdn.userway.org) and pictures from YouTube. We saw no cookie banner. W",
   "certainty": 85,
-  "how_checked": "automatic check in a browser (axe-core) and through the site’s public API, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "how_checked": "automatic check in a browser (axe-core) and through the site’s public API, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: No cookie banner seen; the outside networks are still loaded."
  },
  {
   "kind": "finding",
@@ -109,7 +109,7 @@
   "claim": "The “Question to the mayor” form requires a name and an e-mail, and also has fields for address, telephone, education and employment status. The contact form re",
   "certainty": 75,
   "how_checked": "the pages, read on 18 Dec 2026 and again on 24 Dec 2026",
-  "double_check": "2026-12-21: changed. Checked on 24 Dec 2026: there is still no notice on the two pages. The text is corrected: the form to the mayor requires only a name and an e-mail."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -117,7 +117,7 @@
   "claim": "The 2026 budget (71 pages, adopted on 24 Dec 2025) is published on the “Business info centre” site. On screen its pages show Cyrillic, but on 48 of its 71 pages",
   "certainty": 88,
   "how_checked": "documents downloaded and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The site’s robots.txt does not allow reading the cited address, so it was not opened. Not checked. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the file has 71 pages; on 48 pages with content the stored text is Latin codes (and on one near-empty page), 11 are wholly Cyrillic and 11 mixed."
  },
  {
   "kind": "finding",
@@ -125,7 +125,7 @@
   "claim": "The budget and the final account are published, on the “Business info centre” site, not on the main site. The 2026 page offers the budget, a citizens’ budget (2",
   "certainty": 85,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The site’s robots.txt does not allow reading the cited address, so it was not opened. Not checked. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -133,7 +133,7 @@
   "claim": "The 2026 budget page offers the first and second quarterly reports (the second is dated July 2026) but not the third. The 2025 page offers all four.",
   "certainty": 70,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The site’s robots.txt does not allow reading the cited address, so it was not opened. Not checked. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -141,7 +141,7 @@
   "claim": "The “Public procurement” page offers the annual plans for 2023 and 2024 and the indicators for 2023. There is no plan for 2025 or 2026 and no contracts. The con",
   "certainty": 85,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -149,7 +149,7 @@
   "claim": "The national procurement portal lists 301 contracts of the Municipality of Gazi Baba from 15 Feb 2023 to 14 Dec 2026, about 2,297 million denars in all (value a",
   "certainty": 92,
   "how_checked": "e-nabavki.gov.mk, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the portal now lists 303 contracts from 15 Feb 2023 to 24 Dec 2026, about 2,299 million denars. The text of the finding and the contract tool are not yet updated. Earlier (24 Dec 2026): 301 contracts."
  },
  {
   "kind": "finding",
@@ -157,7 +157,7 @@
   "claim": "The list of public information was adopted at the 14th session on 27 Feb 2014 and refers to the law in versions of 2006, 2008 and 2010. The file was uploaded to",
   "certainty": 90,
   "how_checked": "documents downloaded and read, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the list was adopted at the 14th session on 27 Feb 2014, cites the law of 2006, 2008 and 2010, has 2 pages and can be searched."
  },
  {
   "kind": "finding",
@@ -165,7 +165,7 @@
   "claim": "All four annual reports on requests for information that we found on the page (for 2022, 2023, 2024 and 2025; 2 or 3 pages each) are scans with no text that can",
   "certainty": 88,
   "how_checked": "documents downloaded and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -173,7 +173,7 @@
   "claim": "The “Minutes of sessions” page for the 2025-2029 term stops at the 18th session (held on 14 Oct 2026). The “Archive of sessions” page also lists a 19th session,",
   "certainty": 80,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: the minutes stop at the 18th session (14 Oct 2026, 5 pages, searchable) and the archive also lists the 19th; “Materials for councillors” now has materials for the 22nd session."
  },
  {
   "kind": "finding",
@@ -181,7 +181,7 @@
   "claim": "The municipality’s Official Gazette is published: issues 1 to 15 for 2026, and up to issue 22 and a register for 2025. Only the list was read, not the issues.",
   "certainty": 85,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the gazette lists issues 1 to 15 for 2026 and 1 to 22 with a register for 2025."
  },
  {
   "kind": "finding",
@@ -189,7 +189,7 @@
   "claim": "The municipality’s Statute (consolidated text of May 2023, 24 pages) is published and can be searched in Cyrillic.",
   "certainty": 92,
   "how_checked": "documents downloaded and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The site’s robots.txt does not allow reading the cited address, so it was not opened. Not checked. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -197,7 +197,7 @@
   "claim": "In a news post of 15 Dec 2026 the municipality writes that for the 2027 budget it held five citizens’ forums and received 364 proposals by electronic means, whi",
   "certainty": 80,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -205,7 +205,7 @@
   "claim": "On the page of the “25 Maj” primary school on the municipality’s site, the “Web portal” link leads to grigorprlicev.edu.mk, the site of the “Gligor Prlicev” sch",
   "certainty": 85,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -213,7 +213,7 @@
   "claim": "On all 13 pages of the schools and kindergartens on the municipality’s site there are lines “Annual programme available at the following link:”, “Annual report ",
   "certainty": 90,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -221,7 +221,7 @@
   "claim": "Eight of the 11 primary-school pages on the municipality’s site offer a self-evaluation report; on three (“Vera Jocic”, “Dane Krapcev”, “25 Maj”) the line “Self",
   "certainty": 90,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. On a second try on 21 Dec 2026 the address answered (200). The content was not read again. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: 8 of 11 school pages link a self-evaluation; Vera Jocic, Dane Krapcev and 25 Maj have none."
  },
  {
   "kind": "finding",
@@ -229,7 +229,7 @@
   "claim": "Tried with the keyboard alone on 19 December 2026. Menu: the submenus under the top bar do not open with Enter, space or the down arrow. The side menu “Мени” op",
   "certainty": 85,
   "how_checked": "tried with the keyboard alone, by a script in a browser, 19 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the submenus do not open with Enter, space or the arrow; the side menu links are reached after about 16 presses of Tab with nothing showing which is chosen; search and the form can be reached (nothing sent)."
  },
  {
   "kind": "finding",
@@ -237,7 +237,7 @@
   "claim": "The public presentation of the draft plan for CS 10, block 03 was announced on 15 December 2026, a month ahead, but it is set for Friday, 15 January 2027, at 10",
   "certainty": 85,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -245,15 +245,15 @@
   "claim": "The “Protected internal reporting” page, which “Report irregularities” leads to, names only a person at the municipality. No body outside the municipality is gi",
   "certainty": 85,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the page names only a person at the municipality; no outside body."
  },
  {
   "kind": "finding",
   "n": 58,
-  "claim": "On the site of Njegoš no contact for protected reporting was found. Eight other schools in Gazi Baba have one. Vera Jocikj does not allow reading by a program. ",
+  "claim": "On the sites of Njegoš, Krste Misirkov, Gligor Prlicev and 25 Maj no contact for protected reporting was found. On the last three, the list of public informatio",
   "certainty": 78,
-  "how_checked": "checked on the schools’ websites, 22 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 23 Dec 2026: 22 pages of the Njegoš site still show no such contact. The files were not opened, and the other schools were not read again."
+  "how_checked": "checked on the schools’ websites, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: Corrected: no contact found at four schools, six have one, one was not read."
  },
  {
   "kind": "finding",
@@ -261,7 +261,7 @@
   "claim": "A question can be sent on “Question to the mayor”, but no published questions and answers were found. Checked on 22 December 2026.",
   "certainty": 78,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the page has only a form; no published questions and answers."
  },
  {
   "kind": "finding",
@@ -269,7 +269,7 @@
   "claim": "The “Forms / E-citizen” page offers some of the requests as files to download. Which of them must be brought in person was not checked.",
   "certainty": 75,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -277,7 +277,7 @@
   "claim": "A problem is reported through a form on “Report a problem”, with an answer promised within 24 hours. Reported problems and their outcome are not shown. Checked ",
   "certainty": 85,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -285,7 +285,7 @@
   "claim": "The emergency number 112 was not found on the home page, in the text or in the pictures. Checked in a browser on 22 December 2026.",
   "certainty": 90,
   "how_checked": "checked in a browser, by a script, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: 112 is not on the home page, in the text or in the pictures shown."
  },
  {
   "kind": "finding",
@@ -293,7 +293,7 @@
   "claim": "In the list of councillors (November 2026) each of the 27 has an e-mail address at the municipality. One ends in “gazibaba.gov.mkk”, with one “k” too many, so a",
   "certainty": 88,
   "how_checked": "the file was read, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the list has 27 addresses; one ends in “.mkk”."
  },
  {
   "kind": "finding",
@@ -301,7 +301,7 @@
   "claim": "Contract 11360/2023 (the sewer in Cresevo, concluded on 8 August 2023) was increased by an annex from 16,983,364 to 20,364,145 denars: 20% more, and above the e",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  },
  {
   "kind": "finding",
@@ -309,7 +309,7 @@
   "claim": "Contract 19138/2023 (playgrounds at the Vera Jocic school, concluded on 19 December 2023) was increased by an annex from 13,102,017 to 15,199,699 denars: 16% mo",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -317,7 +317,7 @@
   "claim": "Contract 08144/2024 (children’s and sports playgrounds, concluded on 27 June 2024) was increased by an annex from 3,999,985 to 4,233,218 denars: 5.8% more, and ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -325,7 +325,7 @@
   "claim": "Contract 00459/2024 (temporary-staffing services, concluded on 7 March 2024) was increased by an annex from 12,000,001 to 14,400,000 denars: 20% more, and above",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -333,7 +333,7 @@
   "claim": "Contract 12912/2023 (the storm-water channel on Street 6, concluded on 21 September 2023) was increased by an annex from 10,088,028 to 12,097,118 denars: 20% mo",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  },
  {
   "kind": "finding",
@@ -341,7 +341,7 @@
   "claim": "Contract 00182/2024 (the car park on Gabresh Street, concluded on 25 March 2024) was reduced by an annex from 2,371,363 to 2,365,145 denars: 0.3% less; the esti",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -349,7 +349,7 @@
   "claim": "Contract 09675/2024 (the kindergarten in Trubarevo, concluded on 8 July 2024) was increased by an annex from 18,711,554 to 20,427,054 denars: 9.2% more, and abo",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -357,7 +357,7 @@
   "claim": "Contract 12052/2023 (the water and sewer installations for the service streets in East Gate, part 2 of the procurement, concluded on 9 October 2023) was increas",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -365,7 +365,7 @@
   "claim": "Contract 12052/2023 (building the service streets in East Gate, part 1 of the procurement, concluded on 9 October 2023) was increased by an annex from 67,126,30",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  },
  {
   "kind": "finding",
@@ -373,7 +373,7 @@
   "claim": "Contract 00398/2025 (repair of streets and car parks, concluded on 11 March 2025) was entered at 5,900,000 denars, and the annex changes the amount to 59,000,00",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -381,7 +381,7 @@
   "claim": "Contract 00764/2024 (the Krste Misirkov school, concluded on 16 April 2024) was increased by an annex from 169,992,752 to 186,639,163 denars: 9.8% more, and abo",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -389,7 +389,7 @@
   "claim": "Contract 21090/2023 (streets in Hipodrom 2, part 1 of the procurement, concluded on 19 February 2024) was increased by an annex from 42,761,996 to 43,166,726 de",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -397,7 +397,7 @@
   "claim": "Contract 08336/2024 (road signs and markings, concluded on 11 June 2024) was increased by an annex from 999,999 to 1,004,477 denars: 0.4% more, and above the es",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  },
  {
   "kind": "finding",
@@ -405,7 +405,7 @@
   "claim": "Contract 09546/2024 (the storm sewer on Jordan Pop Jordanov Street, concluded on 15 July 2024) was increased by an annex from 7,925,276 to 9,500,219 denars: 20%",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -413,7 +413,7 @@
   "claim": "Contract 17754/2024 (winter street maintenance, concluded on 3 December 2024) was amended 2 times: from 6,000,000 to 6,420,000 denars (dated 12 August 2025), th",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -421,7 +421,7 @@
   "claim": "Contract 18930/2024 (the culture house in Cento, concluded on 9 January 2025) was amended 2 times: from 84,239,383 to 86,575,783 denars (dated 2 September 2025)",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -429,7 +429,7 @@
   "claim": "Contract 18557/2024 (the Trubarevo kindergarten, phase 2, concluded on 4 December 2024) was increased by an annex from 27,944,812 to 30,467,448 denars: 9% more,",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  },
  {
   "kind": "finding",
@@ -437,7 +437,7 @@
   "claim": "Contract 12486/2024 (the street-lighting system, concluded on 27 September 2024) was reduced by an annex from 88,301,760 to 87,173,979 denars: 1.3% less; the es",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -445,7 +445,7 @@
   "claim": "Contract 13393/2025 (Street 22 in Singelic, concluded on 13 October 2025) was increased by an annex from 8,850,840 to 10,611,401 denars: 20% more, and above the",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -453,7 +453,7 @@
   "claim": "Contract 07635/2024 (the sewer in Jurumleri, concluded on 14 June 2024) was increased by an annex from 59,830,813 to 71,786,851 denars: 20% more, and above the ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -461,7 +461,7 @@
   "claim": "The contract for the second part of procurement 21366/2024 (new Street 8 in Keramidnica, concluded on 10 February 2025) was increased by an annex from 5,068,043",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal; read once."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  },
  {
   "kind": "finding",
@@ -469,7 +469,7 @@
   "claim": "Contract 13082/2025 (Ordan Pop Jordanov Street in Madzari, concluded on 21 August 2025) was increased by an annex from 10,236,351 to 12,282,297 denars: 20% more",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -477,7 +477,7 @@
   "claim": "Contract 21678/2025 (Street 2 in Zelezara, concluded on 8 January 2026) was increased by an annex from 6,838,265 to 6,995,297 denars: 2.3% more; the estimated v",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -485,7 +485,7 @@
   "claim": "Contract 13091/2025 (Jean Jaures Street, concluded on 29 August 2025) was increased by an annex from 6,154,539 to 7,383,006 denars: 20% more, and above the esti",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -493,6 +493,6 @@
   "claim": "Contract 05096/2025 (new Street 1 in block SI04, concluded on 24 April 2025) was increased by an annex from 17,938,318 to 18,695,063 denars: 4.2% more; the esti",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and gazibaba.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on gazibaba.gov.mk."
  }
 ]

@@ -30,7 +30,7 @@ export const ROWS: Record<number, Row> = {
   13: [2, 'websites', 'wrong', 95, 'N', h('Сајтот на македонски е означен како англиски', 'The Macedonian site is marked as English')],
   14: [3, 'websites', 'on-record', 90, 'A', h('Изјавата за пристапност е само на англиски', 'The accessibility statement is only in English')], // first read as “no statement”; corrected in the re-check (9b)
   15: [2, 'websites', 'wrong', 92, 'N', h('Насловната пренесува 5 MB', 'The home page transfers 5 MB')],
-  16: [2, 'websites', 'wrong', 92, 'J', h('21 збор со мешани букви', '21 words with mixed letters')],
+  16: [2, 'websites', 'wrong', 92, 'J', h('22 збора со мешани букви', '22 words with mixed letters')],
   17: [3, 'websites', 'wrong', 90, 'J', h('Делови од сајтот остануваат на англиски', 'Parts of the site stay in English')],
   18: [2, 'websites', 'not-found', 85, 'N', h('Нема страница на англиски', 'No page in English')], // judgement; a second answer is due in 9b
   19: [2, 'websites', 'cant-open', 80, 'B', h('Линкови до сајтови што не се отвораат', 'Links to sites that do not open')], // by program, from one computer; retry another day
@@ -46,9 +46,9 @@ export const ROWS: Record<number, Row> = {
   30: [1, 'decisions', 'cant-read', 88, 'K', h('565 страници од гласниците за 2026 не се пребаруваат на кирилица', '565 pages of the 2026 gazettes cannot be searched in Cyrillic')],
   26: [2, 'services', 'only-part', 80, 'C', h('„Пријави проблем“ е општ формулар без видливи пријави', '“Report a problem” is a general form with no visible reports')], // judgement; the form was not sent
   31: [2, 'websites', 'wrong', 85, 'A', h("Во менито не се гледа каде е тастатурата", "The menu does not show where the keyboard is")], // ACC-06, not reviewed
-  39: [2, "rights", "not-found", 80, "K", h("Не најдовме отворени податоци", "No open data was found")], // OPD-01, not reviewed
+  39: [2, "rights", "not-found", 80, "K", h("Отворени податоци има само за буџетот за 2021 и 2022", "Open data only for the 2021 and 2022 budgets")], // OPD-01, not reviewed
   40: [1, "decisions", "not-found", 82, "F"], // DEC-03, not reviewed
-  41: [1, "decisions", "not-found", 90, "G"], // ACT-01, not reviewed
+  41: [2, "decisions", "only-part", 90, "G"], // ACT-01, not reviewed
   42: [1, "schools", "not-found", 70, "G"], // ACT-04, not reviewed
 }
 

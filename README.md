@@ -9,7 +9,7 @@ This copy covers the City of Skopje and its ten municipalities.
 
 The findings were made with the help of an AI assistant. **Most have not been read by a person.** Each has a source and a date, so that anyone can check it. "Findings published" beside a municipality means only that its findings are on the site, not that a person has reviewed them.
 
-Not every finding has saved evidence. Of the 528 findings that stand (24 December 2026), 369 have a saved picture of the cited page, 151 have only a technical record (address, date and the server’s answer) and 8 have nothing saved.
+Not every finding has saved evidence. Of the 529 findings that stand (28 December 2026), 367 have a saved picture of the cited page, 151 have only a technical record (address, date and the server’s answer) and 11 have nothing saved.
 <!-- end -->
 
 ## Run it

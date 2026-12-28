@@ -36,7 +36,7 @@ export const DUTIES: Duty[] = [
   d('laws', 'zspi10', Z10, ['Законите од надлежноста на имателот', 'The laws that concern its competence'], 'partly',
     ['Листата на информации води кон закони, но повеќе од тие линкови не се отвораат.', 'The list of information links to laws, but several of those links do not open.'], [finding(19)]),
   d('bylaws', 'zspi10', Z10, ['Прописите што ги донесува: правилници, уредби, програми, решенија', 'The rules it makes: rulebooks, decrees, programmes, decisions'], 'partly',
-    ['Службените гласници за 2026 се објавени, но 182 од 892 страници не се пребаруваат.', 'The 2026 official gazettes are published, but 182 of their 892 pages cannot be searched.'], [finding(4)]),
+    ['Службените гласници за 2026 се објавени, но 180 од 892 страници не се пребаруваат.', 'The 2026 official gazettes are published, but 180 of their 892 pages cannot be searched.'], [finding(4)]),
   d('organigram', 'zspi10', Z10, ['Органограм за внатрешна организација', 'An organisation chart'], 'present',
     ['Страницата „Организациска структура“ нуди слика на органограмот и правилници. Дали е ажурен не е проверено.', 'The structure page offers a picture of the chart and the rulebooks. Whether it is current was not checked.'], [page('administracija/organizacija/organizaciska-struktura', 'Организациска структура', 'Organisation')]),
   d('strategies', 'zspi10', Z10, ['Стратешки планови и стратегии', 'Strategic plans and strategies'], 'partly',

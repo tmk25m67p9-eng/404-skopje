@@ -121,7 +121,7 @@ const town: Town = {
       { big: '0 / 320', label: { mk: 'страници од пет буџетски документи (2024 до 2026) имаат текст што се пребарува.', en: 'pages of five budget documents (2024 to 2026) have searchable text.' }, source: day(['Документите од сајтот на општината', 'The documents from the municipality’s site']), href: U.budget },
     ],
     sovet: [
-      { big: '182 / 892', label: { mk: 'страници во гласниците за 2026 се скенирани: се пребарува само заглавието.', en: 'pages in the 2026 gazettes are scans: only the header can be searched.' }, source: day(['Гласниците од сајтот на општината', 'The gazettes from the municipality’s site']), href: U.gazettes },
+      { big: '180 / 892', label: { mk: 'страници во гласниците за 2026 се скенирани: се пребарува само заглавието.', en: 'pages in the 2026 gazettes are scans: only the header can be searched.' }, source: { mk: 'Гласниците од сајтот на општината, 28.12.2026', en: 'The gazettes from the municipality’s site, 28 Dec 2026' }, href: U.gazettes },
       { big: '9 / 14', label: { mk: 'покани за седници се објавени помалку од 7 дена пред седницата.', en: 'session invitations appeared less than 7 days ahead.' }, source: day(['Страницата „Дневен ред“', 'The agenda page']), href: U.agendas },
     ],
     izvestaj: [

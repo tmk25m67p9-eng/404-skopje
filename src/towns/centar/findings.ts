@@ -106,9 +106,9 @@ export const FINDINGS: Findings = {
           mk: 'Во шесте квартални извештаи од јануари 2025 до јуни 2026 текстот може да се пребара, но службените табели на почетокот и одлуките на крајот се скенирани: 39 од 278 страници (14 %).',
           en: 'In the six quarterly reports from January 2025 to June 2026 the narrative can be searched, but the official tables at the front and the decisions at the back are scans: 39 of 278 pages (14%).' } },
         // 4
-        { id: 4, station: 'sovet', kind: 'gap', source: pdf, href: U.gazettes, what: {
-          mk: 'Од 13-те службени гласници за 2026 (892 страници), 182 страници (20 %) се скенирани на кои може да се пребара само заглавието со датумот, бројот на гласникот и страницата. Меѓу нив се завршната сметка за 2025 и двете измени на буџетот за 2026. Шест броја не може да се пребараат: на секој над 5 % од страниците се скенирани на тој начин.',
-          en: 'Of the 13 official gazettes of 2026 (892 pages), 182 pages (20%) are scans on which only the header with the date, issue and page number can be searched. Among them are the 2025 final account and both revisions of the 2026 budget. Six issues cannot be searched: in each, over 5% of the pages are such scans.' } },
+        { id: 4, station: 'sovet', kind: 'gap', source: { mk: 'документите преземени од сајтот и читани, 28.12.2026', en: 'documents downloaded from the site and read, 28 Dec 2026' }, href: U.gazettes, what: {
+          mk: 'Од 13-те службени гласници за 2026 (892 страници), 180 страници (20 %) се скенирани на кои може да се пребара само заглавието со датумот, бројот на гласникот и страницата. Меѓу нив се завршната сметка за 2025 и двете измени на буџетот за 2026. Шест броја не може да се пребараат: на секој над 5 % од страниците се скенирани на тој начин.',
+          en: 'Of the 13 official gazettes of 2026 (892 pages), 180 pages (20%) are scans on which only the header with the date, issue and page number can be searched. Among them are the 2025 final account and both revisions of the 2026 budget. Six issues cannot be searched: in each, over 5% of the pages are such scans.' } },
         // 5
         { id: 5, station: 'sovet', kind: 'record', source: pdf, href: U.councilDocs, what: {
           mk: 'Статутот (пречистен текст од јули 2021, 38 страници) и Деловникот на Советот (50 страници) се објавени и може да се пребараат; една страница од Статутот нема текст.',
@@ -155,8 +155,8 @@ export const FINDINGS: Findings = {
           en: 'Of the 14 invitations to regular Council sessions from December 2025 to November 2026, 9 appeared 2 to 6 days before the session and 5 appeared 7 days before. The Council’s rules on the site say the invitation is to be sent to councillors at least 7 days ahead.' } },
         // 15
         { id: 15, station: 'sovet', kind: 'gap', source: page, href: U.sessions, what: {
-          mk: 'На страниците за седниците има покани со дневен ред, но не и записник. Вестите известуваат за поединечни одлуки или расправи од дел од седниците; за 8 од 14 седници постари од 30 дена не најдовме ни таква вест. Донесените акти се во службените гласници, во кои дел од страниците се скенирани. Страницата „Совет“ најавува дека во тој дел има записници од седниците.',
-          en: 'The session pages hold invitations with agendas, but no minutes. News posts report single decisions or debates of some sessions; for 8 of the 14 sessions older than 30 days no such post was found either. The adopted acts are in the official gazettes, where some pages are scans. The Council page says this section holds the minutes of sessions.' } },
+          mk: 'На страниците за седниците има покани со дневен ред, но не и записник. Вестите известуваат за поединечни одлуки или расправи од дел од седниците; за 8 од 15 седници постари од 30 дена не најдовме ни таква вест. Донесените акти се во службените гласници, во кои дел од страниците се скенирани. Страницата „Совет“ најавува дека во тој дел има записници од седниците.',
+          en: 'The session pages hold invitations with agendas, but no minutes. News posts report single decisions or debates of some sessions; for 8 of the 15 sessions older than 30 days no such post was found either. The adopted acts are in the official gazettes, where some pages are scans. The Council page says this section holds the minutes of sessions.' } },
         // 16
         { id: 16, station: 'sovet', kind: 'record', source: video, href: U.channel, what: {
           mk: 'Секоја седница на Советот од декември 2025 до ноември 2026 (15, со вонредната) има јавна снимка на каналот на општината на YouTube. Страницата „Live Stream“ на сајтот не води до каналот.',
@@ -191,8 +191,8 @@ export const FINDINGS: Findings = {
           en: 'On a screen 375 pixels wide the home and Contact pages fit, but the inner pages tested are about 590 to 640 pixels wide: the text fits, and the page can be dragged sideways into empty space.' } },
         // 23
         { id: 23, station: 'izvestaj', kind: 'gap', source: auto, href: U.home, what: {
-          mk: 'При отворање без зачувана копија, насловната на сајтот пренесе меѓу 5,4 и 6,5 MB во околу 170 барања.',
-          en: 'Loaded without a saved copy, the website’s home page transferred between 5.4 and 6.5 MB in about 170 requests.' } },
+          mk: 'При отворање без зачувана копија, насловната на сајтот пренесе меѓу 4,7 и 5,3 MB во околу 170 барања.',
+          en: 'Loaded without a saved copy, the website’s home page transferred between 4.7 and 5.3 MB in about 170 requests.' } },
         // 24
         { id: 24, station: 'izvestaj', kind: 'gap', source: page, href: U.enContact, what: {
           mk: 'Во англиската верзија дел од менито е преведен, но страниците „Контакт“ и „Услуги“ и насловната се на македонски.',
@@ -242,9 +242,9 @@ export const FINDINGS: Findings = {
           mk: 'Предлог или проблем се испраќа преку формулар без најава и без код за проверка; се бараат име, е-пошта, прием, тема и порака. Пријавите и нивниот исход не се прикажуваат.',
           en: 'A suggestion or problem is sent through a form with no sign-in and no check code; name, e-mail, recipient, topic and message are required. Reports and what became of them are not shown.' } },
         // 35
-        { id: 35, station: 'prashaj', kind: 'gap', source: page, href: U.report, what: {
-          mk: 'Преку формуларите може да се прати порака до градоначалникот и до секторите, но на сајтот не најдовме ниту едно прашање со одговор.',
-          en: 'The forms let a reader write to the mayor and the departments, but no question with an answer was found on the site.' } },
+        { id: 35, station: 'prashaj', kind: 'gap', source: { mk: 'проверено во прелистувач, 28.12.2026', en: 'checked in a browser, 28 Dec 2026' }, href: U.report, what: {
+          mk: 'Преку формуларот може да се прати предлог или да се пријави проблем до градоначалникот, секретарот и до секторите, но објавени прашања од граѓани со одговори не најдовме, освен едно барање за информации со одговор од 2023 година.',
+          en: 'The form lets a reader send a suggestion or report a problem to the mayor, the secretary and the departments, but we found no published questions from residents with answers, apart from one request for information and its answer from 2023.' } },
         // 36
         { id: 36, station: 'prashaj', kind: 'gap', source: page, href: U.service, what: {
           mk: 'Страниците за предлози, жалби и поплаки објаснуваат како се праќаат, но не кажуваат до кога се одговара. Рокот стои во Статутот објавен на сајтот: градоначалникот одговара на претставка или предлог најдоцна за 60 дена (чл. 79).',
@@ -294,9 +294,9 @@ export const FINDINGS: Findings = {
           mk: 'Органограмот на општинската администрација е објавен како слика на која не пишува датум.',
           en: 'The chart of the municipal administration is published as a picture that carries no date.' } },
         // 47
-        { id: 47, station: 'prashaj', kind: 'gap', source: s2Page, href: U.integrity, what: {
-          mk: 'На страниците на општината не најдовме ниту еден објавен одговор на барање за информации од јавен карактер.',
-          en: 'No published answer to a request for public information was found on the municipality’s pages.' } },
+        { id: 47, station: 'prashaj', kind: 'gap', source: { mk: 'проверено во прелистувач, 28.12.2026', en: 'checked in a browser, 28 Dec 2026' }, href: U.infoList, what: {
+          mk: 'На списокот на информации од јавен карактер најдовме само еден објавен одговор на барање за информации: од 16 март 2023 година, како скениран документ што не може да се пребара. Понови одговори на прегледаните страници не најдовме.',
+          en: 'On the list of public information we found only one published answer to a request for information: dated 16 March 2023, as a scan that cannot be searched. We found no newer answers on the pages read.' } },
         // 48
         { id: 48, station: 'izvestaj', kind: 'gap', source: s2Video, href: U.newsSecond, what: {
           mk: 'Десетте најнови видеа на каналот на општината, меѓу нив снимките од седниците, имаат само автоматски титлови. Ниту едно нема титлови што ги направил или проверил човек.',
@@ -446,9 +446,9 @@ export const FINDINGS: Findings = {
           mk: 'Финансиските планови на претпријатието за паркирање за 2026 (4 страници) и за 2025 (2 страници) се скенирани без текст.',
           en: 'The parking company’s financial plans for 2026 (4 pages) and 2025 (2 pages) are scans with no text.' } },
         // 83
-        { id: 83, station: 'budzet', kind: 'gap', source: s2Files, href: U.pocAccounts, what: {
-          mk: 'Годишната сметка (5 страници) и годишниот извештај (1 страница) на претпријатието за паркирање за 2025 се скенирани без текст. Годишните сметки на „Јадро“ за 2024 и 2025 може да се пребараат.',
-          en: 'The parking company’s annual account (5 pages) and annual report (1 page) for 2025 are scans with no text. Jadro’s annual accounts for 2024 and 2025 can be searched.' } },
+        { id: 83, station: 'budzet', kind: 'gap', source: { mk: 'преземени датотеки, прочитани 28.12.2026', en: 'downloaded files, read 28 Dec 2026' }, href: U.pocAccounts, what: {
+          mk: 'Годишната сметка (5 страници) и годишниот финансиски извештај (3 страници) на претпријатието за паркирање за 2025 се скенирани без текст. Годишните сметки на „Јадро“ за 2024 и 2025 може да се пребараат.',
+          en: 'The parking company’s annual account (5 pages) and annual financial report (3 pages) for 2025 are scans with no text. Jadro’s annual accounts for 2024 and 2025 can be searched.' } },
         // 84
         { id: 84, station: 'sovet', kind: 'gap', source: s2Files, href: U.pocRules, what: {
           mk: 'Статутот на претпријатието за паркирање од 2026 (22 страници) е скениран без текст.',
@@ -463,22 +463,22 @@ export const FINDINGS: Findings = {
       // added 19 Dec 2026 by check ACC-06 (keyboard); at the end, so that no earlier finding changes its number. NOT reviewed by a person.
       id: 'keyboard', title: { mk: 'Тастатура', en: 'Keyboard' }, items: [
         // 86
-        { id: 86, station: 'izvestaj', kind: 'mistake', source: { mk: "пробано само со тастатура, по скрипта во прелистувач, 19.12.2026", en: "tried with the keyboard alone, by a script in a browser, 19 Dec 2026" }, href: "https://www.centar.gov.mk/", what: {
-          mk: "Пробано само со тастатура на 19.12.2026. Менито: паѓачките менија не се отвораат ни со стрелка надолу ни со празно место; Enter ја отвора страницата на делот, а Tab оди на следното име. Документот и формуларот за предлог или проблем: на линкот кон службениот гласник и на копчето „Испрати“ не се гледа дека се избрани (ништо не е испратено). Пребарувањето се испраќа со тастатура. Известувањето за колачиња се затвора со тастатура, по 87 притискања на Tab.",
-          en: "Tried with the keyboard alone on 19 December 2026. Menu: the drop-down menus open with neither the down arrow nor space; Enter opens the section’s own page, and Tab moves to the next name. Document and the suggestion-or-problem form: the link to the official gazette and the send button show no focus (nothing was sent). The search can be sent with the keyboard. The cookie notice can be closed with the keyboard, after 87 presses of Tab." } },
+        { id: 86, station: 'izvestaj', kind: 'mistake', source: { mk: "пробано само со тастатура, по скрипта во прелистувач, 28.12.2026", en: "tried with the keyboard alone, by a script in a browser, 28 Dec 2026" }, href: "https://www.centar.gov.mk/", what: {
+          mk: "Пробано само со тастатура на 28.12.2026. Менито: паѓачките менија не се отвораат ни со стрелка надолу ни со празно место; Enter ја отвора страницата на делот, а Tab оди на следното име. Документот и формуларот за предлог или проблем: на линкот кон службениот гласник и на копчето „Испрати“ не се гледа дека се избрани (ништо не е испратено). Пребарувањето се испраќа со тастатура. Известувањето за колачиња се затвора со тастатура, по 89 притискања на Tab.",
+          en: "Tried with the keyboard alone on 28 December 2026. Menu: the drop-down menus open with neither the down arrow nor space; Enter opens the section’s own page, and Tab moves to the next name. Document and the suggestion-or-problem form: the link to the official gazette and the send button show no focus (nothing was sent). The search can be sent with the keyboard. The cookie notice can be closed with the keyboard, after 89 presses of Tab." } },
       ],
     },
     {
       // added 22 Dec 2026 from the shared question list; at the end, so that no earlier finding changes its number. NOT reviewed.
       id: 'checklist', title: { mk: 'Прашања од заедничкиот список', en: 'Questions from the shared list' }, items: [
         // 98
-        { id: 98, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://www.centar.gov.mk/", what: {
-          mk: "Обрасците од областа на урбанизмот се 28 Word и Excel датотеки за преземање. Дали барањата мора да се донесат лично не е проверено.",
-          en: "The urban-planning forms are 28 Word and Excel files to download. Whether requests must be brought in person was not checked." } },
+        { id: 98, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 28.12.2026", en: "checked on the page, 28 Dec 2026" }, href: "https://www.centar.gov.mk/proekti-ustanovi/urbanizam/formulari-sektor-urbanizam", what: {
+          mk: "На страницата со формулари на секторот за урбанизам има 28 датотеки за преземање: 26 во Word или Excel и две во PDF. Дали барањата мора да се донесат лично не е проверено.",
+          en: "The urban-planning sector’s forms page has 28 files to download: 26 in Word or Excel and two in PDF. Whether requests must be brought in person was not checked." } },
         // 99
-        { id: 99, station: "izvestaj", kind: "mistake", source: { mk: "проверено во прелистувач, по скрипта, 22.12.2026", en: "checked in a browser, by a script, 22 Dec 2026" }, href: "https://www.centar.gov.mk/", what: {
-          mk: "На насловната 16 слики што водат до вести имаат опис „1“ и линкот нема друг текст. Читач на екран кажува само „1“, а не за што е веста. Проверено на 22.12.2026.",
-          en: "On the home page 16 pictures that lead to news posts have the description “1”, and the link has no other text. A screen reader says only “1”, not what the post is about. Checked on 22 December 2026." } },
+        { id: 99, station: "izvestaj", kind: "mistake", source: { mk: "проверено во прелистувач, по скрипта, 28.12.2026", en: "checked in a browser, by a script, 28 Dec 2026" }, href: "https://www.centar.gov.mk/", what: {
+          mk: "На насловната 15 слики што водат до вести имаат опис „1“ и линкот нема друг текст. Читач на екран кажува само „1“, а не за што е веста. Проверено на 28.12.2026.",
+          en: "On the home page 15 pictures that lead to news posts have the description “1”, and the link has no other text. A screen reader says only “1”, not what the post is about. Checked on 28 December 2026." } },
       ],
     },
   ],

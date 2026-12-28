@@ -246,14 +246,14 @@
   },
   "21": {
    "check": "RTK-04",
-   "outcome": "fail",
+   "outcome": "partly",
    "misses": {
-    "mk": "Проверката паѓа ако службеното лице или контактот го нема.",
-    "en": "The check fails if the officer or the contact is missing."
+    "mk": "Проверката паѓа ако службеното лице или контактот го нема, а делумно поминува кога има име со еден контакт. Наведени се името и е-поштата, а полето за телефон е празно.",
+    "en": "The check fails if the officer or the contact is missing, and passes in part where there is a name with one contact. The name and e-mail are given, and the telephone field is empty."
    },
    "unsure": {
-    "mk": "Прочитани се менито, контактите, објавите и услугите. Лицето можеби е наведено во датотека што не е отворена.",
-    "en": "The menu, contacts, notices and services were read. The officer may be named in a file that was not opened."
+    "mk": "Прочитани се менито, контактите, објавите и услугите. Телефонот можеби е наведен во датотека што не е отворена.",
+    "en": "The menu, contacts, notices and services were read. The telephone may be given in a file that was not opened."
    }
   },
   "22": {

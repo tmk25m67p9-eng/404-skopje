@@ -21,7 +21,7 @@ export const LEGIBILITY: NonNullable<Town['legibility']> = {
       facts: { mk: '0 од 25 страници имаат читлив текст: сите се слики.', en: '0 of 25 pages have readable text: all are pictures.' },
       url: `${K}/2017/08/%D0%93%D0%BE%D0%B4%D0%B8%D1%88%D0%B5%D0%BD-%D0%B8%D0%B7%D0%B2%D0%B5%D1%88%D1%82%D0%B0%D1%98-2025.pdf`, finding: 3, ...NA, t2: 'fail' },
     { id: 'gazettes2026', name: { mk: 'Службени гласници 1 до 19/2026', en: 'Official Gazettes 1 to 19/2026' }, format: { mk: '19 PDF, 1.681 страница, 210 MB', en: '19 PDFs, 1,681 pages, 210 MB' },
-      facts: { mk: '269 од 1.681 страница имаат читлив текст; 1.252 немаат текст, 160 имаат текст со погрешни букви. Целосно читливи се три: бр. 11, 14 и 15.', en: '269 of 1,681 pages have readable text; 1,252 have no text, 160 have text with the wrong letters. Three are readable from start to end: nos. 11, 14 and 15.' },
+      facts: { mk: '233 од 1.681 страница имаат читлив текст; 1.273 немаат текст освен заглавието, 175 имаат текст со погрешни букви. Целосно читливи се три: бр. 11, 14 и 15.', en: '233 of 1,681 pages have readable text; 1,273 have no text apart from the header, 175 have text with the wrong letters. Three are readable from start to end: nos. 11, 14 and 15.' },
       url: 'https://karpos.gov.mk/%d1%81%d0%bb%d1%83%d0%b6%d0%b1%d0%b5%d0%bd-%d0%b3%d0%bb%d0%b0%d1%81%d0%bd%d0%b8%d0%ba/', finding: 1, ...NA, t2: 'partial' },
     { id: 'statute', name: { mk: 'Статут на општината', en: 'The Statute' }, format: { mk: 'PDF, 29 страници, 5,4 MB', en: 'PDF, 29 pages, 5.4 MB' },
       facts: { mk: '0 од 29 страници имаат читлив текст: сите се слики.', en: '0 of 29 pages have readable text: all are pictures.' },

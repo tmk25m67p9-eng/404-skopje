@@ -30,7 +30,7 @@ export const ROWS: Record<number, Row> = {
   11: [3, 'money', 'on-record', 90, 'E', h('189 договори, околу 1,5 милијарди денари', '189 contracts, about 1.5 billion denars')],
   27: [2, "rights", "not-found", 80, "K", h("Не најдовме отворени податоци", "No open data was found")], // OPD-01, not reviewed
   28: [1, "schools", "not-found", 80, "G"], // ACT-04, not reviewed
-  29: [2, "rights", "not-found", 78, "G", h("Одговорите на прашањата не се објавуваат", "Answers to questions are not published")], // ACT-05, not reviewed
+  29: [3, "rights", "not-found", 78, "G", h("Нема објавени одговори по февруари 2022", "No answers published since February 2022")], // ACT-05, not reviewed
   30: [2, "services", "not-found", 80, "C", h("Барањата се датотеки за преземање", "Requests are files to download")], // SRV-02, not reviewed
   31: [2, "services", "only-part", 85, "C", h("Проблем се пријавува, но не се гледа што било понатаму", "A problem can be reported, but not followed")], // SRV-04, not reviewed
   32: [1, "websites", "cant-open", 90, "A"], // BAS-01, not reviewed

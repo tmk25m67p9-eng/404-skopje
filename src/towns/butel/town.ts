@@ -152,14 +152,14 @@ const town: Town = {
     ],
     "vesti": [
       {
-        "big": "1.385",
+        "big": "9.627",
         "label": {
-          "mk": "објави носат датум од декември 2026; најмалку 900 од нив имаат збор за коцкање („casino“, „bet“, „slot“, „poker“, „jackpot“) во насловот или адресата.",
-          "en": "posts carry a date in December 2026; at least 900 of them have a gambling word (“casino”, “bet”, “slot”, “poker”, “jackpot”) in the title or the address."
+          "mk": "објави носат датум од декември 2026; најмалку 5.100 од нив имаат збор за коцкање („casino“, „bet“, „slot“, „poker“, „jackpot“) во насловот или адресата.",
+          "en": "posts carry a date in December 2026; at least 5,100 of them have a gambling word (“casino”, “bet”, “slot”, “poker”, “jackpot”) in the title or the address."
         },
         "source": {
-          "mk": "Преглед на opstinabutel.gov.mk, 18.12.2026",
-          "en": "Scan of opstinabutel.gov.mk, 18 Dec 2026"
+          "mk": "Преглед на opstinabutel.gov.mk, 28.12.2026",
+          "en": "Scan of opstinabutel.gov.mk, 28 Dec 2026"
         },
         "href": "https://opstinabutel.gov.mk"
       }

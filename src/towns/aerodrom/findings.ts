@@ -76,9 +76,9 @@ export const FINDINGS: Findings = {
           mk: 'Табелите од буџетот за 2026 (биланс на приходи 3 страници, расходи 5, посебен дел 19) и посебниот дел на првата измена (35 страници) имаат текст само со латинични кодови од стар фонт: ниту една од тие 62 страници не се пребарува со кирилица. Од предлогот за втората измена (43 страници) 6 се читливи. Excel-табели на билансите на приходи и расходи има за првата измена (предлог и усвоена); тие содржат само шифри на сметки и износи, без имиња на ставките, па пребарување по збор не наоѓа ништо (прочитани 19.12.2026). Excel-датотеката за предлогот на втората измена не е отворена. За самиот буџет за 2026 на страницата нема Excel-табела. Образложението на буџетот (19 страници) е читливо. На екранот таква страница може да изгледа како кирилица, но текстот запишан во датотеката, што го користат пребарувањето и читачите на екран, се латинични кодови од стар фонт.',
           en: 'The tables of the 2026 budget (revenue balance 3 pages, expenditure 5, special part 19) and the special part of the first revision (35 pages) hold text only as Latin codes from an old font: none of those 62 pages can be searched in Cyrillic. Of the proposal for the second revision (43 pages), 6 can. The page has Excel tables of the revenue and expenditure balances for the first revision (proposal and adopted); they hold only account codes and amounts, with no names of items, so a search for a word finds nothing (read 19 Dec 2026). The Excel file for the proposal for the second revision was not opened. For the 2026 budget itself the page has no Excel table. The explanation of the budget (19 pages) is readable. On screen such a page may show Cyrillic; the text stored in the file, which search and screen readers use, is Latin codes from an old font.' } },
         // 7
-        { id: 7, station: 'sovet', kind: 'record', source: pdf, href: U.councilActs, what: {
-          mk: 'Статутот и Деловникот на Советот се објавени како Word-датотеки што може да се пребараат. На сајтот има две верзии на Статутот: во едната се наведени измени до 16/2012, другата е „пречистен текст со последна измена од 10/2014“. Службениот гласник бр. 20 од 26.11.2026 го наведува Статутот со измени 20/2012, 21/2014, 23/2014, 4/2019 и 1/21. Страницата на сајтот не кажува која верзија важи.',
-          en: 'The Statute and the Council’s Rules of Procedure are published as Word files that can be searched. The site has two versions of the Statute: one lists amendments up to 16/2012, the other is “consolidated text, last amended 10/2014”. Official gazette no. 20 of 26 Nov 2026 cites the Statute with amendments 20/2012, 21/2014, 23/2014, 4/2019 and 1/21. The page on the site does not say which version applies.' } },
+        { id: 7, station: 'sovet', kind: 'record', source: { mk: 'документите преземени од сајтот и бројани, 28.12.2026', en: 'documents downloaded from the site and counted, 28 Dec 2026' }, href: U.councilActs, what: {
+          mk: 'Статутот и Деловникот на Советот се објавени како Word-датотеки што може да се пребараат. На сајтот има две верзии на Статутот. Онаа на страницата „Акти на Советот“ е пречистен текст објавен во 20/2012 со вметнати измени 21/14, 23/14, 04/19 и 01/21, исто како што Статутот го наведува Службениот гласник бр. 20 од 26.11.2026. Онаа на страницата „Листа на информации од јавен карактер“ ги наведува само 20/2012, 21/2014 и 23/2014, а во името на датотеката стои „последна измена од 10/2014“. Ниедна од двете страници не кажува дека постои друга верзија.',
+          en: 'The Statute and the Council’s Rules of Procedure are published as Word files that can be searched. The site has two versions of the Statute. The one on the “Council acts” page is the consolidated text published in 20/2012 with amendments 21/14, 23/14, 04/19 and 01/21 inserted, the same numbers with which Official gazette no. 20 of 26 Nov 2026 cites the Statute. The one on the “List of public information” page names only 20/2012, 21/2014 and 23/2014, and its file name says “last amended 10/2014”. Neither page says that another version exists.' } },
       ],
     },
     {
@@ -97,12 +97,8 @@ export const FINDINGS: Findings = {
       id: 'websites', title: { mk: 'Веб-страницата', en: 'The website' }, items: [
         // 10
         { id: 10, station: 'izvestaj', kind: 'gap', source: auto, href: U.home, what: {
-          mk: 'Ниту една од пет тестирани страници не ги поминува автоматските правила за пристапност: сите имаат „сериозни“ грешки (премал контраст на боите, линкови без име), а две и „критична“ (aria-required-children). На почетната: 40 места со премал контраст и 30 линкови без име.',
-          en: 'None of five pages tested passes the automatic accessibility rules: all have “serious” failures (too little colour contrast, links without a name) and two also a “critical” one (aria-required-children). On the home page: 40 places with too little contrast and 30 links without a name.' } },
-        // 11
-        { id: 11, station: 'izvestaj', kind: 'gap', source: page, href: U.map, what: {
-          mk: 'Две страници од менито, „Карта“ и „Структура“, имаат само наслов и патека, без никаква содржина (29 и 41 знак).',
-          en: 'Two pages in the menu, “Map” and “Structure”, have only a title and a breadcrumb, no content (29 and 41 characters).' } },
+          mk: 'Ниту една од пет тестирани страници не ги поминува автоматските правила за пристапност: сите имаат „сериозни“ грешки (премал контраст на боите, линкови без име), а две и „критична“ (aria-required-children). На почетната: 41 место со премал контраст и 48 линкови без име (проверено на 28.12.2026).',
+          en: 'None of five pages tested passes the automatic accessibility rules: all have “serious” failures (too little colour contrast, links without a name) and two also a “critical” one (aria-required-children). On the home page: 41 places with too little contrast and 48 links without a name (checked on 28 Dec 2026).' } },
         // 12
         { id: 12, station: 'izvestaj', kind: 'gap', source: page, href: U.privacy, what: {
           mk: 'Единствената страница „Privacy Policy“ е непроменет текст од WordPress („Suggested text“, „Our website address is: http://municipality.local“), на англиски. Контакт-формуларот бара име и е-пошта.',
@@ -155,9 +151,9 @@ export const FINDINGS: Findings = {
           mk: "Од девет сајтови на училишта во Аеродром, контакт за заштитено пријавување најдовме на еден („Димитар Влахов“). На пет не најдовме („Блаже Конески“, „Димитар Македонски“, „Браќа Миладиновци“, „Александар Македонски“ и „Ѓорѓија Пулевски“). Три не дозволуваат читање со програма и не се прочитани. Проверено на 22.12.2026.",
           en: "Of nine school sites in Aerodrom, a contact for protected reporting was found on one (Dimitar Vlahov). On five none was found (Blaže Koneski, Dimitar Makedonski, Brakja Miladinovci, Aleksandar Makedonski and Gjorgjija Pulevski). Three do not allow reading by a program and were not read. Checked on 22 December 2026." } },
         // 35
-        { id: 35, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://aerodrom.gov.mk/kontakt/", what: {
-          mk: "Формуларот за контакт нуди тема „Прашање“, но објавени прашања и одговори не најдовме. Проверено на 22.12.2026.",
-          en: "The contact form offers “Question” as a topic, but no published questions and answers were found. Checked on 22 December 2026." } },
+        { id: 35, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 28.12.2026", en: "checked on the page, 28 Dec 2026" }, href: "https://aerodrom.gov.mk/kontakt/", what: {
+          mk: "Преку формуларот за контакт може да се прати порака на една од темите „Урбанизам“, „Образование“, „Животна средина“, „Инфраструктура“ или „Друго“, но објавени прашања и одговори не најдовме. Проверено на 28.12.2026.",
+          en: "The contact form lets a reader send a message under Urbanism, Education, Environment, Infrastructure or Other, but no published questions and answers were found. Checked on 28 December 2026." } },
         // 36
         { id: 36, station: "prashaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://aerodrom.gov.mk/municipality-documents/", what: {
           mk: "Обрасците за барања се датотеки на страницата со документи, а страницата „Е-услуги“ сè уште најавува дека услугите ќе бидат достапни. Дали барање мора да се донесе лично не е проверено.",
@@ -182,4 +178,5 @@ export const FINDINGS: Findings = {
     },
   ],
   walk: [], leftOut: [], ideas: [],
+  withdrawn: [11], // both pages show pictures: maps, an organisation chart and floor plans (28 Dec 2026)
 }

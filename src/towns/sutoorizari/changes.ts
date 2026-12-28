@@ -5,8 +5,10 @@ import type { Changes } from '../../town/types'
  * Written by an unattended run; NOT approved.
  */
 export const CHANGES: Changes = {
-  findings: [],
+  findings: [
+  ],
   method: [
+    { date: '2026-12-28', text: { mk: "Во библиотеката на сајтот сега 687 од 688 слики имаат празен опис (претходно 672 од 673).", en: "In the site’s library 687 of 688 pictures now have an empty description (before 672 of 673)." }, findings: [7] },
     { date: '2026-12-26', text: { mk: 'Во алатката „Каде оди денарот“ лентите кај приходите се исправени: секоја сега е споредена со најголемиот извор. Износите беа точни.', en: 'In the tool “Where the denar goes” the bars for income are corrected: each is now compared with the largest source. The amounts were right.' } },
     { date: '2026-12-26', text: { mk: 'Наод 23 повеќе не наведува процент: анексот само исправа износ што бил погрешно објавен.', en: 'Finding 23 no longer gives a percentage: the annex only corrects an amount that was published wrongly.' }, findings: [23] },
     { date: '2026-12-25', text: { mk: 'Кај 3 наоди е додадено што тие не значат или што не е проверено.', en: '3 findings now say what they do not mean, or what was not checked.' }, findings: [6, 9, 12] },

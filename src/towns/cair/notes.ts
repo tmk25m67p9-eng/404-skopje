@@ -52,7 +52,7 @@ export const FIXES: Record<number, T> = {
   16: {"mk": "Да се објави краток буџет со обични зборови.", "en": "Publish a short budget in plain words."},
   17: {"mk": "Да се додаде 112 видливо на насловната.", "en": "Show 112 clearly on the home page."},
   18: {"mk": "Да се вклучат заглавијата на серверот.", "en": "Turn the headers on at the server."},
-  19: {"mk": "Да се исклучи мерењето или да се праша посетителот.", "en": "Turn the measurement off, or ask the visitor first."},
+  19: {"mk": "Фонтовите да се вчитуваат од самиот сајт или прво да се праша посетителот. Ако мерењето на посети сè уште се користи, и за него прво да се праша.", "en": "Load the fonts from the site itself, or ask the visitor first. If visitor measurement is still used, ask first for that too."},
   20: {"mk": "Да се објави изјава за пристапност.", "en": "Publish an accessibility statement."},
   22: {"mk": "Да се објави буџетот како текст или табела.", "en": "Publish the budget as text or a spreadsheet."},
   51: {"mk": "Кај секоја објава да се додаде датотеката, на двата јазика.", "en": "Attach the file to every entry, in both languages."},

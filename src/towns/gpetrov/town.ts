@@ -136,10 +136,10 @@ const town: Town = {
   "today": {
     "izvestaj": [
       {
-        "big": "4.579 / 4.579",
+        "big": "4.585 / 4.585",
         "label": {
-          "mk": "слики во библиотеката на сајтот немаат опис (alt текст), меѓу прочитаните 5.812 од 5.828 датотеки.",
-          "en": "images in the site’s media library have no description (alt text), among the 5,812 of 5,828 files read."
+          "mk": "прочитани слики во библиотеката на сајтот немаат опис (alt текст) (проверено на 28.12.2026).",
+          "en": "images read in the site’s media library have no description (alt text) (checked on 28 December 2026)."
         },
         "source": {
           "mk": "Преглед на opstinagpetrov.gov.mk, 18.12.2026",
@@ -287,8 +287,8 @@ const town: Town = {
         "site": "opstinagpetrov.gov.mk",
         "href": "https://opstinagpetrov.gov.mk",
         "what": {
-          "mk": "21 збор меша латиница и кирилица (на пр. латинско „o“ во „општина“), па пребарувањето не ги наоѓа",
-          "en": "21 words mix Latin and Cyrillic letters (e.g. a Latin “o” in “општина”), so search misses them"
+          "mk": "Во страниците и во 600-те најнови објави 22 различни зборови мешаат латиница и кирилица (на пр. латинско „o“ во „општина“), па пребарувањето не ги наоѓа",
+          "en": "22 different words in the pages and the newest 600 posts mix Latin and Cyrillic letters (e.g. a Latin “o” in “општина”), so search misses them"
         }
       }
     ]

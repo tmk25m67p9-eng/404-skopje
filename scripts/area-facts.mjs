@@ -20,7 +20,7 @@ const places = site.places.filter((s) => has(`src/towns/${s}/card.json`) && json
 const state = new Map()
 if (places.length) await withTowns(places, async ({ slug, TOWN, load }) => {
   for (const [n, r] of Object.entries(TOWN.recheck?.results ?? {})) state.set(`${slug}/${n}`, r.state)
-  for (const x of (await load('/src/fixed.ts')).repairs(TOWN.changes)) if (x.status === 'fixed') state.set(`${slug}/${x.finding}`, 'fixed')
+  for (const x of (await load('/src/fixed.ts')).repairs(TOWN.changes)) if (x.status === 'fixed' || x.status === 'partly') state.set(`${slug}/${x.finding}`, x.status)
 })
 const all = places.flatMap((slug) => json(`public/towns/${slug}/data/${slug}-findings.json`).findings.filter((f) => state.get(`${slug}/${f.number}`) !== 'fixed').map((f) => ({ ...f, slug })))
 const byKey = new Map(all.map((f) => [`${f.slug}/${f.number}`, f]))
@@ -33,7 +33,7 @@ const patterns = Object.entries(examples.patterns).map(([id, keys]) => {
 
 // What a visitor can try on the home page, and the finding each one stands on: the first in its list that still stands.
 const stateOf = (k) => (byKey.has(k) ? state.get(k) ?? 'not' : undefined)
-const left = Object.entries(examples.tries).map(([id, keys]) => [id, standing(id, id === 'budget' ? keys.filter((k) => has(`src/towns/${k.split('/')[0]}/budget-line.ts`)) : keys, stateOf)])
+const left = Object.entries(examples.tries).map(([id, keys]) => [id, standing(id === 'budget' ? keys.filter((k) => has(`src/towns/${k.split('/')[0]}/budget-line.ts`)) : keys, stateOf)])
 const tries = Object.fromEntries(left.filter(([, keys]) => keys.length).map(([id, [k]]) => { const f = byKey.get(k); return [id, { slug: f.slug, n: f.number }] }))
 
 // The accessibility law over all places: for each duty in the places' law.json, the findings that still stand, and where none was found in what

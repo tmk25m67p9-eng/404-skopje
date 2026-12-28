@@ -1,7 +1,7 @@
 // What the home page of a list of places shows as examples. The list is data, beside the place listed first in site.json:
 // src/towns/<first>/examples.json (without it, the home page has none).
 //
-//   tries     what a visitor can try, each with the findings it stands on. The first that still stands is shown; when it is fixed, the next takes
+//   tries     what a visitor can try, each with the findings it stands on. The first that still stands is shown; when it is fixed or partly fixed, the next takes
 //             its place at the next build, and when none is left the example leaves the page. The first card (`budget`) must always have
 //             backups that make the same point as strongly: a sum that matters to most people is in a published budget, and a search of that file
 //             for its name finds nothing. Each needs its own src/towns/<slug>/budget-line.ts. The build says how many are left.
@@ -16,6 +16,6 @@ export function homeExamples() {
 
 /**
  * Those of `keys` that may still be shown, in order. `state` gives a finding's latest re-check, or undefined when there is no such finding.
- * A fixed one never may. The first card names one file and one sum, so there a finding that has only partly changed steps aside too.
+ * One that is fixed or partly fixed never may. One that has only changed stays, and its card’s words are corrected (decided 28 December 2026).
  */
-export const standing = (id, keys, state) => keys.filter((k) => { const s = state(k); return s && s !== 'fixed' && !(id === 'budget' && s === 'changed') })
+export const standing = (keys, state) => keys.filter((k) => { const s = state(k); return s && !['fixed', 'partly'].includes(s) })

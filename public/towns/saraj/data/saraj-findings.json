@@ -735,10 +735,10 @@
       "area": "K",
       "group": "checklist",
       "service": "budzet",
-      "finding_mk": "Страница со отворени податоци не најдовме на сајтот. Меѓу организациите на националниот портал data.gov.mk ја нема. Проверено на 22.12.2026.",
-      "finding_en": "No open-data page was found on the site. It is not among the organisations on the national portal data.gov.mk. Checked on 22 December 2026.",
-      "source_mk": "проверено на страницата, 22.12.2026",
-      "source_en": "checked on the page, 22 Dec 2026",
+      "finding_mk": "Страница со отворени податоци не најдовме на сајтот. Општината е меѓу организациите на националниот портал data.gov.mk, но таму нема ниту една збирка податоци. Проверено на 28.12.2026.",
+      "finding_en": "No open-data page was found on the site. The municipality is among the organisations on the national portal data.gov.mk, but has no dataset there. Checked on 28 December 2026.",
+      "source_mk": "проверено на страницата, 28.12.2026",
+      "source_en": "checked on the page, 28 Dec 2026",
       "url": "https://saraj.gov.mk/",
       "archive_url": "",
       "limits_mk": "Ова не значи дека општината нема вакви податоци; значи дека не ги најдовме објавени во облик што може да се обработува.",
@@ -748,7 +748,7 @@
       "context_mk": "",
       "context_en": "",
       "context_source": "",
-      "source_date": "2026-12-22",
+      "source_date": "2026-12-28",
       "register_checked": "2026-12-18"
     },
     {

@@ -31,7 +31,7 @@ export const ROWS: Record<number, Row> = {
   16: [3, 'privacy', 'wrong', 85, 'H', h('Фонтови и код од надвор се вчитуваат пред избор', 'Outside fonts and code load before any choice')],
   17: [2, 'websites', 'not-found', 80, 'A', h("Нема изјава за пристапност на сајтот", "The site has no accessibility statement")], // ACC-05, not reviewed
   20: [2, "rights", "out-of-date", 85, "K", h("Отворените податоци за буџетот се од 2021", "The open budget data is from 2021")], // OPD-02, not reviewed
-  21: [1, "rights", "not-found", 78, "G"], // RTK-04, not reviewed
+  21: [2, "rights", "not-found", 78, "G", h("Нема телефон за лицето за информации, а список на информации не најдовме", "No telephone for the information officer, and no list of information found")], // RTK-04, not reviewed
   22: [1, "rights", "only-part", 82, "G"], // ACT-03, not reviewed
   23: [1, "schools", "not-found", 85, "G"], // ACT-04, not reviewed
 }

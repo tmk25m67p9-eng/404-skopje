@@ -107,9 +107,9 @@ export const FINDINGS: Findings = {
         { id: 11, station: 'izvestaj', kind: 'mistake', source: auto, href: U.home, what: {
           mk: 'На насловната, автоматската проверка најде седум прекршени правила за пристапност, од кои три се сериозни: слаб контраст на 22 места, 29 линкови без име и рамка без наслов. На останатите четири тестирани страници се прекршени по четири правила, меѓу нив слаб контраст и линкови без име.',
           en: 'On the home page the automatic check found seven broken accessibility rules, three of them serious: weak contrast in 22 places, 29 links with no name and a frame with no title. On the other four pages tested, four rules each are broken, among them weak contrast and links with no name.' } },
-        { id: 12, station: 'izvestaj', kind: 'mistake', source: api, href: U.home, what: {
-          mk: 'Од 45 слики на насловната, 40 немаат опис (alt текст), а од 12-те слики што се и линкови, 10 немаат опис. Во библиотеката на сајтот ниту една од 4.579 прочитани слики нема опис. Покрај секоја од тие 10 има текстуален линк, но читачот на екран наидува и на линк без име.',
-          en: 'Of the 45 pictures on the home page, 40 have no description (alt text), and of the 12 pictures that are also links, 10 have none. In the site’s library none of the 4,579 pictures read has a description. Each of those 10 has a text link beside it, but a screen reader also meets a link with no name.' } },
+        { id: 12, station: 'izvestaj', kind: 'mistake', source: { mk: 'јавниот API на сајтот и преглед на страниците, 28.12.2026', en: 'the site’s public API and a check of its pages, 28 Dec 2026' }, href: U.home, what: {
+          mk: 'Од 45 слики на насловната, 40 немаат опис (alt текст), а од 15-те слики што се и линкови, 13 немаат опис: десет плочки и трите слики кај вестите. Во библиотеката на сајтот ниту една од 4.585 прочитани слики нема опис. За секоја од тие 13 има и текстуален линк до истата страница, но читачот на екран наидува и на линк без име.',
+          en: 'Of the 45 pictures on the home page, 40 have no description (alt text), and of the 15 pictures that are also links, 13 have none: ten tiles and the three news pictures. In the site’s library none of the 4,585 pictures read has a description. Each of those 13 also has a text link to the same page, but a screen reader also meets a link with no name.' } },
         { id: 13, station: 'izvestaj', kind: 'mistake', source: auto, href: U.home, what: {
           mk: 'Сајтот е на македонски, а се означува како англиски (lang="en-US"). Читачите на екран го читаат со англиски глас. Истото се гледа на сите пет тестирани страници.',
           en: 'The site is in Macedonian but marked as English (lang="en-US"). Screen readers read it with an English voice. The same shows on all five pages tested.' } },
@@ -119,9 +119,9 @@ export const FINDINGS: Findings = {
         { id: 15, station: 'izvestaj', kind: 'mistake', source: auto, href: U.home, what: {
           mk: 'Насловната пренесува околу 5,0 MB (88 барања, четири слики над прагот), а прагот е 3 MB. На бавна врска на телефон тоа значи долго чекање.',
           en: 'The home page transfers about 5.0 MB (88 requests, four images above the limit), and the limit is 3 MB. On a slow phone connection that means a long wait.' } },
-        { id: 16, station: 'izvestaj', kind: 'mistake', source: auto, href: U.home, what: {
-          mk: 'Во текстот на страниците има 21 збор што мешаат латински и кирилични букви (на пример латинско „o“ во „општина“), па пребарувањето не ги наоѓа.',
-          en: 'The text of the pages has 21 words that mix Latin and Cyrillic letters (for example a Latin “o” in “општина”), so search does not find them.' } },
+        { id: 16, station: 'izvestaj', kind: 'mistake', source: { mk: 'автоматско читање (axe-core, заглавија), 28.12.2026', en: 'automatic reading (axe-core, headers), 28 Dec 2026' }, href: U.home, what: {
+          mk: 'Во страниците и во 600-те најнови објави има 22 различни зборови што мешаат латински и кирилични букви (на пример латинско „o“ во „општина“), па пребарувањето не ги наоѓа.',
+          en: 'The pages and the newest 600 posts have 22 different words that mix Latin and Cyrillic letters (for example a Latin “o” in “општина”), so search does not find them.' } },
         { id: 17, station: 'izvestaj', kind: 'mistake', source: brw, href: U.home, what: {
           mk: 'Делови од сајтот остануваат на англиски: „Home“ во патеката на секоја страница, „By“ и „Share“ кај веста, „Download“ кај документите, а алатката за пристапност е на англиски („Accessibility modes“, „Epilepsy Safe Mode“).',
           en: 'Parts of the site stay in English: “Home” in every page’s breadcrumb, “By” and “Share” on news posts, “Download” on documents, and the accessibility tool is in English (“Accessibility modes”, “Epilepsy Safe Mode”).' } },
@@ -167,17 +167,17 @@ export const FINDINGS: Findings = {
       // added 22 Dec 2026 from the shared question list; at the end, so that no earlier finding changes its number. NOT reviewed.
       id: 'checklist', title: { mk: 'Прашања од заедничкиот список', en: 'Questions from the shared list' }, items: [
         // 39
-        { id: 39, station: "budzet", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://opstinagpetrov.gov.mk/", what: {
-          mk: "Страница со отворени податоци не најдовме на сајтот. Меѓу организациите на националниот портал data.gov.mk ја нема. Проверено на 22.12.2026.",
-          en: "No open-data page was found on the site. It is not among the organisations on the national portal data.gov.mk. Checked on 22 December 2026." } },
+        { id: 39, station: "budzet", kind: "gap", source: { mk: "проверено на страницата, 28.12.2026", en: "checked on the page, 28 Dec 2026" }, href: "https://opstinagpetrov.gov.mk/finansii/budhet/", what: {
+          mk: "Посебна страница со отворени податоци не најдовме. На страницата „Буџет“ има три CSV-датотеки: приходи и расходи за 2021 и расходи за 2022. Општината е меѓу организациите на националниот портал data.gov.mk, но таму нема ниту една збирка податоци. Проверено на 28.12.2026.",
+          en: "No separate open-data page was found. The “Budget” page has three CSV files: revenue and spending for 2021 and spending for 2022. The municipality is among the organisations on the national portal data.gov.mk, but has no dataset there. Checked on 28 December 2026." } },
         // 40
         { id: 40, station: "sovet", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://opstinagpetrov.gov.mk/sovet-2/pokana-i-dneven-red-za-sednitsa-sovet/", what: {
           mk: "Записници од седниците на Советот не најдовме. Страницата за седниците нуди само решенија за свикување. Проверено на 22.12.2026.",
           en: "No minutes of the Council’s sessions were found. The sessions page offers only the decisions that call a session. Checked on 22 December 2026." } },
         // 41
-        { id: 41, station: "sovet", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://opstinagpetrov.gov.mk/sovet-2/", what: {
-          mk: "Страницата за Советот ги наведува 23-те советници само по име, без е-пошта или друг контакт. Проверено на 22.12.2026.",
-          en: "The Council page lists the 23 councillors by name only, with no e-mail or other contact. Checked on 22 December 2026." } },
+        { id: 41, station: "sovet", kind: "gap", source: { mk: "проверено на сајтот, 28.12.2026", en: "checked on the site, 28 Dec 2026" }, href: "https://opstinagpetrov.gov.mk/sovet-2/", what: {
+          mk: "Службените е-адреси на 23-те советници се на насловната. Страницата за Советот ги наведува советниците само по име, а страницата „Контакти на вработени“ е празна, па кој ги бара таму не ги наоѓа. Проверено на 28.12.2026.",
+          en: "The official e-mail addresses of the 23 councillors are on the home page. The Council page lists the councillors by name only, and the page “Контакти на вработени” (staff contacts) is empty, so someone looking there will not find them. Checked on 28 December 2026." } },
         // 42
         { id: 42, station: "izvestaj", kind: "gap", source: { mk: "проверено на сајтовите на училиштата, 22.12.2026", en: "checked on the schools’ websites, 22 Dec 2026" }, href: "https://oumirceacev.edu.mk/", what: {
           mk: "На сајтовите на „Мирче Ацев“ и „Јоаким Крчоски“ не најдовме контакт за заштитено пријавување. Другите училишта во Ѓорче Петров не се проверени за ова. Проверено на 22.12.2026.",

@@ -36,11 +36,6 @@ export const SEVERITY: NonNullable<Town['severity']> = {
     why: { mk: 'Слеп човек што користи читач на екран слуша „линк“ или „слика“ без да знае каде води или што покажува, па не може да ги користи тие делови од насловната.', en: 'A blind person using a screen reader hears “link” or “image” without knowing where it leads or what it shows, and cannot use those parts of the home page.' },
     who: { mk: 'Слепите и слабовидните жители.', en: 'Blind and low-vision residents.' },
   },
-  21: {
-    headline: { mk: "Не најдовме кој одговара за барања за информации", en: "We did not find who answers information requests" },
-    why: { mk: "Кој сака да побара информација од Градот не знае кому да му го испрати барањето.", en: "Someone who wants to request information from the City does not know whom to send the request to." },
-    who: { mk: "Жителите и новинарите што бараат информации.", en: "Residents and journalists who ask for information." },
-  },
   22: {
     headline: { mk: "Не пишува каде надвор од институцијата се пријавува корупција", en: "The site does not say where outside the institution to report corruption" },
     why: { mk: "Кој пријавува корупција во општината треба да знае и кому надвор од неа може да се обрати.", en: "Someone reporting corruption in the municipality needs to know whom outside it they can turn to." },

@@ -5,7 +5,7 @@
   "claim": "The 2024 budget (19 pages), the newest on the site’s “Budget” list, is a scanned document: not one of its 19 pages has searchable text. The budget calendar (1 p",
   "certainty": 92,
   "how_checked": "documents downloaded from the site and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the 2024 budget (19 pages) and the calendar (1 page) have no text; text copied from the 2026 draft (6 pages) comes out broken (“T~”)."
  },
  {
   "kind": "finding",
@@ -13,7 +13,7 @@
   "claim": "The 2024 final account (6 pages), the newest on the Albanian list (on the Macedonian list the newest is for 2021), is a scanned document: no page has searchable",
   "certainty": 92,
   "how_checked": "documents downloaded from the site and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the 2024 final account (6 pages) has no text; newest on the Albanian list, the Macedonian list ends at 2021."
  },
  {
   "kind": "finding",
@@ -21,7 +21,7 @@
   "claim": "The “Budget” list in the menu ends with the 2024 budget. We found no adopted budget for 2025 or 2026 on the site. The drafts for 2025 (16 Dec 2024) and 2026 (19",
   "certainty": 65,
   "how_checked": "the site’s page list and the pages opened, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 24 Dec 2026: still the case. The menus, posts and files were checked in Macedonian and Albanian."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the “Budget” list ends with 2024; no adopted budget for 2025 or 2026 found. The “Finance” page has no content and gazette no. 33 of 19 Feb 2025 lists no budget in its contents."
  },
  {
   "kind": "finding",
@@ -29,7 +29,7 @@
   "claim": "In the menu, the entry “Llogaria Përfundimtare 2018” (final account 2018) opens a 2-page document containing text of the municipality’s Statute, not a final acc",
   "certainty": 90,
   "how_checked": "documents downloaded from the site and read, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -37,7 +37,7 @@
   "claim": "The national procurement portal lists 91 concluded contracts for the Municipality of Saraj, about 919 million denars in all (from 2023 on). The “Public procurem",
   "certainty": 90,
   "how_checked": "e-nabavki.gov.mk, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -45,7 +45,7 @@
   "claim": "The category “Gazeta zyrtare” (official gazette) lists 43 posts (the category’s own counter shows 47). The newest is “Gazeta zyrtare no. 33” of 19 Feb 2025; the",
   "certainty": 75,
   "how_checked": "the site’s page list and the pages opened, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -53,7 +53,7 @@
   "claim": "We found no agenda, minutes or recording of a Council session. Sessions appear only as short news items (“Sot u mbajt mbledhja e 30-të e këshillit komunal”). Th",
   "certainty": 70,
   "how_checked": "the site’s page list and the pages opened, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: no agenda, minutes or recording of a session found; sessions appear only as short news."
  },
  {
   "kind": "finding",
@@ -61,7 +61,7 @@
   "claim": "Five published pages have no text: “Finansat” (Finance), “Formulare” (Forms), “Ndërmarja Publike Komunale” (public utility company), “Potenciali i komunës” and ",
   "certainty": 90,
   "how_checked": "the site’s page list and the pages opened, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -69,7 +69,7 @@
   "claim": "At the foot of the inner pages we opened (not the home page) there is an English message from a plugin: “Please set your weather API key”, with a link to the si",
   "certainty": 90,
   "how_checked": "the page’s requests in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -77,7 +77,7 @@
   "claim": "The page “Raporto probleme” contains only the form’s code in the wrong kind of quotation marks ([contact-form-7 id=”1647” …]), so the form does not appear. A se",
   "certainty": 85,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -85,7 +85,7 @@
   "claim": "The automatic browser check found accessibility-rule failures on all five pages tested: 10 rules on the home page (2 critical) and 13 on each of the four inner ",
   "certainty": 85,
   "how_checked": "automatic check in a browser (axe-core 4.14.1), 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the home page fails 10 rules (2 critical), the inner pages 13 each; 17 nameless links, unlabelled search box, no h1, zoom blocked."
  },
  {
   "kind": "finding",
@@ -93,7 +93,7 @@
   "claim": "We found no accessibility statement. The home page’s code contains no word on the subject.",
   "certainty": 75,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -101,7 +101,7 @@
   "claim": "The home page transfers from 5.2 MB (139 requests) to 7.5 MB (183 requests): two measurements on the same day gave different amounts.",
   "certainty": 85,
   "how_checked": "the page’s requests in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -109,7 +109,7 @@
   "claim": "On the Macedonian home page three words mix Latin and Cyrillic letters: “Галеријa” (Latin “a”), “Eколошки” and “Aкциски” (Latin first letter). A search for thes",
   "certainty": 85,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -117,7 +117,7 @@
   "claim": "On the inner Macedonian pages English template text remains: “Home” in the breadcrumb (the mayor’s page and “Rreth nesh”) and the date “July 10, 2024” (the mayo",
   "certainty": 85,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: “Home” and “July 10, 2024” still stand on the inner Macedonian pages, not on the home page."
  },
  {
   "kind": "finding",
@@ -125,7 +125,7 @@
   "claim": "We found no 112 number, warning or emergency information on the home page.",
   "certainty": 90,
   "how_checked": "page checked, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026 in a browser: the home page shows no “112”, in its text or its pictures."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): same."
  },
  {
   "kind": "finding",
@@ -133,7 +133,7 @@
   "claim": "On opening, the home page sends requests to Facebook (connect.facebook.net, www.facebook.com and several fbcdn addresses, about 30 in all) and to Google Fonts; ",
   "certainty": 80,
   "how_checked": "the page’s requests in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -141,7 +141,7 @@
   "claim": "The site does not send Strict-Transport-Security, Content-Security-Policy or Referrer-Policy.",
   "certainty": 90,
   "how_checked": "check of addresses and headers, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -149,7 +149,7 @@
   "claim": "On the home page 17 links have no name, among them the pictures that lead to e-services (cadastre, building permit, building land, e-urbanism and e-procurement)",
   "certainty": 80,
   "how_checked": "automatic check in a browser (axe-core 4.14.1), 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: 17 nameless links on the home page, 4 links and the search button on inner pages; both language links read “Switch to”."
  },
  {
   "kind": "finding",
@@ -157,7 +157,7 @@
   "claim": "Tried with the keyboard alone on 19 December 2026. Menu: a submenu opens when its name is chosen, but nothing shows which of its entries is chosen. The link to ",
   "certainty": 85,
   "how_checked": "tried with the keyboard alone, by a script in a browser, 19 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -165,15 +165,15 @@
   "claim": "No quarterly reports on carrying out the budget were found: not in the menu, on the pages read or in the posts since December 2022. Checked on 22 December 2026.",
   "certainty": 85,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
   "n": 31,
-  "claim": "No open-data page was found on the site. It is not among the organisations on the national portal data.gov.mk. Checked on 22 December 2026.",
+  "claim": "No open-data page was found on the site. The municipality is among the organisations on the national portal data.gov.mk, but has no dataset there. Checked on 28",
   "certainty": 80,
-  "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "how_checked": "checked on the page, 28 Dec 2026",
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: Corrected: listed on data.gov.mk with no dataset."
  },
  {
   "kind": "finding",
@@ -181,7 +181,7 @@
   "claim": "No page for reporting corruption was found. The integrity documents we found are a risk plan and an integrity policy. Checked on 22 December 2026.",
   "certainty": 80,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: no page for reporting corruption found; the posts on the person receiving whistleblower reports name no body outside the municipality."
  },
  {
   "kind": "finding",
@@ -189,7 +189,7 @@
   "claim": "At six of the nine schools in Saraj no contact for protected reporting was found on the pages read. The sites of the other three do not open. Each one is in the",
   "certainty": 80,
   "how_checked": "checked on the schools’ websites, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: no contact found on six school sites; the other three addresses still do not open (domain not found)."
  },
  {
   "kind": "finding",
@@ -197,7 +197,7 @@
   "claim": "A question to the mayor can be sent on “Pyetje për Kryetarin”, but no published questions and answers were found. Checked on 22 December 2026.",
   "certainty": 78,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -205,7 +205,7 @@
   "claim": "The forms page offers the requests as files to download (PDF and Word). Whether they must be brought in person was not checked.",
   "certainty": 80,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the forms page offers requests as PDF and Word files; there is no form to send a request."
  },
  {
   "kind": "finding",
@@ -213,7 +213,7 @@
   "claim": "The Council’s Rules of Procedure are a file of 30 pages in Macedonian and Albanian. No page has searchable text: they are pictures of a printed document. The fi",
   "certainty": 92,
   "how_checked": "the file was read, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -221,7 +221,7 @@
   "claim": "Contract 06283/2023 (water supply for Rashche and nearby villages, concluded on 26 June 2023) was increased from 172,055,515 to 198,335,605 denars: 15% more; th",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 24 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: changed. Read a second time on the portal on 24 Dec 2026. The text is corrected."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -229,7 +229,7 @@
   "claim": "Contract 11519/2024 (paving of local streets (2024), concluded on 26 August 2024) was increased by an annex from 21,240,000 to 25,469,988 denars: 20% more, and ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -237,7 +237,7 @@
   "claim": "Contract 02081/2024 (the Dolno to Gorno Svilare road, concluded on 26 March 2024) had its value amended 2 times: from 75,907,002 to 79,801,585 denars (dated 20 ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on saraj.gov.mk."
  },
  {
   "kind": "finding",
@@ -245,7 +245,7 @@
   "claim": "Contract 21883/2023 (printing services, concluded on 22 December 2023) was entered at 5,788 denars, and the annex corrects the amount to 708,000 denars, the sam",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -253,7 +253,7 @@
   "claim": "Contract 03669/2025 (supervision of infrastructure works, concluded on 25 March 2025) was increased by an annex from 1,770,000 to 2,124,000 denars: 20% more, an",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -261,7 +261,7 @@
   "claim": "Contract 04065/2025 (paving of local streets (2025), concluded on 8 April 2025) was increased by an annex from 29,500,000 to 35,400,000 denars: 20% more, and ab",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. We again found no mention of the amendment today in the pages, news or file names on saraj.gov.mk."
  },
  {
   "kind": "finding",
@@ -269,7 +269,7 @@
   "claim": "Contract 16358/2025 (the retaining wall in Glumovo, concluded on 24 September 2025) was amended 2 times: from 17,041,821 to 17,784,041 denars (dated 4 November ",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -277,6 +277,6 @@
   "claim": "Contract 16464/2025 (the road in Rashche, concluded on 6 October 2025) was increased by an annex from 20,615,618 to 24,886,038 denars: 21% more; the estimated v",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and saraj.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  }
 ]

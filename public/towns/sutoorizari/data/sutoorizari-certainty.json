@@ -5,7 +5,7 @@
   "claim": "Of the three budget files read, only 5 pages, all in the second 2026 revision, have text that a Cyrillic search can find. The 2026 budget (72 pages) is a scan: ",
   "certainty": 88,
   "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the 2026 budget (72 pages) has no text on any page; 78 of 83 pages of the second revision have none; the 2025 budget has 3 pictures and 29 pages of Latin codes."
  },
  {
   "kind": "finding",
@@ -13,7 +13,7 @@
   "claim": "The 2025 final account (73 pages) has no text that a Cyrillic search can find: 3 pages are readable and 70 hold text only as Latin codes from an old font (“BILA",
   "certainty": 88,
   "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the 2025 final account has 73 pages; almost all its text is Latin codes, and only a few pages are readable in Cyrillic."
  },
  {
   "kind": "finding",
@@ -21,7 +21,7 @@
   "claim": "Of two 2026 gazette issues read, the October issue (202 pages) has 96 pages that are pictures with no text, and issue 09 (6 pages, published in July) has one. I",
   "certainty": 82,
   "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: in the October gazette 96 of 202 pages have no text, and in issue 09 one of 6."
  },
  {
   "kind": "finding",
@@ -29,7 +29,7 @@
   "claim": "The municipality’s Statute, linked from the home page as a PDF, has 19 pages and none has text: it is all a scan. The Council’s rules of procedure were not read",
   "certainty": 90,
   "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -37,7 +37,7 @@
   "claim": "The two quarterly reports read (first quarter 2026 and fourth quarter 2025) have 4 pages each and all 8 are pictures with no text. The newest listed is for the ",
   "certainty": 80,
   "how_checked": "documents downloaded from the site and counted, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -45,15 +45,15 @@
   "claim": "On the national procurement portal the Municipality of Šuto Orizari has 105 concluded contracts worth about 445 million denars in all; the largest part (about 2",
   "certainty": 92,
   "how_checked": "e-nabavki.gov.mk, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): not checked."
  },
  {
   "kind": "finding",
   "n": 7,
-  "claim": "On the home page 9 of 15 pictures have no description (alt) and 9 links have no name. Of the 673 pictures in the site’s media library, 672 have an empty descrip",
+  "claim": "On the home page 9 of 15 pictures have no description (alt) and 9 links have no name. Of the 688 pictures in the site’s media library, 687 have an empty descrip",
   "certainty": 88,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 22 Dec 2026: still the case."
+  "double_check": "2026-12-28: changed. Checked on 28 Dec 2026: 9 of 15 home-page pictures have no description and 9 links no name; in the library 687 of 688 pictures now have an empty description. The calendar and the structure are still pictures without one."
  },
  {
   "kind": "finding",
@@ -61,7 +61,7 @@
   "claim": "The home page does not pass the automatic accessibility rules: 7 rules fail, three of them “serious” (too little contrast in 14 places, a frame with no name, li",
   "certainty": 90,
   "how_checked": "automatic check in a browser (axe-core), 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the home page fails 7 rules, 3 of them serious (contrast in 14 places)."
  },
  {
   "kind": "finding",
@@ -69,7 +69,7 @@
   "claim": "13 pages left over from the site template are publicly open: “Sample Page”, “About us”, “Contact us” (with a Los Angeles address) and “Home 2” to “Home 10” and ",
   "certainty": 92,
   "how_checked": "checked on the page, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): changed."
  },
  {
   "kind": "finding",
@@ -77,7 +77,7 @@
   "claim": "The English home page (“Home 1 – English”) is empty: it shows only a title. The site offers the language “en”; Albanian and Romani are not offered.",
   "certainty": 88,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -85,7 +85,7 @@
   "claim": "The address http://sutoorizari.gov.mk/ opens the home page with no secure connection and no redirect to https://. The home page also has three links that start ",
   "certainty": 90,
   "how_checked": "the site’s response headers, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: http:// opens the home page with no redirect; the home page has three http:// links."
  },
  {
   "kind": "finding",
@@ -93,7 +93,7 @@
   "claim": "The site’s response has no Strict-Transport-Security (HSTS) header, nor X-Frame-Options, X-Content-Type-Options or Referrer-Policy. A Content-Security-Policy he",
   "certainty": 88,
   "how_checked": "the site’s response headers, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: no Strict-Transport-Security, X-Frame-Options, X-Content-Type-Options or Referrer-Policy; a Content-Security-Policy is present."
  },
  {
   "kind": "finding",
@@ -101,7 +101,7 @@
   "claim": "On a first visit the home page transfers 3.5 to 4.0 MB (two measurements) in about 100 requests, more than 3 MB.",
   "certainty": 85,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): changed."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the home page transferred about 3.6 MB in about 100 requests."
  },
  {
   "kind": "finding",
@@ -109,7 +109,7 @@
   "claim": "The home page, on a first visit and before any choice, sends requests to six outside hosts, among them Facebook (19 requests to facebook.com and fbcdn.net). We ",
   "certainty": 82,
   "how_checked": "checked in a browser, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Checked on 28 Dec 2026: the home page still connects to outside hosts, among them Facebook. The number of hosts and requests differs by one and may depend on the visit, so the text is not changed. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -117,7 +117,7 @@
   "claim": "The “Contact” page gives a yahoo.com address for a head of a department and gmail.com addresses for two more people, one of them the official for free access to",
   "certainty": 90,
   "how_checked": "checked on the page, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: “Contact” has one yahoo.com address and two gmail.com ones, among them the free-access officer’s."
  },
  {
   "kind": "finding",
@@ -125,7 +125,7 @@
   "claim": "The “Sessions” page holds only four documents from the “25th session / 2020” and was last changed on 3 Feb 2025. An invitation to the tenth session (22 Oct 2026",
   "certainty": 78,
   "how_checked": "checked on the page, 18 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): same."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (18.12.2026): same."
  },
  {
   "kind": "finding",
@@ -133,7 +133,7 @@
   "claim": "Tried with the keyboard alone on 19 December 2026. Menu: the drop-down menus do not open with Enter, space or the down arrow; Tab moves to the next name, so the",
   "certainty": 85,
   "how_checked": "tried with the keyboard alone, by a script in a browser, 19 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the drop-down menus do not open with Enter, space or the arrow; a link to a budget document shows no focus; there is no search and no form."
  },
  {
   "kind": "finding",
@@ -141,7 +141,7 @@
   "claim": "On 19 December 2026 we looked through the links on the home page and tried the search addresses for “пристапност”, “pristapnost” and “accessibility”. We found n",
   "certainty": 72,
   "how_checked": "a search of the site, by a script, 19 Dec 2026",
-  "double_check": "2026-12-21: not. The cited page answered (200) on 21 Dec 2026, but the figures and content in the finding were not read again, so it is not marked “same”. Earlier (18.12.2026): not."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: we found no accessibility statement on the home page or by searching the site’s content."
  },
  {
   "kind": "finding",
@@ -149,7 +149,7 @@
   "claim": "The “Open data” page says there are no documents at the moment. It is not among the organisations on the national portal data.gov.mk. Checked on 22 December 202",
   "certainty": 92,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: not. Not this week’s turn. Earlier (21.12.2026): not checked."
  },
  {
   "kind": "finding",
@@ -157,7 +157,7 @@
   "claim": "The 10th session of the Council was held on 22 October 2026, and the site announced it one day earlier, on 21 October 2026. It was called on 15 October 2026.",
   "certainty": 85,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the post of 21 Oct 2026 announces the 10th session for 22 Oct 2026, called on 15 Oct 2026."
  },
  {
   "kind": "finding",
@@ -165,7 +165,7 @@
   "claim": "The page of the Council’s members gives names only, with no e-mail or other contact. Checked on 22 December 2026.",
   "certainty": 90,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the councillors’ page gives names and photos only, no contact."
  },
  {
   "kind": "finding",
@@ -173,7 +173,7 @@
   "claim": "The integrity pages give an authorised person at the municipality and forms. The home page has a picture “Report corruption” with the number 080052222, but it d",
   "certainty": 78,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 23 Dec 2026: still the case. The picture with the number is on the home page and has no link."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the integrity pages give a person at the municipality and forms, no outside body; the picture with 080052222 has no link."
  },
  {
   "kind": "finding",
@@ -181,7 +181,7 @@
   "claim": "The page on free access to information has yearly reports up to 2025 and forms, but no list of the information the municipality holds. The information officer i",
   "certainty": 85,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the page has yearly reports up to 2025 and forms, but no list of information."
  },
  {
   "kind": "finding",
@@ -189,7 +189,7 @@
   "claim": "On the site of the secondary school Shaip Jusuf no contact for protected reporting was found. No sites of the other schools were found. Checked on 22 December 2",
   "certainty": 75,
   "how_checked": "checked on the schools’ websites, 22 Dec 2026",
-  "double_check": "2026-12-21: same. Checked on 23 Dec 2026: 22 pages of the Shaip Jusuf site still show no such contact. The files were not opened."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: 25 pages of the Shaip Jusuf site show no such contact; the pages about the other schools link to no sites of theirs."
  },
  {
   "kind": "finding",
@@ -197,7 +197,7 @@
   "claim": "The urban-planning forms are 13 Word files to download. No request that is filled in and sent online was found, apart from the national building-permit system. ",
   "certainty": 80,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the page has 13 Word files to download."
  },
  {
   "kind": "finding",
@@ -205,7 +205,7 @@
   "claim": "No page or form for reporting a local problem was found in the menu or on the home page. Checked on 22 December 2026.",
   "certainty": 82,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: there is no page or form for reporting a problem in the menu or on the home page."
  },
  {
   "kind": "finding",
@@ -213,7 +213,7 @@
   "claim": "The emergency number 112 was not found on the home page, in the text or in the pictures. Checked in a browser on 22 December 2026.",
   "certainty": 90,
   "how_checked": "checked in a browser, by a script, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: 112 is not on the home page, in the text or the pictures."
  },
  {
   "kind": "finding",
@@ -221,7 +221,7 @@
   "claim": "The adoption of the 2026 budget was posted as news on 26 December 2025. For the second revision, which is on the site as a file, no post was found. Checked on 2",
   "certainty": 80,
   "how_checked": "checked on the page, 22 Dec 2026",
-  "double_check": "2026-12-21: not. Not checked a second time; the first reading was on 22 Dec 2026."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: there is a post of 26 Dec 2025 about the 2026 budget; we found none about the second revision, which is on the site as a file."
  },
  {
   "kind": "finding",
@@ -229,7 +229,7 @@
   "claim": "Contract 10508/2023 (the square, concluded on 10 August 2023) was increased by an annex from 1,993,997 to 2,392,796 denars: 20% more, and above the estimated va",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. The site search on sutoorizari.gov.mk for “annex” still does not show this amendment today."
  },
  {
   "kind": "finding",
@@ -237,7 +237,7 @@
   "claim": "Contract 00539/2024 (the authors’ agency (2024), concluded on 19 March 2024) was increased by an annex from 5,994,400 to 7,193,280 denars: 20% more, and above t",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -245,7 +245,7 @@
   "claim": "Contract 00554/2024 (fuel and oil (2024), concluded on 13 February 2024) was increased by an annex from 599,999 to 720,000 denars: 20% more, and above the estim",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -253,7 +253,7 @@
   "claim": "Contract 11630/2024 (the authors’ agency, second tender (2024), concluded on 29 August 2024) was increased by an annex from 4,000,000 to 4,799,999 denars: 20% m",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -261,7 +261,7 @@
   "claim": "Contract 22441/2024 (Metohiska Street, concluded on 21 February 2025) was published at 898,472 denars, and the annex corrects the amount to 1,491,086 denars; th",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. The site search on sutoorizari.gov.mk for “annex” still does not show this amendment today."
  },
  {
   "kind": "finding",
@@ -269,7 +269,7 @@
   "claim": "Contract 06012/2025 (fuel and oil (2025), concluded on 22 May 2025) was increased by an annex from 1,500,000 to 1,799,999 denars: 20% more, and above the estima",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -277,7 +277,7 @@
   "claim": "Contract 13544/2025 (Ovchepolska Street, branch 1, concluded on 1 September 2025) was increased by an annex from 2,031,749 to 2,422,773 denars: 19% more, and ab",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -285,7 +285,7 @@
   "claim": "Contract 21950/2025 (Ovchepolska Street, branch 2, concluded on 22 January 2026) was increased by an annex from 3,587,918 to 4,117,284 denars: 15% more, and abo",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  },
  {
   "kind": "finding",
@@ -293,7 +293,7 @@
   "claim": "The contract for the first part of procurement 14469/2026 (drawing up the urban plan for a cemetery, concluded on 17 September 2026) was increased by an annex f",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal; read once."
+  "double_check": "2026-12-28: same. Checked on 28 Dec 2026: the notices on the procurement portal were opened and the amounts and dates are as the finding says. The annex is still published on the municipality's website today as a PDF; the file was not read for the amounts."
  },
  {
   "kind": "finding",
@@ -301,6 +301,6 @@
   "claim": "Contract 00939/2026 (the authors’ agency (2026), concluded on 25 March 2026) was increased by an annex from 14,000,000 to 16,800,000 denars: 20% more, and above",
   "certainty": 95,
   "how_checked": "e-nabavki.gov.mk, contract amendment notice, 25 Dec 2026, and sutoorizari.gov.mk, 20 Dec 2026",
-  "double_check": "2026-12-21: not. Added on 20 December 2026 from the portal. The portal record was read again on 25 December 2026; the institution’s own site was not searched again."
+  "double_check": "2026-12-28: not. Not this week’s turn."
  }
 ]

@@ -80,8 +80,8 @@ export const FINDINGS: Findings = {
       id: 'website', title: { mk: 'Сајтот', en: 'The website' }, items: [
         // 7
         { id: 7, station: 'izvestaj', kind: 'gap', source: browser, href: U.home, what: {
-          mk: 'На насловната 9 од 15 слики немаат опис (alt), а 9 линкови немаат име. Од 673 слики во библиотеката на сајтот, 672 имаат празен опис. „Календар на културни настани“ и „Структура“ (организациска шема) се по една слика со празен опис: содржината ја има само како слика.',
-          en: 'On the home page 9 of 15 pictures have no description (alt) and 9 links have no name. Of the 673 pictures in the site’s media library, 672 have an empty description. “Calendar of cultural events” and “Structure” (the organisation chart) are each a single picture with an empty description: the content exists only as a picture.' } },
+          mk: 'На насловната 9 од 15 слики немаат опис (alt), а 9 линкови немаат име. Од 688 слики во библиотеката на сајтот, 687 имаат празен опис. „Календар на културни настани“ и „Структура“ (организациска шема) се по една слика со празен опис: содржината ја има само како слика.',
+          en: 'On the home page 9 of 15 pictures have no description (alt) and 9 links have no name. Of the 688 pictures in the site’s media library, 687 have an empty description. “Calendar of cultural events” and “Structure” (the organisation chart) are each a single picture with an empty description: the content exists only as a picture.' } },
         // 8
         { id: 8, station: 'izvestaj', kind: 'gap', source: auto, href: U.home, what: {
           mk: 'Насловната страница не ги поминува автоматските правила за пристапност: 7 правила паѓаат, меѓу нив три „сериозни“ (премалку контраст на 14 места, рамка без име, линкови без име). Тестирана е само насловната.',

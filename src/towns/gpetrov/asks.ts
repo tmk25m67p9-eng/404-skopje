@@ -18,6 +18,6 @@ export const ASKS: Record<number, T> = {
   12: a('(1) која служба го одржува сајтот на општината; (2) дали постои план или рок сликите да добијат опис за читачи на екран; (3) договорот за одржување на сајтот, ако постои.', '(1) which unit maintains the municipality’s website; (2) any plan or deadline for giving the pictures a description for screen readers; (3) the contract for maintaining the site, if one exists.'),
   25: a('(1) актот или планот за известување на жителите при итни случаи; (2) која служба објавува предупредувања на сајтот; (3) предупредувањата објавени во 2026.', '(1) the act or plan for informing residents in emergencies; (2) which unit publishes warnings on the website; (3) the warnings published in 2026.'),
   40: a("Записниците од седниците на Советот во 2026 година.", "The minutes of the Council’s sessions in 2026."),
-  41: a("1. Имаат ли сите советници службена е-пошта? 2. Кога ќе се објават адресите?", "1. Do all councillors have an official e-mail address? 2. When will the addresses be published?"),
+  41: a("1. Ќе се додадат ли адресите на советниците на страницата за Советот и на „Контакти на вработени“? 2. Кога?", "1. Will the councillors’ addresses be added to the Council page and the staff contacts page? 2. When?"),
   42: a("1. Кое е овластеното лице за заштитено пријавување во секое училиште? 2. Кога контактите ќе се објават?", "1. Who is the authorised person for protected reporting at each school? 2. When will the contacts be published?"),
 }

@@ -38,7 +38,7 @@ export const SEVERITY: NonNullable<Town['severity']> = {
   },
   12: {
     headline: { mk: 'Слики и линкови-слики без опис', en: 'Pictures and picture links without a description' },
-    why: { mk: 'Слепите и слабовидните сајтот го читаат со читач на екран. На насловната 10 од 12 линкувани слики немаат опис, па читачот на екран наидува на линк без име. Покрај секоја од нив има текстуален линк, така што страницата до која води сè уште може да се отвори. Слика без опис што носи информација не им кажува ништо.', en: 'Blind and low-vision residents read the site with a screen reader. On the home page 10 of 12 linked pictures have no description, so a screen reader meets a link with no name. Each has a text link beside it, so the page it leads to can still be reached. A picture that carries information and has no description tells them nothing.' },
+    why: { mk: 'Слепите и слабовидните сајтот го читаат со читач на екран. На насловната 13 од 15 линкувани слики немаат опис, па читачот на екран наидува на линк без име. Покрај секоја од нив има текстуален линк, така што страницата до која води сè уште може да се отвори. Слика без опис што носи информација не им кажува ништо.', en: 'Blind and low-vision residents read the site with a screen reader. On the home page 13 of 15 linked pictures have no description, so a screen reader meets a link with no name. Each has a text link beside it, so the page it leads to can still be reached. A picture that carries information and has no description tells them nothing.' },
     who: { mk: 'Слепите и слабовидните жители.', en: 'Blind and low-vision residents.' },
   },
   25: {
@@ -52,8 +52,8 @@ export const SEVERITY: NonNullable<Town['severity']> = {
     who: { mk: "Жителите што го следат Советот.", en: "Residents who follow the Council." },
   },
   41: {
-    headline: { mk: "Советниците немаат објавена службена е-пошта", en: "Councillors have no published official e-mail" },
-    why: { mk: "Советниците ги застапуваат жителите. Без службена адреса, жителот нема каде да им пише.", en: "Councillors represent residents. Without an official address, a resident has nowhere to write to them." },
+    headline: { mk: "Е-адресите на советниците се само на насловната", en: "Councillors’ e-mails are only on the home page" },
+    why: { mk: "Кој ги бара адресите на страницата за Советот или на „Контакти на вработени“, не ги наоѓа, иако се на насловната.", en: "Someone who looks for the addresses on the Council page or the staff contacts page does not find them, although they are on the home page." },
     who: { mk: "Жителите што сакаат да му пишат на советник.", en: "Residents who want to write to a councillor." },
   },
   42: {

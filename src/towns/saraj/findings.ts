@@ -154,9 +154,9 @@ export const FINDINGS: Findings = {
           mk: "Квартални извештаи за извршување на буџетот не најдовме: ги нема во менито, на прочитаните страници, ни во објавите од декември 2022 наваму. Проверено на 22.12.2026.",
           en: "No quarterly reports on carrying out the budget were found: not in the menu, on the pages read or in the posts since December 2022. Checked on 22 December 2026." } },
         // 31
-        { id: 31, station: "budzet", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://saraj.gov.mk/", what: {
-          mk: "Страница со отворени податоци не најдовме на сајтот. Меѓу организациите на националниот портал data.gov.mk ја нема. Проверено на 22.12.2026.",
-          en: "No open-data page was found on the site. It is not among the organisations on the national portal data.gov.mk. Checked on 22 December 2026." } },
+        { id: 31, station: "budzet", kind: "gap", source: { mk: "проверено на страницата, 28.12.2026", en: "checked on the page, 28 Dec 2026" }, href: "https://saraj.gov.mk/", what: {
+          mk: "Страница со отворени податоци не најдовме на сајтот. Општината е меѓу организациите на националниот портал data.gov.mk, но таму нема ниту една збирка податоци. Проверено на 28.12.2026.",
+          en: "No open-data page was found on the site. The municipality is among the organisations on the national portal data.gov.mk, but has no dataset there. Checked on 28 December 2026." } },
         // 32
         { id: 32, station: "izvestaj", kind: "gap", source: { mk: "проверено на страницата, 22.12.2026", en: "checked on the page, 22 Dec 2026" }, href: "https://saraj.gov.mk/", what: {
           mk: "Страница за пријавување корупција не најдовме. Документите за интегритет што ги најдовме се план за ризици и политика за интегритет. Проверено на 22.12.2026.",

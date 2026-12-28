@@ -86,7 +86,7 @@ const town: Town = {
   statute: {
     url: 'https://aerodrom.gov.mk/wp-content/uploads/2026/06/%D0%A1%D0%A2%D0%90%D0%A2%D0%A3%D0%A2-%D0%BD%D0%B0-%D0%9E%D0%BF%D1%88%D1%82%D0%B8%D0%BD%D0%B0-%D0%90%D0%B5%D1%80%D0%BE%D0%B4%D1%80%D0%BE%D0%BC.docx',
     name: { mk: 'Статут на Општина Аеродром', en: 'Statute of the Municipality of Aerodrom' },
-    note: { mk: 'Word-датотека од страницата „Акти на Советот“; наведува измени до 16/2012. На сајтот има и втора верзија (наод 7). Читано 18.12.2026.', en: 'Word file from the “Council acts” page; it lists amendments up to 16/2012. The site holds a second version too (finding 7). Read 18 Dec 2026.' },
+    note: { mk: 'Word-датотека од страницата „Акти на Советот“; пречистен текст објавен во 20/2012 со вметнати измени 21/14, 23/14, 04/19 и 01/21. На сајтот има и постара верзија (наод 7). Читано 28.12.2026.', en: 'Word file from the “Council acts” page; the consolidated text published in 20/2012 with amendments 21/14, 23/14, 04/19 and 01/21 inserted. The site holds an older version too (finding 7). Read 28 Dec 2026.' },
   },
   contracts: CONTRACTS,
   contractsAll: { ...CONTRACTS_JSON, plainEn: PLAIN_EN, amendments: AMENDMENTS },

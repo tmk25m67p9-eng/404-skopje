@@ -7,7 +7,7 @@ import type { Town } from '../../town/types'
 export const SEVERITY: NonNullable<Town['severity']> = {
   1: {
     headline: { mk: 'Повеќето службени гласници од 2026 не се пребаруваат', en: 'Most of the 2026 official gazettes cannot be searched' },
-    why: { mk: 'Службениот гласник е местото каде одлуките стануваат важечки. Во 12 од 19 броја ниту една страница не се пребарува, а некои броеви имаат стотици страници: одлука не може да се најде со збор, да се копира или да ја прочита читач на екран. Три броја се пребарливи на сите страници, значи може и поинаку.', en: 'The official gazette is where decisions take effect. In 12 of the 19 issues not one page can be searched, and some issues run to hundreds of pages: a decision cannot be found by a word, copied or read by a screen reader. Three issues can be searched on every page, so it can be done differently.' },
+    why: { mk: 'Службениот гласник е местото каде одлуките стануваат важечки. Во 12 од 19 броја може да се пребара само насловот на првата страница, а некои броеви имаат стотици страници: одлука не може да се најде со збор, да се копира или да ја прочита читач на екран. Три броја се пребарливи на сите страници, значи може и поинаку.', en: 'The official gazette is where decisions take effect. In 12 of the 19 issues only the title on the first page can be searched, and some issues run to hundreds of pages: a decision cannot be found by a word, copied or read by a screen reader. Three issues can be searched on every page, so it can be done differently.' },
     who: { mk: 'Секој што сака да знае што е одлучено, особено слепите и слабовидите.', en: 'Everyone who wants to know what was decided, blind and low-vision residents above all.' },
   },
   2: {

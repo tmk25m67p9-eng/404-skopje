@@ -25,6 +25,6 @@ export const ASKS: Record<number, T> = {
   73: a('(1) финансискиот план за 2026; (2) завршната сметка за 2025, во форма што може да се пребарува.', '(1) the financial plan for 2026; (2) the final account for 2025, in a searchable form.'),
   81: a('(1) завршната сметка за 2025 во електронска форма што може да се пребарува; (2) нејзините табели во Excel.', '(1) the 2025 final account in a searchable electronic form; (2) its tables in Excel.'),
   82: a('(1) финансиските планови за 2026 и 2025 во електронска форма што може да се пребарува, или во Excel.', '(1) the financial plans for 2026 and 2025 in a searchable electronic form, or in Excel.'),
-  83: a('(1) годишната сметка и годишниот извештај за 2025 во електронска форма што може да се пребарува, или табелите во Excel.', '(1) the 2025 annual account and annual report in a searchable electronic form, or the tables in Excel.'),
+  83: a('(1) годишната сметка и годишниот финансиски извештај за 2025 во електронска форма што може да се пребарува, или табелите во Excel.', '(1) the 2025 annual account and annual financial report in a searchable electronic form, or the tables in Excel.'),
   99: a("1. Кој ги внесува описите на сликите? 2. Кога сликите до вестите ќе добијат вистински опис?", "1. Who enters the picture descriptions? 2. When will the news pictures get real descriptions?"),
 }

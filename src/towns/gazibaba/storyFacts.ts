@@ -34,8 +34,8 @@ export const STORY_FACTS: Record<string, StoryFacts> = {
     gist: { mk: '39 линкови на насловната немаат име за читач на екран.', en: '39 links on the home page have no name for a screen reader.' },
     hook: { big: { mk: '39', en: '39' }, line: { mk: 'линкови на насловната без име', en: 'home-page links without a name' } },
     why: {
-      mk: 'Автоматската проверка (axe-core) на насловната наоѓа 39 линкови без име и осум сериозни или критични нарушувања; во библиотеката на сајтот 4.738 од 4.794 слики немаат опис (проверено на 18.12.2026).',
-      en: 'The automatic check (axe-core) of the home page finds 39 links without a name and eight serious or critical violations; in the site’s library 4,738 of 4,794 pictures have no description (checked on 18 Dec 2026).',
+      mk: 'Автоматската проверка (axe-core) на насловната наоѓа 39 линкови без име и осум сериозни или критични нарушувања; во библиотеката на сајтот 4.763 од 4.819 слики немаат опис (проверено на 28.12.2026).',
+      en: 'The automatic check (axe-core) of the home page finds 39 links without a name and eight serious or critical violations; in the site’s library 4,763 of 4,819 pictures have no description (checked on 28 Dec 2026).',
     },
   },
   template: {

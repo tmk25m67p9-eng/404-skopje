@@ -140,8 +140,8 @@
    "check": "ACC-02",
    "outcome": "fail",
    "misses": {
-    "mk": "Проверката паѓа ако слика што е линк нема име. На насловната 51 таква слика нема.",
-    "en": "The check fails if a linked picture has no name. On the home page 51 such pictures have none."
+    "mk": "Проверката паѓа ако слика што е линк нема име. На насловната 64 такви слики немаат.",
+    "en": "The check fails if a linked picture has no name. On the home page 64 such pictures have none."
    },
    "unsure": {
     "mk": "Проверена е само насловната, по скрипта. Ова е проверка со проценка: потребен е втор одговор. 752-те слики без опис во библиотеката не одлучуваат ништо, зашто не се знае каде се користат.",
@@ -294,7 +294,7 @@
   },
   "29": {
    "check": "ACT-05",
-   "outcome": "fail",
+   "outcome": "partly",
    "misses": {
     "mk": "Проверката паѓа ако може да се праша, а ниту едно прашање или одговор не е прикажан.",
     "en": "The check fails if there is a way to ask and no question or answer is shown."
