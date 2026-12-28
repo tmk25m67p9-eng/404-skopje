@@ -7,7 +7,7 @@
  * Article 1 prints total spending as 1,709,615,384: that is the same without the 12,940,000 of loan repayment, which Article 1 lists under financing. The original
  * Article 1 included the repayment; the two versions are not counted the same way in the file itself.
  * Income in Article 1 is 1,552,662,219; with financing of 169,893,165 (domestic borrowing 6,428,741, deposit 163,464,424) it adds to the same 1,722,555,384.
- * The grouping into plain names is ours. Entered on 21 Dec 2026. NOT reviewed (checked by sums, not page by page against the file).
+ * The grouping into plain names is ours. Entered on 21 Dec 2026. Compared line by line with the pictures of pages 34, 35 and 37 to 43 on 28 Dec 2026: no difference.
  */
 import type { BudgetArea, T } from '../../town/types'
 

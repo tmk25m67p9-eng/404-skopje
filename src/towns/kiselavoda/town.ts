@@ -105,7 +105,7 @@ const town: Town = {
   headlines: HEADLINES,
   classification: CLASSIFICATION,
   certainty: CERTAINTY,
-  ready: ['popravi', 'hartija', 'prashaj', 'izvestaj'],
+  ready: ['popravi', 'hartija', 'budzet', 'sovet', 'prashaj', 'izvestaj'],
   hiddenApps: ['izvestaj'], // switched off: remove the name to bring that app back
   today: {
     "izvestaj": [

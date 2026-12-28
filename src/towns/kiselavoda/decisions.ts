@@ -3,6 +3,7 @@
  * site was uploaded on 3 Dec 2026). Read by machine (OCR) from the saved file on 21 Dec 2026. Only a selection: the gazette has about 35 publications,
  * mostly kindergarten reports and changes to capital programmes. The decision on one-off cash help to named people is NOT listed and no private person's
  * name is copied. The newest agendas page lists sessions 34 to 39 of 2024 only; so the gazette is the newest source found. No minutes were found.
+ * Item 4 was corrected on 28 Dec 2026 from pages 17 to 26 of the gazette: four programmes, not five; one school extension and one sports hall.
  * Written on 21 Dec 2026, NOT reviewed.
  */
 import type { Decision } from '../../town/types'
@@ -16,8 +17,8 @@ export const DECISIONS: Decision[] = [
     plain: { mk: 'Советот ги усвои кварталните извештаи за извршување на буџетот, неплатените обврски и задолжувањата за вториот квартал.', en: 'The Council accepted the quarterly reports on budget execution, unpaid obligations and borrowing for the second quarter.' } },
   { n: 3, topic: 'planning', title: 'Измена на Развојна програма ЕАВ и ЕАГ: реконструкција на објекти во МЗ Пинтија и МЗ Драчево',
     plain: { mk: 'Променети се програмите за реконструкција на објекти во месните заедници Пинтија и Драчево.', en: 'The programmes for rebuilding buildings in the local communities of Pintija and Dračevo were changed.' } },
-  { n: 4, topic: 'planning', title: 'Одлуки за ставање вон сила на развојни програми (локален пат до ОХИС, пешачки патеки пред сала Расадник, основни проекти за две училишни згради)',
-    plain: { mk: 'Пет развојни програми се ставени вон сила, меѓу нив патот Драчево–ОХИС и проектите за доградба на две основни училишта.', en: 'Five development programmes were cancelled, among them the Dračevo–OHIS road and the projects for extending two primary schools.' } },
+  { n: 4, topic: 'planning', title: 'Одлуки за ставање вон сила на развојни програми (дел од локален пат од мост Драчево до ОХИС, пешачки патеки пред сала Расадник, доградба на училиштето „Невена Георгиева Дуња“, спортска сала во подрачното училиште „Круме Кепески“)',
+    plain: { mk: 'Четири развојни програми се ставени вон сила: за дел од патот Драчево–ОХИС, за пешачките патеки пред салата Расадник, за доградба на училиштето „Невена Георгиева Дуња“ и за спортска сала во подрачното училиште „Круме Кепески“.', en: 'Four development programmes were cancelled: for part of the Dračevo–OHIS road, the footpaths in front of the Rasadnik hall, the extension of the Nevena Georgieva Dunja school and a sports hall at the Krume Kepeski branch school.' } },
   { n: 5, topic: 'planning', title: 'Измена на Развојна програма ЈДХ: реконструкција на улици (Саса, Речиште, Гернијка и други)',
     plain: { mk: 'Променета е програмата за реконструкција на неколку улици.', en: 'The programme for rebuilding several streets was changed.' } },
   { n: 6, topic: 'planning', title: 'Програма за измена на Програмата (Н1) и (НА) за капитални расходи за основно образование и на Програмата за изработка на урбанистички планови за 2026',
