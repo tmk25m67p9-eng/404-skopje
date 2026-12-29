@@ -31,17 +31,6 @@ export function Accessibility() {
             <li>{t({ mk: 'Рачно: контраст на текст врз градиент, редослед на наслови, јазик на страницата и видлив фокус со тастатура.', en: 'By hand: text contrast on gradients, heading order, page language and visible keyboard focus.' })}</li>
           </ul>
         </section>
-        <section className="stack-sm" aria-labelledby="a-found">
-          <h2 id="a-found">{t({ mk: 'Што е најдено и поправено', en: 'What was found and fixed' })}</h2>
-          <ul className="list">
-            <li>{t({ mk: 'Известувањето „Неофицијално“ не беше во ориентир на страницата.', en: 'The “Unofficial” notice was not inside a page landmark.' })}</li>
-            <li>{t({ mk: 'Линкот „Прескокнете до содржината“ на секоја страница го враќаше посетителот на насловната, затоа што рутерот го сметаше „#main“ за адреса. Сега фокусот оди на содржината. Пронајдено при преглед на 25.11.2026.', en: 'The “Skip to content” link on every page sent the visitor back to the home page, because the router treated “#main” as an address. Focus now moves to the content. Found in a review on 25 Nov 2026.' })}</li>
-            <li>{t({ mk: 'Табелите што се лизгаат странично имаа исто име, насловите на неколку страници прескокнуваа ниво, а при пребарување по ориентири известувањата не беа именувани. Поправено на 25.11.2026.', en: 'Sideways-scrolling tables shared one name, headings on several pages skipped a level, and the notice strips had no name. Fixed on 25 Nov 2026.' })}</li>
-            <li>{t({ mk: 'На страницата „Гости во градот“ текстот под насловот беше темно-син врз тиркизен градиент, со контраст 2,4 : 1 (потребно 4,5 : 1). Автоматскиот алат го означи како „за рачна проверка“, па е пресметан рачно.', en: 'On the “Visiting the town” page the text under the heading was dark navy on a teal gradient, with a contrast of 2.4 : 1 (4.5 : 1 is required). The automatic tool only marked it “needs review”, so it was calculated by hand.' })}</li>
-            <li>{t({ mk: 'Кај еден вид линкови, фокусот со тастатура се гледаше само како промена на боја; сега има и рамка.', en: 'Keyboard focus on one kind of link showed only as a colour change; it now has an outline too.' })}</li>
-          </ul>
-          <p>{t({ mk: 'По поправките, автоматската алатка не пријави пропусти на ниту една страница.', en: 'After the fixes, the automatic tool reported no violations on any page.' })}</p>
-        </section>
         <section className="stack-sm" aria-labelledby="a-limits">
           <h2 id="a-limits">{t({ mk: 'Што не е проверено', en: 'What is not covered' })}</h2>
           <ul className="list">

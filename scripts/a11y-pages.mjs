@@ -1,4 +1,4 @@
-// Accessibility check of our own built site with axe-core, for the statement on #/za-proektot/pristapnost:  npm run build && npm run a11y
+// Accessibility check of our own built site with axe-core, for the statement on #/pristapnost:  npm run build && npm run a11y
 // Opens the pages of the list, a few pages of every place, more pages and the tools of three places, at phone and desktop width.
 // Prints each broken rule with an example, script errors, and pages that scroll sideways. It finds only part of the problems.
 import { preview } from 'vite'
@@ -12,9 +12,9 @@ const AREA_PAGES = [
   'zakon-za-pristapnost',
   'za-proektot',
   'za-proektot/metod',
-  'za-proektot/pristapnost',
+  'pristapnost',
   'za-proektot/otvoren-kod',
-  'za-proektot/privatnost',
+  'privatnost',
   'za-proektot/vo-vashiot-grad',
   'za-proektot/podatoci',
   'za-proektot/promeni',
