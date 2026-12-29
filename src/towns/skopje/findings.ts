@@ -97,7 +97,7 @@ export const FINDINGS: Findings = {
           en: 'On the home page 13 of 32 images have no alt attribute, and 6 more have an empty one, although each is the only content of a link, so none is decoration. The automatic check also found 13 links and one button with no name a screen reader can read. Blind and low-vision visitors cannot tell where such a button or link leads.' } },
         // 11
         { id: 11, kind: 'mistake', source: auto, href: U.home, what: {
-          mk: 'Автоматската проверка најде повреди на правила за пристапност на сите пет тестирани страници (9 правила на насловната, 7 до 8 на другите), меѓу нив и критични (копче без име, слики без опис) и сериозни (контраст на боите, линкови без име).',
+          mk: 'Автоматската проверка најде пропусти во пристапноста на сите пет тестирани страници (прекршени се 9 правила на насловната, 7 до 8 на другите), меѓу нив и критични (копче без име, слики без опис) и сериозни (контраст на боите, линкови без име).',
           en: 'The automatic check found accessibility-rule failures on all five pages tested (9 rules on the home page, 7 to 8 on the others), including critical ones (button with no name, images with no description) and serious ones (colour contrast, links with no name).' } },
         // 12
         { id: 12, kind: 'mistake', source: auto, href: U.home, what: {

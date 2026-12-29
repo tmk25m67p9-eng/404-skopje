@@ -3,7 +3,9 @@ import { TOWN } from '../town'
 import { useT } from '../i18n'
 import { PageHead } from '../components/ui'
 
-const TESTED = '22.12.2026'
+/** The day `npm run a11y` last ran over the site and found nothing. */
+const TESTED = { mk: '29.12.2026', en: '29 December 2026' }
+const CHECKLIST = 'https://www.w3.org/WAI/WCAG22/quickref/'
 
 export function Accessibility() {
   const t = useT()
@@ -22,18 +24,17 @@ export function Accessibility() {
           <p>{t({ mk: 'Целта е WCAG 2.2, ниво АА. Не тврдиме дека стандардот е целосно исполнет: ова не е независна ревизија.', en: 'The aim is WCAG 2.2 level AA. Compliance is not claimed: this is not an independent audit.' })}</p>
         </section>
         <section className="stack-sm" aria-labelledby="a-tested">
-          <h2 id="a-tested">{t({ mk: `Што е проверено (${TESTED})`, en: `What was tested (${TESTED})` })}</h2>
+          <h2 id="a-tested">{t({ mk: 'Што е проверено', en: 'What was tested' })}</h2>
+          <p>{t({ mk: 'Се проверува според барањата на WCAG 2.2, нивоа А и АА. Сите се наведени во ', en: 'The site is checked against the requirements of WCAG 2.2, levels A and AA. All of them are listed in ' })}<a className="intext" href={CHECKLIST} target="_blank" rel="noreferrer">{t({ mk: 'листата за проверка на W3C', en: 'the W3C checklist' })}</a>{t({ mk: ' (на англиски).', en: '.' })}</p>
           <ul className="list">
-            <li>{t({ mk: 'Автоматски, со axe-core 4.14.1 (отворен код): правилата WCAG 2.0, 2.1 и 2.2 ниво A и AA, плус добри практики.', en: 'Automatically, with axe-core 4.14.1 (open source): WCAG 2.0, 2.1 and 2.2 level A and AA rules, plus best practices.' })}</li>
-            <li>{t({ mk: '25.11.2026, на 40 страници и прегледи (сите адреси на сајтот плус по еден пример за наод, тема, институција и документ), на македонски и на англиски на широк екран, а на македонски и на ширина на телефон (375 пиксели).', en: '25 Nov 2026, on 40 pages and views (every address on the site plus one example each of a finding, a topic, an institution and a document), in Macedonian and English at desktop width, and in Macedonian at phone width (375 pixels).' })}</li>
-            <li>{t({ mk: '29.11.2026, откако страницата почна да држи повеќе општини: списокот, непроверените општини и страниците за проектот на македонски и англиски, на ширина на телефон и компјутер; страниците на градот со податоци на македонски на ширина на телефон; и неговите алатки. Најдена и поправена е една грешка (лентата со името на општината не беше во ориентир на страницата). Потоа алатката не пријави повреди.', en: '29 Nov 2026, after the site was changed to hold several municipalities: the list, those not yet checked and the pages about the project in Macedonian and English, at phone and computer width; the pages of the town with data in Macedonian at phone width; and its tools. One fault was found and fixed (the band naming the open municipality was not inside a page landmark). The tool then reported no violations.' })}</li>
-            <li>{t({ mk: '22.12.2026, повторно, на 153 прегледи: почетната страница и страниците за проектот на македонски и англиски, на телефон и на компјутер; четири страници за секоја општина; сите страници за три од нив; и три од алатките. Алатката не пријави повреди и ниту една страница не се лизга настрана.', en: '22 Dec 2026, again, on 153 views: the home page and the pages about the project in Macedonian and English, on a phone and on a desktop; four pages of every municipality; all pages of three of them; and three of the tools. The tool reported no violations and no page scrolls sideways.' })}</li>
+            <li>{t({ mk: `Автоматски, со алатката axe-core (отворен код): страниците за проектот, главните страници на секоја општина и дел од алатките, на ширина на телефон и на компјутер. Последен пат на ${TESTED.mk}: алатката не најде проблеми.`, en: `Automatically, with the open-source tool axe-core: the pages about the project, the main pages of every municipality and some of the tools, at phone and desktop width. Last run on ${TESTED.en}: the tool found no problems.` })}</li>
             <li>{t({ mk: 'Рачно: контраст на текст врз градиент, редослед на наслови, јазик на страницата и видлив фокус со тастатура.', en: 'By hand: text contrast on gradients, heading order, page language and visible keyboard focus.' })}</li>
           </ul>
         </section>
         <section className="stack-sm" aria-labelledby="a-limits">
           <h2 id="a-limits">{t({ mk: 'Што не е проверено', en: 'What is not covered' })}</h2>
           <ul className="list">
+            <li>{t({ mk: 'Барањата од листата не се проверени рачно едно по едно.', en: 'The requirements in the checklist have not been gone through by hand one by one.' })}</li>
             <li>{t({ mk: 'Автоматските алатки откриваат само дел од проблемите. Страницата не е тестирана ни со читач на екран ни со лица со попреченост.', en: 'Automatic tools find only part of the problems. It has not been tested with a screen reader, nor with people with disabilities.' })}</li>
             <li>{t({ mk: 'Картата во „Пријавете проблем“ не е проверена со читач на екран. Место може да се означи и со копче, без допирање на картата.', en: 'The map in “Report a problem” has not been checked with a screen reader. A spot can also be marked with a button, without tapping the map.' })}</li>
             <li>{t({ mk: 'Листовите за печатење не се проверени за пристапност.', en: 'The printable sheets have not been checked for accessibility.' })}</li>

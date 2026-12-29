@@ -361,7 +361,7 @@
       "area": "A",
       "group": "websites",
       "service": "",
-      "finding_mk": "Автоматската проверка најде повреди на правила за пристапност на сите пет тестирани страници (9 правила на насловната, 7 до 8 на другите), меѓу нив и критични (копче без име, слики без опис) и сериозни (контраст на боите, линкови без име).",
+      "finding_mk": "Автоматската проверка најде пропусти во пристапноста на сите пет тестирани страници (прекршени се 9 правила на насловната, 7 до 8 на другите), меѓу нив и критични (копче без име, слики без опис) и сериозни (контраст на боите, линкови без име).",
       "finding_en": "The automatic check found accessibility-rule failures on all five pages tested (9 rules on the home page, 7 to 8 on the others), including critical ones (button with no name, images with no description) and serious ones (colour contrast, links with no name).",
       "source_mk": "автоматска проверка во прелистувач (axe-core 4.14.1), 18.12.2026",
       "source_en": "automatic check in a browser (axe-core 4.14.1), 18 Dec 2026",

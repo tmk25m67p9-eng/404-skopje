@@ -9,7 +9,7 @@ const TOP = homeExamples().tries.budget ?? []
 const SLUGS = process.env.TOWN ? process.env.TOWN.split(',').filter(Boolean) : listedWithData()
 const json = (f) => JSON.parse(readFileSync(f, 'utf8'))
 
-// inside describe() no test starts before every town's tests are known, so `--test-force-exit` can leave none out
+// inside describe() no test starts before every town's tests are known. Never add `--test-force-exit` to npm test: it quits before the last results are counted
 describe('the data of each town', () => withTowns(SLUGS, async ({ slug, TOWN, load }) => {
   const D = `src/towns/${slug}`, name = (t) => `${slug}: ${t}`
   const { numbered } = await load('/src/town/numbered.ts')

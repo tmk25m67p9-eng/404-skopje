@@ -18,7 +18,7 @@
     "licenses": "node scripts/licenses.mjs",
     "export": "node scripts/export-data.mjs",
     "lint": "biome lint --error-on-warnings",
-    "test": "node --test --test-force-exit tests/data.test.mjs tests/text.test.mjs tests/style.test.mjs tests/law.test.mjs tests/weekly.test.mjs tests/anon.test.mjs tests/honesty.test.mjs tests/safeguards.test.mjs tests/polite.test.mjs tests/place-pages.test.mjs tests/sessions.test.mjs tests/fork.test.mjs",
+    "test": "node --test --test-timeout=120000 tests/data.test.mjs tests/text.test.mjs tests/style.test.mjs tests/law.test.mjs tests/weekly.test.mjs tests/anon.test.mjs tests/honesty.test.mjs tests/safeguards.test.mjs tests/polite.test.mjs tests/place-pages.test.mjs tests/sessions.test.mjs tests/fork.test.mjs",
     "test:fork": "node --test tests/fork.test.mjs",
     "test:style": "node scripts/build-town.mjs karpos && node tests/style.mjs",
     "test:pages": "node scripts/build-town.mjs karpos && node --test tests/pages.test.mjs tests/link.test.mjs tests/visitors.test.mjs",
