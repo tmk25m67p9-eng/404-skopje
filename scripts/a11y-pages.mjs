@@ -20,7 +20,7 @@ const AREA_PAGES = [
   'za-proektot/promeni',
   'za-proektot/vo-vashiot-grad/komplet',
 ]
-const EVERY_PLACE = ['', 'naodi', 'naodi?v=fixed', 'naodi?id=1', 'obvrski']
+const EVERY_PLACE = ['', 'dokumenti/sednici', 'naodi', 'naodi?v=fixed', 'naodi?id=1', 'obvrski']
 const MORE = ['naodi?v=all', 'obvrski/zakon', 'obvrski/docni', 'obvrski/ucilishta', 'dokumenti', 'kako-moze', 'prashaj', 'za-proektot/promeni']
 const TOOLS = ['budzet', 'budzet/iznos', 'budzet/glasaj', 'popravi', 'popravi/karta', 'hartija', 'sovet', 'sovet/odluki']
 

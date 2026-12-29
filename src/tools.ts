@@ -13,7 +13,7 @@ const ABOUT: Record<string, { icon: string; title: T; text: T }> = {
   dokumenti: { icon: 'file-text', title: { mk: 'Читливи документи', en: 'Readable documents' }, text: { mk: 'Скенирани документи претворени во текст што може да се пребарува.', en: 'Scanned documents turned into text you can search.' } },
   budzet: { icon: 'coins-hand', title: { mk: 'Каде оди денарот', en: 'Where the denar goes' }, text: { mk: 'Видете на што се трошат парите од буџетот.', en: 'See what the budget money is spent on.' } },
   sovet: { icon: 'bank-fill', title: { mk: 'Што одлучи Советот', en: 'What the council decided' }, text: { mk: 'Гласајте за вистински прашања и видете што одлучи Советот.', en: 'Vote on real questions and see what the council decided.' } },
-  sednici: { icon: 'video-recorder', title: { mk: 'Седници на Советот', en: 'Council sessions' }, text: { mk: 'Пример: пребарајте што е кажано на една седница и прескокнете на тоа место во видеото.', en: 'An example: search what was said at one session and jump to that moment in the video.' } },
+  sednici: { icon: 'video-recorder', title: { mk: 'Седници на Советот', en: 'Council sessions' }, text: { mk: 'Кога се одржани седниците и каде се снимките што ги најдовме.', en: 'When the sessions were held, and where the recordings we found are.' } },
   hartija: { icon: 'folder-check', title: { mk: 'Барања преку интернет', en: 'Applications online' }, text: { mk: 'Поднесете барање без да печатите и без да чекате на шалтер.', en: 'Apply without printing or queuing at a counter.' } },
   vesti: { icon: 'bell', title: { mk: 'Известувања', en: 'Notices' }, text: { mk: 'Важните известувања, по тема.', en: 'The important notices, by topic.' } },
   izvestaj: { icon: 'laptop', title: { mk: 'Проверка на страниците', en: 'Site report card' }, text: { mk: 'Што не работи на официјалните сајтови, со линкови.', en: 'What does not work on the official sites, with links.' } },
@@ -25,7 +25,7 @@ export function tools(): Tool[] {
   const shown = new Set(visibleStations().map((s) => s.slug as string))
   return ORDER.flatMap((id) => {
     const href = id === 'dokumenti' ? ((TOWN.documents ?? []).some((d) => SHOW_DRAFTS || d.publish) ? '#/dokumenti/izdanija' : undefined)
-      : id === 'sednici' ? (TOWN.checkedTranscript ? '#/dokumenti/sednici' : undefined)
+      : id === 'sednici' ? (TOWN.sessions ? '#/dokumenti/sednici' : undefined)
         : shown.has(id) ? appHref(id) : undefined
     return href ? [{ id, href, ...ABOUT[id] }] : []
   })

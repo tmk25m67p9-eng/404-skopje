@@ -35,6 +35,7 @@ import { LEGIBILITY } from './legibility'
 import { DECISIONS, GAZETTE_PDF } from './decisions'
 import { COUNCIL_TOOL } from './council'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -68,6 +69,7 @@ const town: Town = {
     name: { mk: 'Статут на Општина Кисела Вода', en: 'Statute of the Municipality of Kisela Voda' },
     note: { mk: 'Пречистен текст од декември 2019 (решение од 8.1.2020), објавен како текст на страница на сајтот на општината, со линкови до измените. Читан на 20.12.2026; не е споредуван со тековната состојба.', en: 'Consolidated text of December 2019 (decision of 8 Jan 2020), published as the text of a page on the municipality’s site, with links to the amendments. Read on 20 Dec 2026; not compared with the current state.' },
   },
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'Страницата „Јавни набавки“ на сајтот на општината има четири копчиња што водат до списоците на националниот портал; договорите се таму.', en: 'The “Public procurement” page on the municipality’s site has four buttons that lead to the national portal’s lists; the contracts are there.' },
     dutiesChecked: { mk: 'Проверени се менито и страниците на сајтот на 20.12.2026; девет датотеки се преземени на 21.12.2026 (буџет, ребаланс, завршна сметка, годишен извештај, гласници бр. 1 и 10, квартален извештај, акти од 2024); останатите не се преземени. Повеќето обврски без страница се означени „не е проверено“.', en: 'The menu and the pages of the site were checked on 20 Dec 2026; nine files were downloaded on 21 Dec 2026 (budget, revision, final account, annual report, gazettes 1 and 10, quarterly report, acts of 2024); the others were not. Most duties without a page of their own are marked “not checked”.' },

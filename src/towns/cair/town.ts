@@ -33,6 +33,7 @@ import { LEGIBILITY } from './legibility'
 import { REPORTING } from './reporting'
 import { HOME } from './home'
 import { STORY_FACTS } from './storyFacts'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD,
@@ -66,6 +67,7 @@ const town: Town = {
     name: { mk: 'Статут на Општина Чаир', en: 'Statute of the Municipality of Čair' },
     note: { mk: 'Објавен како текст на сајтот; читани се членовите 14 и 74–78 на 22.12.2026.', en: 'Published as text on the site; Articles 14 and 74–78 were read on 22 Dec 2026.' },
   },
+  sessions: SESSIONS,
   notes: {
     howChecked: { mk: 'Сајтот одбива автоматски барања, па е читан преку обичен прелистувач: страниците, списоците на објави и податоците што ги дава самиот сајт. Договорите и нивните измени се од националниот портал. Преземени се буџетот, завршната сметка, кварталните извештаи и еден гласник. Копиите од страниците се направени во истиот прелистувач, без слики. Од сајтовите на училиштата и градинките се читани менијата и страниците со документи и контакти.', en: 'The site refuses automated requests, so it was read through an ordinary browser: its pages, its lists of entries and the data the site itself gives out. Contracts and their amendments are from the national portal. The budget, the final account, the quarterly reports and one gazette were downloaded. The saved copies of pages were made in the same browser, without pictures. On the schools’ and kindergartens’ own sites the menus and the documents and contact pages were read.' },
     dutiesChecked: { mk: 'Пребарани се сите страници, вести, објави и имиња на датотеки на сајтот на 22.12.2026; текстот на датотеките не е пребаран.', en: 'Every page, news post, entry and file name on the site was searched on 22 Dec 2026; the text of the files was not.' },

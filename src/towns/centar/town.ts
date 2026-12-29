@@ -41,6 +41,7 @@ import { CHANGES } from './changes'
 import { RECHECK } from './recheck'
 import { LINKS } from './links'
 import { PLAIN_EN } from './contracts-plain'
+import { SESSIONS } from './sessions'
 
 const day = (what: [string, string]) => ({ mk: `${what[0]}, 1.12.2026`, en: `${what[1]}, 1 Dec 2026` })
 
@@ -104,13 +105,14 @@ const town: Town = {
   },
   contracts: CONTRACTS,
   contractsAll: { ...CONTRACTS_JSON, plainEn: PLAIN_EN, amendments: AMENDMENTS },
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'Страниците „Јавни набавки“ на општината ги прикажуваат списоците од порталот.', en: 'The municipality’s “Public procurement” pages show the portal’s lists.' },
     dutiesChecked: { mk: 'Проверени се страниците на сајтот на 1.12.2026; текстот на PDF-документите не е пребаран за секоја обврска. Дел од обврските се проверени повторно на 20.12.2026.', en: 'The site’s pages were checked on 1 Dec 2026; the text of the PDF documents was not searched for every duty. Some duties were checked again on 20 Dec 2026.' },
     howChecked: { mk: 'Отворени се страниците од менито и сајтовите на училиштата, градинките и друштвата, проверени се линковите, прочитани се 29 документи на општината, 43 дополнителни датотеки и договорите од националниот портал.', en: 'The pages in the menu and the school, kindergarten and company sites were opened, links were checked, and 29 documents of the municipality, 43 further files and the contracts on the national portal were read.' },
     schoolsNotRead: { mk: 'Членовите се оние прочитани за Карпош (29 и 30.11.2026) и не се читани одново. Само дел од датотеките на училиштата се прочитани.', en: 'The articles are those read for Karpoš (29 and 30 Nov 2026) and were not read again. Only some school files were read.' },
     schoolsChecked: { mk: 'Проверено на 1 декември 2026, а за ООУ „Св. Кирил и Методиј“ на 22 декември 2026.', en: 'Checked on 1 December 2026, and for the Sv. Kiril i Metodij school on 22 December 2026.' },
-    sessionsMeasured: { mk: 'Записници од седниците не најдовме. Сите 15 седници од декември 2025 до ноември 2026 се пренесувани и снимени на каналот на општината; 18-те снимки имаат само автоматски титлови. Одлуките се објавуваат во службениот гласник.', en: 'No minutes of the sessions were found. All 15 sessions from December 2025 to November 2026 were streamed and recorded on the municipality’s channel; the 18 recordings have only automatic captions. The decisions are published in the official gazette.' },
+    sessionsMeasured: { mk: 'Записници од седниците не најдовме. Сите 15 седници од декември 2025 до ноември 2026 се пренесувани и снимени на каналот на општината, во 19 снимки; 18-те што ги проверивме имаат само автоматски титлови. Одлуките се објавуваат во службениот гласник.', en: 'No minutes of the sessions were found. All 15 sessions from December 2025 to November 2026 were streamed and recorded on the municipality’s channel, in 19 recordings; the 18 we checked have only automatic captions. The decisions are published in the official gazette.' },
   },
   today: {
     popravi: [

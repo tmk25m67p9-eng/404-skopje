@@ -37,6 +37,7 @@ import { AGENCIES } from './agencies'
 import { INSTITUTIONS } from './institutions'
 import { SCHOOL_DUTIES } from './schools'
 import { REPORTING } from './reporting'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -49,6 +50,7 @@ const town: Town = {
   links: LINKS,
   changes: CHANGES,
   storyFacts: STORY_FACTS,
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'Договорите се на националниот портал; страница со договори на сајтот на Градот не е проверена.', en: 'The contracts are on the national portal; a page of contracts on the City’s own site was not checked.' },
     dutiesChecked: { mk: 'Проверени се менито и дел од страниците на сајтот на 18.12.2026; текстот на PDF-документите не е пребаран за секоја обврска. Повеќето обврски не се испитани.', en: 'The menu and some of the site’s pages were checked on 18 Dec 2026; the text of the PDF documents was not searched for every duty. Most duties were not examined.' },

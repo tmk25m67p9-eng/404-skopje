@@ -28,7 +28,7 @@ const place = (): Section[] => {
   const documents: Link[] = [
     // a town whose editions are all held back has no editions page on the published site
     ...((TOWN.documents ?? []).some((d) => SHOW_DRAFTS || d.publish) ? [{ href: '#/dokumenti/izdanija', label: { mk: 'Читливи верзии', en: 'Readable editions' } }] : []),
-    ...(TOWN.checkedTranscript ? [{ href: '#/dokumenti/sednici', label: { mk: 'Седници на Советот', en: 'Council sessions' } }] : []),
+    ...(TOWN.sessions ? [{ href: '#/dokumenti/sednici', label: { mk: 'Седници на Советот', en: 'Council sessions' } }] : []),
     ...(TOWN.contractsAll ? [{ href: '#/dokumenti/pari', label: { mk: 'Договори и пари', en: 'Contracts and money' } }] : []),
     ...(TOWN.contracts ? [{ href: '#/dokumenti/pari/veb', label: { mk: 'Договори за сајтовите', en: 'Website contracts' } }] : []),
     ...(TOWN.legibility ? [{ href: '#/dokumenti/citlivost', label: { mk: 'Читливост: резултати', en: 'Legibility: results' } }] : []),

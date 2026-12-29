@@ -37,6 +37,7 @@ import { ASKS } from './asks'
 import { CHANGES } from './changes'
 import { RECHECK } from './recheck'
 import { PLAIN_EN } from './contracts-plain'
+import { SESSIONS } from './sessions'
 
 const day = (what: [string, string]) => ({ mk: `${what[0]}, 18.12.2026`, en: `${what[1]}, 18 Dec 2026` })
 
@@ -90,6 +91,7 @@ const town: Town = {
   },
   contracts: CONTRACTS,
   contractsAll: { ...CONTRACTS_JSON, plainEn: PLAIN_EN, amendments: AMENDMENTS },
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'Договорите се наведени преку линк до националниот портал на „Јавни набавки“ и „Е-набавки“ од листата на информации.', en: 'Contracts are shown through a link to the national portal from the list of information.' },
     dutiesChecked: { mk: 'Проверени се страниците на сајтот на 18.12.2026; текстот на датотеките не е пребаран за секоја обврска. Дел од обврските се проверени повторно на 20.12.2026.', en: 'The site’s pages were checked on 18 Dec 2026; the text of the files was not searched for every duty. Some duties were checked again on 20 Dec 2026.' },

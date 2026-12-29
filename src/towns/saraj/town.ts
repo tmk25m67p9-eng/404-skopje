@@ -53,6 +53,7 @@ import { AGENCIES } from './agencies'
 import { INSTITUTIONS } from './institutions'
 import { SCHOOL_DUTIES } from './schools'
 import { REPORTING } from './reporting'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -81,6 +82,7 @@ const town: Town = {
     name: { mk: 'Статут на Општина Сарај', en: 'Statute of the Municipality of Saraj' },
     note: { mk: 'Пречистен текст од 2016, објавен на сајтот на општината; 32 од 34 страници имаат текст. Читан (бројот на страници со текст) на 18.12.2026.', en: 'Consolidated text of 2016, published on the municipality’s site; 32 of 34 pages have text. Read (pages with text counted) on 18 Dec 2026.' },
   },
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'Страницата „Јавни набавки“ на сајтот на општината има четири наслови без содржина; договорите се на националниот портал.', en: 'The “Public procurement” page on the municipality’s site has four titles with no content; the contracts are on the national portal.' },
     dutiesChecked: { mk: 'Проверени се менито и страниците на сајтот на 18.12.2026; текстот на PDF-документите не е пребаран за секоја обврска. Дел од обврските се проверени повторно на 20.12.2026.', en: 'The menu and the site’s pages were checked on 18 Dec 2026; the text of the PDF documents was not searched for every duty. Some duties were checked again on 20 Dec 2026.' },

@@ -18,6 +18,8 @@ const PAGES = [
   ...(SLUG === 'karpos' ? ['#/naodi?id=4', '#/naodi?id=62'] : ['#/naodi?id=1']),
   '#/obvrski',
   '#/dokumenti',
+  '#/dokumenti/sednici',
+  ...(SLUG === 'karpos' ? ['#/dokumenti/sednici?id=bbEpz8J-nwg'] : []),
   '#/dokumenti/pari',
   '#/kako-moze',
   ...(SLUG === 'karpos' ? ['#/kako-moze/budzet', '#/kako-moze/budzet/glasaj', '#/kako-moze/sovet', '#/kako-moze/popravi/karta', '#/kako-moze/hartija'] : []),

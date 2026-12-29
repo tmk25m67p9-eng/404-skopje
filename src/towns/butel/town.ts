@@ -78,6 +78,7 @@ import { REPORTING } from './reporting'
 import { DUTIES, DUTY_TOPIC } from './duties'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
 import { LIMITS, FIXES, CONTEXT } from './notes'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -208,6 +209,7 @@ const town: Town = {
       { kind: 'measure', what: { mk: 'Колку дена навистина поминуваат до одговорот?', en: 'How many days really pass before the answer?' } },
     ],
   },
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'Страниците „Склучени договори“ и „Реализирани договори“ не содржат линкови кон документи; договорите се читани од националниот портал.', en: 'The “Concluded contracts” and “Realised contracts” pages hold no links to documents; the contracts were read from the national portal.' },
     dutiesChecked: { mk: 'Проверени се страниците на сајтот на 18.12.2026, а обврските што тогаш останаа непроверени на 20.12.2026; текстот на датотеките не е пребаран за секоја обврска.', en: 'The site’s pages were checked on 18 Dec 2026, and the duties left unchecked then on 20 Dec 2026; the text of the files was not searched for every duty.' },

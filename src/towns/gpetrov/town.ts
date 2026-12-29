@@ -63,6 +63,7 @@ import { ASKS } from './asks'
 import { CHANGES } from './changes'
 import { RECHECK } from './recheck'
 import { INSTITUTIONS } from './institutions'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -102,6 +103,7 @@ const town: Town = {
       { kind: 'measure', what: { mk: 'Чекајте одговор. По закон рокот е 20 дена. Колку траеше? Како ве известија?', en: 'Wait for an answer. By law the deadline is 20 days. How long did it take? How were you told?' } },
     ],
   },
+  sessions: SESSIONS,
   notes: {
     howChecked: { mk: 'Страниците се читани преку сајтот и во прелистувач, а документите се преземени и броени по страница (чуван е само текстот на документот со читлива верзија). Сè е читано по една страница во секунда, со почитување на robots.txt.', en: 'The pages were read through the site and in a browser, and the documents were downloaded and counted by page (only the text of the document with a readable edition was kept). Everything was read at one page a second, obeying robots.txt.' },
     contractsOnSite: { mk: 'Страниците „Планирани набавки“, „Склучени договори“ и „Реализирани договори“ ги вградуваат списоците од порталот.', en: 'The pages “Planned procurement”, “Concluded contracts” and “Realised contracts” embed the portal’s lists.' },

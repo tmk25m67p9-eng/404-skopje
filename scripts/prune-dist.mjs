@@ -22,10 +22,10 @@ await withTowns(listed, ({ slug, TOWN }) => {
     const keep = new Set((TOWN.documents ?? []).filter((d) => d.publish).map((d) => d.slug))
     for (const f of readdirSync(`${OUT}/towns/${slug}/documents`)) if (!keep.has(f)) remove(`${slug}/documents/${f}`)
   }
-  // transcripts name private people: only the list and the one checked copy (names removed) are published
+  // transcripts name private people: only the one checked copy (names removed) is published
   const tr = `${OUT}/towns/${slug}/transcripts`
   if (existsSync(tr)) {
-    const keep = TOWN.checkedTranscript ? ['index.json', `${TOWN.checkedTranscript}.checked.json`] : []
+    const keep = TOWN.checkedTranscript ? [`${TOWN.checkedTranscript}.checked.json`] : []
     if (!keep.length) remove(`${slug}/transcripts`)
     else for (const f of readdirSync(tr)) if (!keep.includes(f)) remove(`${slug}/transcripts/${f}`)
   }

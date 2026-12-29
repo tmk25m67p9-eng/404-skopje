@@ -42,6 +42,7 @@ import { ASKS } from './asks'
 import { CHANGES } from './changes'
 import { RECHECK } from './recheck'
 import { LINKS } from './links'
+import { SESSIONS } from './sessions'
 
 const day = (what: [string, string]) => ({ mk: `${what[0]}, 29.11.2026`, en: `${what[1]}, 29 Nov 2026` })
 
@@ -85,7 +86,7 @@ const town: Town = {
   },
   institutions: INSTITUTIONS,
   legibility: LEGIBILITY,
-  checkedTranscript: 'bbEpz8J-nwg', // 18th session, 28 Sep 2026: names removed by list and pattern, 6 Dec 2026
+  checkedTranscript: 'bbEpz8J-nwg', // part one of the 18th session, 28 Sep 2026: names removed by list and pattern, 6 Dec 2026
   priority: WEIGHT,
   severity: SEVERITY,
   checks: checksOf(CARDS),
@@ -119,6 +120,7 @@ const town: Town = {
     gazette: { n: '18. седница', url: MINUTES_18, session: '2026-09-28', label: { mk: 'Записник од 18. седница', en: 'Minutes of the 18th session' } },
     decisions: DECISIONS,
   },
+  sessions: SESSIONS,
   notes: {
     documentsLead: { mk: 'Годишниот извештај е скениран и не се пребарува. Овде е прочитан со машина, со пребарување, секогаш до оригиналната страница. Машинското читање греши, особено кај броеви и имиња.', en: 'The annual report is a scan that cannot be searched. Here it is read by machine, with search, always beside the original page. Machine reading makes mistakes, above all in numbers and names.' },
     sessionsMeasured: { mk: 'Записниците од 17. и 18. седница се пребарливи PDF-документи. Дневните редови се објавени до 22. седница (21.12.2026), а информациите од седниците до 20. (6.11.2026). Една страница наведува 69 снимки од седници на YouTube, до 10.12.2026; четири се приватни. Проверено на 24.12.2026. За 27 снимки на 29.11.2026 имаше автоматски титлови; тие стојат само на компјутерот на кој се проверува и не се објавуваат.', en: 'The minutes of the 17th and 18th sessions are searchable PDFs. Agendas are published up to the 22nd session (21 Dec 2026), and session summaries up to the 20th (6 Nov 2026). One page lists 69 session recordings on YouTube, up to 10 Dec 2026; four are private. Checked 24 Dec 2026. On 29 Nov 2026 automatic captions were found for 27 recordings; they stay on the checking computer and are not published.' },

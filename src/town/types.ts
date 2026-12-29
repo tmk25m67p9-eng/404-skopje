@@ -288,6 +288,8 @@ export type Town = {
   statute?: { url: string; name: T; note: T }
   /** Cited pages that show people or personal data: kit/evidence.mjs keeps only their fingerprint, no screenshot. */
   noScreenshot?: string[]
+  /** The council's sessions with their dates and recordings (src/towns/<slug>/sessions.ts). */
+  sessions?: CouncilSessions
   /** The one session transcript shown as a worked example (its video id). Its text is the checked copy, transcripts/<id>.checked.json,
    *  with private names removed; the other sessions are listed with their video only. Without this line no transcript file is published. */
   checkedTranscript?: string
@@ -424,4 +426,20 @@ export type Changes = {
     /** Our own mistake: a finding that was wrong and is corrected (it stays) or withdrawn (it leaves the site), and who pointed it out. */
     wrong?: { findings: number[]; as: 'corrected' | 'withdrawn'; by: 'us' | 'municipality' | 'outside' }
   }[]
+}
+
+/** What a session's date rests on. "invitation" and "agenda" say when it was called for, not that it was held. */
+export type SessionSource = 'minutes' | 'title' | 'overview' | 'gazette' | 'post' | 'invitation' | 'agenda'
+export type SessionVideo = { id: string; /** Length in seconds, where it was seen. */ s?: number; part?: T; /** Private on YouTube: listed, not linked. */ private?: boolean }
+export type CouncilSession = { n?: number; /** For a session without a number. */ name?: T; extra?: boolean; date?: string; from?: SessionSource; /** The page or file about this session. */ href?: string; videos?: SessionVideo[]; note?: T }
+export type CouncilSessions = {
+  checked: string
+  /** Whether recordings were found: for the sentence that says so. */
+  recordings: 'many' | 'one' | 'none'
+  /** Where recordings were looked for, and what was not looked at. */
+  looked: T
+  /** What the dates rest on and what is missing. */
+  about: T
+  /** By council term, newest first; sessions newest first. */
+  terms: { name: T; sessions: CouncilSession[] }[]
 }

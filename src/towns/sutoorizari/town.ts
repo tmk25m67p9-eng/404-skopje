@@ -37,6 +37,7 @@ import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budge
 import { HOME } from './home'
 import { LEGIBILITY } from './legibility'
 import { DOCUMENTS, DOC_TOPIC } from './documents'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -70,6 +71,7 @@ const town: Town = {
     name: { mk: 'Статут на Општина Шуто Оризари', en: 'Statute of the Municipality of Šuto Orizari' },
     note: { mk: 'PDF од насловната страница (март 2026); 19 страници, ниту една со текст што се пребарува. Читано (бројот на страници со текст) на 18.12.2026.', en: 'PDF linked from the home page (March 2026); 19 pages, none with text that can be searched. Read (pages with text counted) on 18 Dec 2026.' },
   },
+  sessions: SESSIONS,
   notes: {
     contractsOnSite: { mk: 'На сајтот има известувања за склучени договори (на пример декември 2026); сите договори се на националниот портал.', en: 'The site carries notices of concluded contracts (for example December 2026); all contracts are on the national portal.' },
     dutiesChecked: { mk: 'Проверени се менито и страниците на сајтот на 18.12.2026; текстот на PDF-документите не е пребаран за секоја обврска. Дел од обврските се проверени повторно на 20.12.2026.', en: 'The menu and the site’s pages were checked on 18 Dec 2026; the text of the PDF documents was not searched for every duty. Some duties were checked again on 20 Dec 2026.' },

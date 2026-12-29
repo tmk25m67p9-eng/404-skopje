@@ -1,20 +1,19 @@
 import { PageHead } from '../components/ui'
 import { Stat } from '../components/Stat'
 import { CALLOUTS } from '../callouts'
-import { SHOW_DRAFTS, TOWN, townFile } from '../town'
-import { useJson } from '../useJson'
-import { useT, type T } from '../i18n'
+import { SHOW_DRAFTS, TOWN } from '../town'
+import { one, useT, type T } from '../i18n'
 
 /** The hub of "Documents": one card per subpage, each with one number counted from the town's data. */
 export function DocumentsHub() {
   const t = useT()
-  const sessions = useJson<{ duration: number }[]>(townFile('transcripts/index.json'))
   const cards: { href: string; n: number | string; text: T; name: T; icon: string }[] = []
   const editions = (TOWN.documents ?? []).filter((d) => SHOW_DRAFTS || d.publish).length
   if (editions) cards.push({ href: '#/dokumenti/izdanija', n: editions, icon: 'file-pdf', name: { mk: 'Читливи верзии', en: 'Readable editions' }, text: { mk: 'документи што не се пребаруваа, направени читливи', en: 'documents that could not be searched, made readable' } })
-  if (TOWN.checkedTranscript) {
-    const hrs = sessions ? Math.round(sessions.reduce((s, i) => s + i.duration, 0) / 3600) : 0
-    cards.push({ href: '#/dokumenti/sednici', n: sessions ? sessions.length : '…', icon: 'video-recorder', name: { mk: 'Седници на Советот', en: 'Council sessions' }, text: hrs ? { mk: `седници, околу ${hrs} часа снимка`, en: `sessions, about ${hrs} hours of recording` } : { mk: 'седници на Советот', en: 'Council sessions' } })
+  if (TOWN.sessions) {
+    const all = TOWN.sessions.terms.flatMap((x) => x.sessions)
+    const videos = all.reduce((n, x) => n + (x.videos?.length ?? 0), 0)
+    cards.push({ href: '#/dokumenti/sednici', n: all.length, icon: 'video-recorder', name: { mk: 'Седници на Советот', en: 'Council sessions' }, text: { mk: `${one(all.length) ? 'седница' : 'седници'}, ${videos || 'без'} ${one(videos) ? 'снимка' : 'снимки'}`, en: `${all.length === 1 ? 'session' : 'sessions'}, ${videos || 'no'} ${videos === 1 ? 'recording' : 'recordings'}` } })
   }
   if (TOWN.contractsAll) cards.push({ href: '#/dokumenti/pari', n: TOWN.contractsAll.contracts.length, icon: 'file-text', name: { mk: 'Договори и пари', en: 'Contracts and money' }, text: TOWN.contractsAll.contracts.length % 10 === 1 && TOWN.contractsAll.contracts.length % 100 !== 11 ? { mk: 'договор', en: 'contracts' } : { mk: 'договори', en: 'contracts' } })
   if (TOWN.legibility) cards.push({ href: '#/dokumenti/citlivost', n: TOWN.legibility.items.length, icon: 'eye-slash', name: { mk: 'Читливост: резултати', en: 'Legibility: results' }, text: { mk: 'видови информации измерени', en: 'kinds of information measured' } })

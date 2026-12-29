@@ -39,6 +39,7 @@ import { PLAIN_EN } from './contracts-plain'
 import { CONTRACTS } from './contracts'
 import { LEGIBILITY } from './legibility'
 import { AREAS as BUDGET_AREAS, BUDGET_PDF, BUDGET_TOTAL, INCOME } from './budget'
+import { SESSIONS } from './sessions'
 
 const town: Town = {
   ...CARD, // name, official name, website and the date of the last check
@@ -103,6 +104,7 @@ const town: Town = {
       { kind: 'measure', what: { mk: 'Чекајте одговор. По закон рокот е 20 дена. Колку траеше? Како ве известија?', en: 'Wait for an answer. By law the deadline is 20 days. How long did it take? How were you told?' } },
     ],
   },
+  sessions: SESSIONS,
   notes: {
     howChecked: { mk: 'Страниците се читани во прелистувач и преку сајтот, а документите се преземени и броени (чуван е само текстот на документот со читлива верзија). Сè е читано по една страница во секунда, со почитување на robots.txt, на 18.12.2026.', en: 'The pages were checked in a browser and through the site, and the documents were downloaded and counted (only the text of the document with a readable edition was kept). Everything was read one page a second, obeying robots.txt, on 18 Dec 2026.' },
     contractsOnSite: { mk: 'Страницата „Јавни набавки“ на општината не ги вградува договорите: нуди само планови и индикатори.', en: 'The municipality’s “Public procurement” page does not embed the contracts: it offers only plans and indicators.' },

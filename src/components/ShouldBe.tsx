@@ -10,7 +10,7 @@ const TOOLS: Tool[] = [
   ...(B ? [{ id: 'budget' as const, icon: 'file-pdf', href: `#/dokumenti/izdanija?d=${B.doc}`, open: !!TOWN.documents?.some((d) => d.slug === B.doc && (SHOW_DRAFTS || d.publish)), title: B.title, desc: B.text }] : []),
   { id: 'sessions', icon: 'bank-fill', href: '#/dokumenti/sednici', open: !!TOWN.checkedTranscript,
     title: { mk: 'Седница на Советот со транскрипт', en: 'A council session with a transcript' },
-    desc: { mk: 'Една седница како пример: текстот може да се пребарува, поделен е на поглавја, означени се гласањата, а секој дел води до точното место во видеото.', en: 'One session, as an example: searchable text, chapters, voting points and a link to the video at the exact second.' } },
+    desc: { mk: 'Дел од една седница како пример: текстот може да се пребарува, поделен е на поглавја, означени се гласањата, а секој дел води до точното место во видеото.', en: 'Part of one session, as an example: searchable text, chapters, voting points and a link to the video at the exact second.' } },
 ]
 
 const FOR_TOPIC: Record<string, Tool['id']> = { money: 'budget', decisions: 'sessions' }

@@ -37,10 +37,6 @@
 .voorbeeld-theme.k-theme :is(.pill--w1, .pill--w2, .pill--w3, .frow :is(h3, h4), .home__found h3 a, .home__docs strong, .sm-pills--found .sm-weight, .k-tagbar__row--weight .pill--toggle)::before, .voorbeeld-theme.k-theme main .page .impgroup > :is(h2, h3)::before, .voorbeeld-theme.k-theme .pill.pill::before, .app .pr-status::before { inline-size: 10px !important; block-size: 10px !important; }
 .voorbeeld-theme.k-theme main .page .impgroup--info > :is(h2, h3)::before { background: var(--sm-blue); }
 
-/* 2c. "published late" is something wrong: red icon, the same tag as other statuses */
-.voorbeeld-theme.k-theme .sm-late { background: #fff; border: 1px solid var(--k-border); color: #0d0e12; }
-.voorbeeld-theme.k-theme .sm-late .k-icon { color: var(--k-danger); }
-
 /* 3. opening and closing */
 .voorbeeld-theme.k-theme main :is(.fold, .sm-disc) > summary::after, .voorbeeld-theme.k-theme main .utrecht-accordion__button::after { content: "+"; flex: none; min-inline-size: 1.5rem; font-size: 1.5rem; font-weight: 400; line-height: 1; text-align: center; color: var(--k-primary); }
 .voorbeeld-theme.k-theme main :is(.fold, .sm-disc)[open] > summary::after, .voorbeeld-theme.k-theme main .utrecht-accordion__button[aria-expanded="true"]::after { content: "−"; }

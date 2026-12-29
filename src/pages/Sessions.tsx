@@ -3,19 +3,28 @@ import { useEffect, useMemo, useState } from 'react'
 import { PageHead } from '../components/ui'
 import { Loading } from '../components/Loading'
 import { NlIcon } from '../ui/nl'
-import { Calc, CopyBlock, Disclosure } from '../smart/tool'
+import { Calc, Disclosure } from '../smart/tool'
 import { TOWN, townFile } from '../town'
 import { useJson } from '../useJson'
-import { longDate, useLang, useT } from '../i18n'
+import { longDate, one, useLang, useT, type T } from '../i18n'
+import type { CouncilSession, SessionSource } from '../town/types'
 import { Fold } from '../components/Fold'
 import { LatestSession } from '../components/LatestSession'
 import { byBody } from '../town/words'
 
-type Item = { id: string; title: string; published: string; held: string; post: string; url: string; duration: number; words: number; made: string; chapters: number; votes?: number }
-type Rec = Item & { source: string; chapters: { t: number; title: string }[]; votes: { t: number; text: string }[]; blocks: { t: number; text: string }[] }
+type Rec = { id: string; title: string; published: string; held: string; post: string; url: string; duration: number; words: number; made: string; source: string; chapters: { t: number; title: string }[]; votes: { t: number; text: string }[]; blocks: { t: number; text: string }[] }
 
 const clock = (s: number) => `${Math.floor(s / 3600)}:${String(Math.floor((s % 3600) / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`
-const hours = (s: number) => `${Math.floor(s / 3600)} ч ${String(Math.floor((s % 3600) / 60)).padStart(2, '0')} мин`
+const length = (s: number): T => {
+  const h = Math.floor(s / 3600)
+  const m = Math.floor((s % 3600) / 60)
+  if (!h && !m) return { mk: `${s} сек`, en: `${s} sec` }
+  return h ? { mk: `${h} ч ${String(m).padStart(2, '0')} мин`, en: `${h} h ${String(m).padStart(2, '0')} min` } : { mk: `${m} мин`, en: `${m} min` }
+}
+/** "18. седница"; a session without a number has a name. */
+const nameOf = (s: CouncilSession): T => s.n === undefined ? (s.name ?? { mk: 'Седница', en: 'Session' }) : { mk: `${s.n}. ${s.extra ? 'вонредна ' : ''}седница`, en: `Session ${s.n}${s.extra ? ' (extraordinary)' : ''}` }
+const all = (): CouncilSession[] => TOWN.sessions?.terms.flatMap((x) => x.sessions) ?? []
+const watch = (id: string) => `https://www.youtube.com/watch?v=${id}`
 const days = (a: string, b: string) => Math.round((new Date(b).getTime() - new Date(a).getTime()) / 86_400_000)
 const at = (url: string, s: number) => `${url}&t=${s}s`
 
@@ -27,81 +36,81 @@ function useQ() {
   return q
 }
 
-/** WordPress titles arrive with HTML entities (&#8211;). */
-const plain = (s: string) => { const e = document.createElement('textarea'); e.innerHTML = s; return e.value }
+const TRAIL = [{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Седници на Советот', en: 'Council sessions' } }]
 
 export function Sessions() {
-  const t = useT()
   const id = useQ().get('id')
-  const open = !!TOWN.checkedTranscript
-  if (!open) {
-    return (
-      <div className="k-container page">
-        <PageHead trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Седници на Советот', en: 'Council sessions' } }]} title={{ mk: 'Транскрипти на седници', en: 'Session transcripts' }} />
-        <Notice kind="note" title={t({ mk: 'Се подготвуваат', en: 'In preparation' })}>{t({ mk: 'Транскриптите уште не се објавени: прво треба да се отстранат приватните имиња и да се провери текстот.', en: 'No transcripts are published yet: private names must first be removed and the text checked.' })}</Notice>
-      </div>
-    )
-  }
   return id ? <Reader id={id} /> : <List />
 }
 
-/** The transcripts are not stored in the repository (sessions name private people): a fresh copy says so, and how to make them. */
-function NotMade() {
+/** What the date rests on: an invitation says when a session was called for, not that it was held. */
+const FROM: Record<SessionSource, T> = {
+  minutes: { mk: 'датум од записникот', en: 'date from the minutes' },
+  title: { mk: 'датум од насловот на снимката', en: 'date from the recording’s title' },
+  overview: { mk: 'датум од прегледот на општината', en: 'date from the municipality’s overview' },
+  gazette: { mk: 'датум од службениот гласник', en: 'date from the official gazette' },
+  post: { mk: 'датум од вест на сајтот', en: 'date from a news post on the site' },
+  invitation: { mk: 'закажана за овој датум, според поканата', en: 'called for this date, by the invitation' },
+  agenda: { mk: 'закажана за овој датум, според дневниот ред', en: 'called for this date, by the agenda' },
+}
+
+function Rows({ sessions }: { sessions: CouncilSession[] }) {
   const t = useT()
+  const { lang } = useLang()
   return (
-    <div className="k-container page">
-      <PageHead trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Седници на Советот', en: 'Council sessions' } }]} title={{ mk: 'Седниците на Советот: пребарливи и со поглавја', en: 'Council sessions: searchable, with chapters' }} />
-      <Notice kind="note" title={t({ mk: 'Тука уште нема транскрипти', en: 'There are no transcripts here yet' })}>
-        {t({ mk: 'Транскриптите не се чуваат во складиштето бидејќи на седниците се споменуваат приватни лица. Направете ги на вашиот компјутер:', en: 'Transcripts are not stored in the repository, because private people are named at sessions. Make them on your computer:' })}
-        <CopyBlock code label="Terminal" text={'python3 kit/transcripts.py collect\npython3 kit/transcripts.py fetch'} />
-        {t({ mk: 'Потребен е yt-dlp. Адресата на општинскиот сајт стои на почетокот на kit/transcripts.py.', en: 'You need yt-dlp. The address of the municipality’s site is set at the top of kit/transcripts.py.' })}
-      </Notice>
-    </div>
+    <ul className="sm-sessions">
+      {sessions.map((s, i) => {
+        const videos = s.videos ?? []
+        const text = videos.find((v) => v.id === TOWN.checkedTranscript)
+        const name = t(nameOf(s))
+        return (
+          <li key={i} className="sm-session">
+            <span className="sm-date" aria-hidden="true">{s.date ? <><strong>{new Date(s.date).getUTCDate()}</strong><small>{longDate(s.date, lang).replace(/^\d+\.?\s*/, '')}</small></> : <small>{t({ mk: 'без датум', en: 'no date' })}</small>}</span>
+            <div className="sm-sessions__text">
+              <h3 className="sm-sessions__title">{name}</h3>
+              <p className="sm-sessions__meta">{s.date && <span className="k-sr">{longDate(s.date, lang)}, </span>}{s.from ? t(FROM[s.from]) : t({ mk: 'Датумот не го најдовме.', en: 'We did not find the date.' })}</p>
+              {s.note && <p className="sm-sessions__meta">{t(s.note)}</p>}
+              {(videos.length > 0 || s.href) && (
+                <ul className="sm-session__links">
+                  {text && <li><a href={`#/dokumenti/sednici?id=${text.id}`}><strong>{t({ mk: 'Транскрипт', en: 'Transcript' })}</strong>{text.part && ` (${t(text.part)})`}</a></li>}
+                  {videos.map((v, k) => {
+                    const what = v.part ? t({ mk: `Снимка, ${v.part.mk}`, en: `Recording, ${v.part.en}` }) : videos.length > 1 ? t({ mk: `Снимка ${k + 1}`, en: `Recording ${k + 1}` }) : t({ mk: 'Снимка', en: 'Recording' })
+                    return <li key={v.id}>{v.private ? <span className="sm-sessions__meta">{what}: {t({ mk: 'приватна на YouTube', en: 'private on YouTube' })}</span> : <><a href={watch(v.id)} target="_blank" rel="noreferrer">{what}<span className="k-sr">, {name}</span></a>{v.s && <span className="sm-sessions__meta"> {t(length(v.s))}</span>}</>}</li>
+                  })}
+                  {s.href && <li><a href={s.href} target="_blank" rel="noreferrer">{t({ mk: 'Извор', en: 'Source' })}<span className="k-sr">, {name}</span></a></li>}
+                </ul>
+              )}
+            </div>
+          </li>
+        )
+      })}
+    </ul>
   )
 }
 
 function List() {
   const t = useT()
-  const { lang } = useLang()
-  const idx = useJson<Item[]>(townFile('transcripts/index.json'))
-  const example = TOWN.checkedTranscript
-  if (idx === null) return <Loading trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Седници на Советот', en: 'Council sessions' } }]} title={{ mk: 'Седниците на Советот: пребарливи и со поглавја', en: 'Council sessions: searchable, with chapters' }} />
-  if (!idx || !idx.length) return <NotMade />
-  const items = idx
-  const hrs = items.reduce((s, i) => s + i.duration, 0)
+  const S = TOWN.sessions
+  if (!S) return <div className="k-container page"><PageHead trail={TRAIL} title={{ mk: 'Седници на Советот', en: 'Council sessions' }} /><p>{t({ mk: 'Списокот со седници уште не е направен.', en: 'The list of sessions has not been made yet.' })}</p></div>
+  const list = all()
+  const videos = list.flatMap((s) => s.videos ?? [])
+  const n = list.length
+  const v = videos.length
+  const example = list.find((s) => s.videos?.some((x) => x.id === TOWN.checkedTranscript))
+  const lead: T = n === 0
+    ? { mk: 'Не најдовме ниту една седница со датум, ниту снимка.', en: 'We found no session with a date, and no recording.' }
+    : { mk: `${n} ${one(n) ? 'седница' : 'седници'}${v ? ` и ${v} ${one(v) ? 'снимка' : 'снимки'} на YouTube` : ''}. Не е целосен список: тука е само она што го најдовме.`, en: `${n} ${n === 1 ? 'session' : 'sessions'}${v ? ` and ${v} ${v === 1 ? 'recording' : 'recordings'} on YouTube` : ''}. Not a complete list: only what we found is here.` }
   return (
     <div className="k-container page">
-      <PageHead
-        trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Седници на Советот', en: 'Council sessions' } }]}
-        eyebrow={{ mk: 'Како би требало да биде', en: 'As it should have been' }}
-        title={{ mk: 'Седниците на Советот: пребарливи и со поглавја', en: 'Council sessions: searchable, with chapters' }}
-        lead={{ mk: `${items.length} седници, вкупно околу ${Math.round(hrs / 3600)} часа снимка. Една, како пример, има текст што може да се пребарува, поделен на поглавја и со означени гласања, а секој дел води до точното место во видеото. За другите има само линк до снимката.`, en: `${items.length} sessions, about ${Math.round(hrs / 3600)} hours of recording in all. One, as an example, has searchable text, chapters, voting points and a link to the video at the exact second. The others lead to the recording.` }}
-      />
-      {items.some((i) => i.id === example) && <p><a className="sm-btn sm-btn--blue" href={`#/dokumenti/sednici?id=${example}`}>{t({ mk: 'Отворете го примерот со транскрипт', en: 'Open the example with a transcript' })} <span aria-hidden="true">→</span></a></p>}
-      {(() => { const d = items.map((i) => i.held || i.published).filter(Boolean).sort(); return <p className="source">{t({ mk: `Опфаќа снимки од ${longDate(d[0], 'mk')} до ${longDate(d[d.length - 1], 'mk')}. Подоцнежните уште не се додадени.`, en: `Covers recordings from ${longDate(d[0], 'en')} to ${longDate(d[d.length - 1], 'en')}. Later ones are not added yet.` })}</p> })()}
+      <PageHead trail={TRAIL} title={{ mk: 'Седници на Советот', en: 'Council sessions' }} lead={lead} />
+      {S.recordings !== 'many' && <Notice kind="note" title={t(S.recordings === 'none' ? { mk: 'Не најдовме снимки од седниците', en: 'We found no recordings of the sessions' } : { mk: 'Најдовме снимка само од една седница', en: 'We found a recording of only one session' })}>{t(S.recordings === 'none' ? { mk: 'Тоа не значи дека нема. Каде баравме, пишува на крајот.', en: 'That does not mean there are none. Where we looked is said at the end.' } : { mk: 'Тоа не значи дека други нема. Каде баравме, пишува на крајот.', en: 'That does not mean there are no others. Where we looked is said at the end.' })}</Notice>}
+      {example && <p><a className="sm-btn sm-btn--blue" href={`#/dokumenti/sednici?id=${TOWN.checkedTranscript}`}>{t({ mk: 'Отворете го примерот со транскрипт', en: 'Open the example with a transcript' })} <span aria-hidden="true">→</span></a></p>}
       {TOWN.council?.latest && <Fold title={t({ mk: 'Последна седница', en: 'Latest session' })}><LatestSession showLink={false} /></Fold>}
-      <h2 className="sr-only">{t({ mk: 'Сите седници', en: 'All sessions' })}</h2>
-      <ul className="sm-sessions">
-        {items.map((i) => {
-          const gap = i.held ? days(i.held, i.published) : 0
-          const day = i.held || i.published
-          const text = i.id === example
-          return (
-            <li key={i.id}>
-              <a href={text ? `#/dokumenti/sednici?id=${i.id}` : i.url} {...(text ? {} : { target: '_blank', rel: 'noreferrer' })}>
-                <span className="sm-date" aria-hidden="true"><strong>{new Date(day).getUTCDate()}</strong><small>{longDate(day, lang).replace(/^\d+\.?\s*/, '')}</small></span>
-                <span className="sm-sessions__text">
-                  <span className="sm-sessions__title">{plain(i.title)}</span>
-                  <span className="sm-sessions__meta"><span className="k-sr">{longDate(day, lang)} · </span>{hours(i.duration)} · {text ? <strong>{t({ mk: 'со транскрипт', en: 'with transcript' })}</strong> : t({ mk: 'снимка на YouTube', en: 'recording on YouTube' })}</span>
-                  {!/20\d\d/.test(i.title) && <span className="sm-sessions__meta">{t({ mk: 'Во насловот нема број ни датум на седницата.', en: 'The title gives no session number or date.' })}</span>}
-                  {gap > 7 && <span className="sm-late"><NlIcon name="calendar-x" size="sm" /> {t({ mk: `снимката е објавена ${gap} дена подоцна`, en: `recording posted ${gap} days later` })}</span>}
-                </span>
-                <span className="sm-sessions__go" aria-hidden="true">{text ? '→' : '↗'}</span>
-              </a>
-            </li>
-          )
-        })}
-      </ul>
+      {S.terms.map((x, i) => <Fold key={x.name.en} title={t(x.name)} count={x.sessions.length} open={i === 0}><Rows sessions={x.sessions} /></Fold>)}
+      <h2>{t({ mk: 'Од каде е списокот', en: 'Where the list comes from' })}</h2>
+      <p>{t(S.about)}</p>
+      <p>{t({ mk: 'Каде баравме снимки: ', en: 'Where we looked for recordings: ' })}{t(S.looked)}</p>
+      <p className="source">{t({ mk: `Проверено на ${longDate(S.checked, 'mk')}.`, en: `Checked on ${longDate(S.checked, 'en')}.` })}</p>
     </div>
   )
 }
@@ -114,18 +123,30 @@ function Reader({ id }: { id: string }) {
   const hits = useMemo(() => (r && q.trim() ? r.blocks.filter((b) => b.text.toLowerCase().includes(q.trim().toLowerCase())) : []), [r, q])
   if (r === null) return <Loading trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { label: { mk: 'Седници на Советот', en: 'Council sessions' } }]} title={{ mk: 'Транскрипт од седница', en: 'Session transcript' }} />
   if (r === false || id !== TOWN.checkedTranscript) return <div className="k-container page"><p>{t({ mk: 'Нема таков транскрипт.', en: 'No such transcript.' })} <a href="#/dokumenti/sednici">{t({ mk: 'Назад', en: 'Back' })}</a></p></div>
+  const session = all().find((x) => x.videos?.some((v) => v.id === id))
+  const video = session?.videos?.find((v) => v.id === id)
+  const others = session?.videos?.filter((v) => v.id !== id && !v.private) ?? []
+  const name = session ? nameOf(session) : { mk: 'Седница', en: 'Session' }
+  const title: T = { mk: `${name.mk} на Советот${video?.part ? `, ${video.part.mk}` : ''}`, en: `Council ${name.en.toLowerCase()}${video?.part ? `, ${video.part.en}` : ''}` }
   const gap = r.held ? days(r.held, r.published) : 0
   const list = q.trim() ? hits : r.blocks.slice(0, limit)
   const mark = (s: string) => (q.trim() ? s.split(new RegExp(`(${q.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'ig')).map((p, i) => (i % 2 ? <mark key={i}>{p}</mark> : p)) : s)
   return (
     <div className="k-container page">
       <PageHead
-        trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { href: '#/dokumenti/sednici', label: { mk: 'Седници на Советот', en: 'Council sessions' } }, { label: { mk: plain(r.title), en: plain(r.title) } }]}
+        trail={[{ href: '#/dokumenti', label: { mk: 'Документи', en: 'Documents' } }, { href: '#/dokumenti/sednici', label: { mk: 'Седници на Советот', en: 'Council sessions' } }, { label: title }]}
         eyebrow={{ mk: `Седница, ${r.held ? longDate(r.held, 'mk') : longDate(r.published, 'mk')}`, en: `Session, ${r.held ? longDate(r.held, 'en') : longDate(r.published, 'en')}` }}
-        title={{ mk: plain(r.title), en: plain(r.title) }}
-        lead={{ mk: `${hours(r.duration)}, ${r.words.toLocaleString('de-DE')} зборови.`, en: `${hours(r.duration)}, ${r.words.toLocaleString('en')} words.` }}
+        title={title}
+        lead={{ mk: `${length(r.duration).mk}, ${r.words.toLocaleString('de-DE')} зборови.`, en: `${length(r.duration).en}, ${r.words.toLocaleString('en')} words.` }}
       />
       {gap > 7 && <Notice kind="stop" title={t({ mk: `Снимката е објавена ${gap} дена по седницата`, en: `The recording was posted ${gap} days after the session` })}>{t({ mk: `Седницата е одржана на ${longDate(r.held, 'mk')}, а објавата со снимката е од ${longDate(r.published, 'mk')}.`, en: `The session was held on ${longDate(r.held, 'en')}; the post with the recording is dated ${longDate(r.published, 'en')}.` })}</Notice>}
+      {video?.part && others.length > 0 && (
+        <Notice kind="note" title={t({ mk: 'Ова не е целата седница', en: 'This is not the whole session' })}>
+          <p>{t({ mk: `Транскриптот е само од една од ${others.length + 1} снимки од оваа седница. Другите немаат транскрипт:`, en: `The transcript covers only one of the ${others.length + 1} recordings of this session. The others have no transcript:` })}</p>
+          <ul>{others.map((v) => <li key={v.id}><a href={watch(v.id)} target="_blank" rel="noreferrer">{t(v.part ?? { mk: 'снимка', en: 'recording' })}</a>{v.s && `, ${t(length(v.s))}`}</li>)}</ul>
+          {session?.note && <p>{t(session.note)}</p>}
+        </Notice>
+      )}
       <Notice kind="note" title={t({ mk: 'Пример: приватните имиња се отстранети', en: 'An example: private names are removed' })}>
         {t({ mk: 'Имињата на функционерите и на вработените во јавните служби остануваат. Имињата на приватни лица, една фирма спомената во лична приказна и личните податоци се заменети со ознака во загради. Еден навредлив збор што го употребил говорникот е зацрнет (█). Во машинскиот текст може да останало име што не е препознаено.', en: 'The names of officials and public employees stay. Private people’s names, a company named with a personal story, and personal details are replaced by a mark in brackets. One insulting word that a speaker used is blacked out (█). Machine-made text can hide a name that was not recognised.' })}
       </Notice>
@@ -133,7 +154,7 @@ function Reader({ id }: { id: string }) {
         {t({ mk: 'Текстот го направи YouTube автоматски: може да има погрешни зборови, имиња и броеви. Меродавно е видеото: секое означено време води токму до тој момент.', en: 'The text was made automatically by YouTube: wrong words, names and numbers are possible. The video is the source: every time links to that second.' })}
       </Notice>
       <ul className="sm-figures">
-        <li><strong>{hours(r.duration)}</strong><span>{t({ mk: 'снимка', en: 'of recording' })}</span></li>
+        <li><strong>{t(length(r.duration))}</strong><span>{t({ mk: 'снимка', en: 'of recording' })}</span></li>
         <li><strong>{r.words.toLocaleString('de-DE')}</strong><span>{t({ mk: 'зборови', en: 'words' })}</span></li>
         <li><strong>{r.votes.length}</strong><span>{t({ mk: 'пронајдени гласања', en: 'votes found' })}</span></li>
       </ul>
