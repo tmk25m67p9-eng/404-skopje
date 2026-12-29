@@ -393,6 +393,8 @@ html:has(dialog.sm-menu[open]), html:has(dialog.sm-search[open]) { overflow: hid
 @media (hover: hover) { .k-theme .sm-places a:hover { border-color: var(--sm-green); } .k-theme .sm-places a:hover .sm-places__name { color: var(--sm-blue); text-decoration: underline; } }
 /* with no municipality open the band holds only “choose a municipality”; from this width the header shows that link itself */
 @media (min-width: 960px) { .sm-placebar--area { display: none; } :root:has(.sm-placebar--area) { --sm-bar: 0px; } }
+/* on the area's home page it comes and goes with scrolling, so it lies over the page and moves nothing */
+.sm-placebar--over { position: absolute; inset-inline: 0; inset-block-start: 100%; }
 @media print { .sm-placebar { display: none !important; } }
 
 /* the apps' and forms' main buttons hover the same way */

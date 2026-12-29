@@ -266,13 +266,16 @@ function Sources() {
 }
 
 export const budget: AppDef = {
+  about: B.proposed
+    ? { mk: 'Официјалниот предлог-буџет е составен од табели со шифри и износи. Овде истите бројки се подредени по области и објаснети со обични зборови, за да видите за што се предложени парите и без сметководствено знаење.', en: 'The official budget proposal is made of tables of codes and amounts. Here the same figures are arranged by area and explained in plain words, so you can see what the money is proposed for without knowing accounting.' }
+    : { mk: 'Официјалниот буџет е составен од табели со шифри и износи. Овде истите бројки се подредени по области и објаснети со обични зборови, за да видите на што одат парите и без сметководствено знаење.', en: 'The official budget is made of tables of codes and amounts. Here the same figures are arranged by area and explained in plain words, so you can see where the money goes without knowing accounting.' },
   source: { label: B.proposed ? { mk: `Предлог-буџет за ${B.year}`, en: `Proposed budget for ${B.year}` } : { mk: `Буџет за ${B.year}`, en: `Budget for ${B.year}` }, href: B.pdf },
   views: [
-    { id: 'pregled', label: { mk: 'Преглед', en: 'Overview' }, title: B.proposed ? { mk: `Предлог-буџетот за ${B.year}`, en: `The proposed ${B.year} budget` } : { mk: `Буџетот за ${B.year}`, en: `The ${B.year} budget` }, lead: B.proposed ? { mk: 'Колку пари се предложени и за што. Ова не е усвоениот буџет.', en: 'How much money is proposed, and for what. This is not the adopted budget.' } : { mk: 'Колку пари има и на што се трошат.', en: 'How much money there is, and what it is spent on.' }, Page: Overview },
-    { id: 'iznos', label: { mk: 'Вашиот износ', en: 'Your amount' }, title: { mk: 'Каде би отишол вашиот износ', en: 'Where your amount would go' }, Page: Mine },
-    { id: 'proekti', label: { mk: 'Проекти', en: 'Projects' }, title: { mk: 'Сите ставки и проекти', en: 'Every line and project' }, Page: Projects },
-    { id: 'prihodi', label: { mk: 'Приходи', en: 'Income' }, title: { mk: 'Од каде доаѓаат парите', en: 'Where the money comes from' }, Page: Income },
-    { id: 'glasaj', label: { mk: 'Гласајте', en: 'Vote' }, title: { mk: 'Вие одлучувате за 10 милиони денари', en: 'You decide on 10 million denars' }, lead: { mk: 'Во многу европски градови жителите сами гласаат за дел од буџетот.', en: 'In many European towns residents vote on part of the budget themselves.' }, Page: Vote },
-    { id: 'izvori', label: { mk: 'Извори', en: 'Sources' }, title: { mk: 'Извори и белешки', en: 'Sources and notes' }, Page: Sources },
+    { id: 'pregled', icon: 'coins-hand', label: { mk: 'Преглед', en: 'Overview' }, title: B.proposed ? { mk: `Предлог-буџетот за ${B.year}`, en: `The proposed ${B.year} budget` } : { mk: `Буџетот за ${B.year}`, en: `The ${B.year} budget` }, lead: B.proposed ? { mk: 'Колку пари се предложени и за што. Ова не е усвоениот буџет.', en: 'How much money is proposed, and for what. This is not the adopted budget.' } : { mk: 'Колку пари има и на што се трошат.', en: 'How much money there is, and what it is spent on.' }, Page: Overview },
+    { id: 'iznos', icon: 'person', label: { mk: 'Вашиот износ', en: 'Your amount' }, title: { mk: 'Каде би отишол вашиот износ', en: 'Where your amount would go' }, Page: Mine },
+    { id: 'proekti', icon: 'search', label: { mk: 'Проекти', en: 'Projects' }, title: { mk: 'Сите ставки и проекти', en: 'Every line and project' }, Page: Projects },
+    { id: 'prihodi', icon: 'trend-up', label: { mk: 'Приходи', en: 'Income' }, title: { mk: 'Од каде доаѓаат парите', en: 'Where the money comes from' }, Page: Income },
+    { id: 'glasaj', icon: 'check-circle', label: { mk: 'Гласајте', en: 'Vote' }, title: { mk: 'Вие одлучувате за 10 милиони денари', en: 'You decide on 10 million denars' }, lead: { mk: 'Во многу европски градови жителите сами гласаат за дел од буџетот.', en: 'In many European towns residents vote on part of the budget themselves.' }, Page: Vote },
+    { id: 'izvori', icon: 'file-text', label: { mk: 'Извори', en: 'Sources' }, title: { mk: 'Извори и белешки', en: 'Sources and notes' }, Page: Sources },
   ],
 }

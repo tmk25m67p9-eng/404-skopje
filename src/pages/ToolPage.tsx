@@ -22,7 +22,7 @@ const loaded: Partial<Record<OwnApp, AppDef>> = {}
 
 const TRAIL = { href: '#/kako-moze', label: { mk: 'Како може подобро', en: 'How it could be' } }
 
-/** The screens of a tool: a quiet row of words under its title, one level below the site's menu. */
+/** The screens of a tool: a row of white buttons under its title, one level below the site's menu. */
 function Screens({ id, app, at }: { id: OwnApp; app: AppDef; at: string }) {
   const t = useT()
   const list = useRef<HTMLUListElement>(null)
@@ -30,13 +30,13 @@ function Screens({ id, app, at }: { id: OwnApp; app: AppDef; at: string }) {
   // biome-ignore lint/correctness/useExhaustiveDependencies: the dependency is there to run this again on every change of screen
   useEffect(() => {
     const row = list.current, open = row?.querySelector('[aria-current]')
-    if (row && open) row.scrollLeft += open.getBoundingClientRect().left - row.getBoundingClientRect().left - 48
+    if (row && open) row.scrollLeft += open.getBoundingClientRect().left - row.getBoundingClientRect().left - 12
   }, [at])
   return (
     <nav className="toolnav" data-keep-scroll aria-label={t({ mk: `Екрани на алатката „${toolTitle(id).mk}“`, en: `Screens of the tool “${toolTitle(id).en}”` })}>
       <ul ref={list}>
         {app.views.filter((v) => !v.within).map((v) => (
-          <li key={v.id}><a href={screen(id, v.id)} aria-current={v.id === at ? 'page' : app.views.some((x) => x.id === at && x.within === v.id) ? 'true' : undefined}>{t(v.label)}</a></li>
+          <li key={v.id}><a href={screen(id, v.id)} aria-current={v.id === at ? 'page' : app.views.some((x) => x.id === at && x.within === v.id) ? 'true' : undefined}>{v.icon && <NlIcon name={v.icon} size="md" />} {t(v.label)}</a></li>
         ))}
       </ul>
     </nav>
@@ -87,6 +87,7 @@ export function ToolPage() {
           title={name}
           docTitle={docTitle}
           art={<Art id={id} />}
+          intro={app?.about}
           label={<p className="toollabel"><NlIcon name="exclamation-triangle" size="md" /><span><strong>{t({ mk: 'Алатка прототип.', en: 'Prototype tool.' })}</strong> {t({ mk: 'Ова не е официјална услуга и ништо не се испраќа.', en: 'This is not an official service and nothing is sent.' })}</span></p>}
         />
         {app && view && <Screens id={id} app={app} at={view.id} />}

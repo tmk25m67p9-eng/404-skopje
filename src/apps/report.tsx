@@ -109,11 +109,12 @@ function Reader() {
 }
 
 const views: View[] = [
-  { id: 'rezultati', label: { mk: 'Резултати', en: 'Results' }, title: { mk: 'Што не работи на официјалните страници', en: 'What does not work on the official sites' }, lead: { mk: 'Кај секој пример има линк, за да проверите сами.', en: 'Every example has a link, so you can check it yourself.' }, Page: Results },
-  { id: 'brojki', label: { mk: 'Бројки', en: 'Numbers' }, title: { mk: 'Во бројки', en: 'In numbers' }, Page: Numbers },
-  { id: 'chitac', label: { mk: 'Читач на екран', en: 'Screen reader' }, title: { mk: 'Чујте како слеп жител ја „чита“ страницата', en: 'Hear the page as a blind resident does' }, Page: Reader },
+  { id: 'rezultati', icon: 'slash-circle', label: { mk: 'Резултати', en: 'Results' }, title: { mk: 'Што не работи на официјалните страници', en: 'What does not work on the official sites' }, lead: { mk: 'Кај секој пример има линк, за да проверите сами.', en: 'Every example has a link, so you can check it yourself.' }, Page: Results },
+  { id: 'brojki', icon: 'trend-up', label: { mk: 'Бројки', en: 'Numbers' }, title: { mk: 'Во бројки', en: 'In numbers' }, Page: Numbers },
+  { id: 'chitac', icon: 'eye-slash', label: { mk: 'Читач на екран', en: 'Screen reader' }, title: { mk: 'Чујте како слеп жител ја „чита“ страницата', en: 'Hear the page as a blind resident does' }, Page: Reader },
 ]
 
 export const report: AppDef = {
+  about: { mk: 'Алатката на едно место собира што не работи на официјалните сајтови, со линк кај секој пример за да проверите сами. Покажува и како слеп жител ја слуша страницата, за да биде јасно зошто грешките треба да се поправат.', en: 'The tool brings together what does not work on the official sites, with a link for every example so you can check it yourself. It also shows how a blind resident hears a page, to make clear why the faults need fixing.' },
   source: { label: { mk: new URL(TOWN.site).host, en: new URL(TOWN.site).host }, href: TOWN.site }, views,
 }

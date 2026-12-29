@@ -82,7 +82,8 @@ export function Shell({ children, kiosk }: { children: ReactNode; kiosk: boolean
           <div className="sm-header__tools">
             {!kiosk && <button type="button" className="sm-btn sm-btn--line sm-btn--search" onClick={() => setSearch(true)} aria-haspopup="dialog" aria-label={t({ mk: 'Пребарајте', en: 'Search' })} title={t({ mk: 'Пребарајте', en: 'Search' })}><NlIcon name="search" size="md" /></button>}
             <LangSwitch />
-            {!kiosk && <button type="button" className="sm-btn sm-btn--blue sm-btn--icon sm-btn--menu" onClick={() => setMenu(true)} aria-haspopup="dialog" aria-label={t({ mk: 'Мени', en: 'Menu' })}><NlIcon name="menu" size="md" /></button>}
+            {/* the menu holds a municipality’s sections: with none open there is nothing to put in it, and the language switch takes its place */}
+            {!kiosk && hasPlace() && <button type="button" className="sm-btn sm-btn--blue sm-btn--icon sm-btn--menu" onClick={() => setMenu(true)} aria-haspopup="dialog" aria-label={t({ mk: 'Мени', en: 'Menu' })}><NlIcon name="menu" size="md" /></button>}
           </div>
         </div>
       </header>
@@ -108,7 +109,7 @@ export function Shell({ children, kiosk }: { children: ReactNode; kiosk: boolean
         </div>
         <p className="k-container sm-footer__legal">© 2026{TOWN.checked ? t({ mk: `, состојба на ${longDate(lastChecked(), lang)}`, en: `, a snapshot of ${longDate(lastChecked(), lang)}` }) : ''}. {t(CODE_STATE)}</p>
       </footer>
-      {!kiosk && <><Menu open={menu} route={route} onClose={() => setMenu(false)} /><Search open={search} onClose={() => setSearch(false)} /></>}
+      {!kiosk && <>{hasPlace() && <Menu open={menu} route={route} onClose={() => setMenu(false)} />}<Search open={search} onClose={() => setSearch(false)} /></>}
     </>
   )
 }

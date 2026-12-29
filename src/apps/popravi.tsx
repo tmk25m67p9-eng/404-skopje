@@ -393,11 +393,12 @@ function Today() {
 }
 
 export const popravi: AppDef = {
+  about: { mk: 'Означете го местото на картата, опишете го проблемот и видете која служба е надлежна. Секоја пријава би имала број и јавен статус, па секој би можел да види што е веќе пријавено и што е направено.', en: 'Mark the spot on the map, describe the problem and see which service is responsible. Every report would have a number and a public status, so anyone could see what has already been reported and what was done.' },
   source: { label: { mk: new URL(TOWN.site).host, en: new URL(TOWN.site).host }, href: TOWN.site },
   views: [
-    { id: 'prijavi', label: { mk: 'Нова пријава', en: 'New report' }, title: { mk: 'Пријавете проблем', en: 'Report a problem' }, lead: { mk: 'Дупка, темна улица или полн контејнер: означете каде е и опишете го.', en: 'A pothole, a dark street or a full bin: mark where it is and describe it.' }, Page: Report },
-    { id: 'karta', label: { mk: 'Сите пријави', en: 'All reports' }, title: { mk: 'Пријавени проблеми', en: 'Reported problems' }, lead: { mk: 'Како би изгледала јавна карта. Примерите се измислени.', en: 'What a public map could look like. The examples are made up.' }, Page: All },
+    { id: 'prijavi', icon: 'send', label: { mk: 'Нова пријава', en: 'New report' }, title: { mk: 'Пријавете проблем', en: 'Report a problem' }, lead: { mk: 'Дупка, темна улица или полн контејнер: означете каде е и опишете го.', en: 'A pothole, a dark street or a full bin: mark where it is and describe it.' }, Page: Report },
+    { id: 'karta', icon: 'signpost-split', label: { mk: 'Сите пријави', en: 'All reports' }, title: { mk: 'Пријавени проблеми', en: 'Reported problems' }, lead: { mk: 'Како би изгледала јавна карта. Примерите се измислени.', en: 'What a public map could look like. The examples are made up.' }, Page: All },
     { id: 'prijava', within: 'karta', label: { mk: 'Пријава', en: 'Report' }, title: { mk: 'Пријава', en: 'Report' }, Page: One },
-    { id: 'denes', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се пријавува денес', en: 'How it is reported today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
+    { id: 'denes', icon: 'slash-circle', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се пријавува денес', en: 'How it is reported today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
   ],
 }

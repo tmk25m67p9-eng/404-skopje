@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useLang, useT } from '../i18n'
-import { AREA, MULTI, TOWN, hasPlace } from '../town'
+import { AREA, MULTI, TOWN } from '../town'
 import { NlIcon } from '../ui/nl'
 import { REQUEST, isIn, sections, toArea } from './nav'
 import { Logo } from './Logo'
@@ -52,7 +52,7 @@ export function Menu({ open, route, onClose }: { open: boolean; route: string; o
               </li>
             ))}
           </ul>
-          {hasPlace() && <a className="sm-btn sm-btn--blue sm-menu__request" href={REQUEST.href} onClick={onClose} aria-current={route === 'prashaj' ? 'page' : undefined}>{t(REQUEST.label)}</a>}
+          <a className="sm-btn sm-btn--blue sm-menu__request" href={REQUEST.href} onClick={onClose} aria-current={route === 'prashaj' ? 'page' : undefined}>{t(REQUEST.label)}</a>
           <ul className="sm-menu__small">
             <li><a href="#/" onClick={onClose}>{t({ mk: 'Почетна', en: 'Home' })}</a></li>
             <li><a href="#/pristapnost" onClick={onClose}>{t({ mk: 'Пристапност', en: 'Accessibility' })}</a></li>

@@ -147,11 +147,12 @@ function Fieldwork() {
 }
 
 export const paper: AppDef = {
+  about: byBody({ mk: 'Вака општината би можела да прима барања преку интернет. Податоците што институциите веќе ги имаат би биле пополнети, па не би морале да печатите, да копирате документи или да чекате на шалтер, а состојбата би ја следеле на екран.', en: 'This is how the municipality could take applications online. Details that public bodies already hold would be filled in, so you would not have to print, copy documents or queue at a counter, and you could follow progress on screen.' }, { mk: 'Вака градот би можел да прима барања преку интернет. Податоците што институциите веќе ги имаат би биле пополнети, па не би морале да печатите, да копирате документи или да чекате на шалтер, а состојбата би ја следеле на екран.', en: 'This is how the City could take applications online. Details that public bodies already hold would be filled in, so you would not have to print, copy documents or queue at a counter, and you could follow progress on screen.' }),
   source: { label: { mk: `Услугите на ${new URL(TOWN.site).host}`, en: `Services on ${new URL(TOWN.site).host}` }, href: FACTS.find((f) => f.href)?.href ?? TOWN.site },
   views: [
-    { id: 'baranje', label: { mk: 'Ново барање', en: 'New request' }, title: { mk: 'Паричен надоместок за новороденче', en: 'Payment for a newborn' }, lead: { mk: 'Истото барање, без печатење, копирање и чекање.', en: 'The same request, without printing, copying or queuing.' }, Page: Apply },
-    { id: 'moe', label: { mk: 'Моето барање', en: 'My request' }, title: { mk: 'Каде е моето барање', en: 'Where my request is' }, Page: Mine },
-    { id: 'denes', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се поднесува денес', en: 'How it is done today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
-    { id: 'teren', label: { mk: 'За копирање', en: 'For copiers' }, title: { mk: 'Дневник од терен', en: 'Fieldwork log' }, lead: { mk: 'За оној што ќе го прави ова во друг град: пополнете го кога вистински ќе поднесувате барање.', en: 'For whoever does this in another town: fill it in during a real application.' }, Page: Fieldwork },
+    { id: 'baranje', icon: 'send', label: { mk: 'Ново барање', en: 'New request' }, title: { mk: 'Паричен надоместок за новороденче', en: 'Payment for a newborn' }, lead: { mk: 'Истото барање, без печатење, копирање и чекање.', en: 'The same request, without printing, copying or queuing.' }, Page: Apply },
+    { id: 'moe', icon: 'folder-check', label: { mk: 'Моето барање', en: 'My request' }, title: { mk: 'Каде е моето барање', en: 'Where my request is' }, Page: Mine },
+    { id: 'denes', icon: 'slash-circle', label: { mk: 'Како е денес', en: 'Today' }, title: { mk: 'Како се поднесува денес', en: 'How it is done today' }, lead: { mk: 'Само што може да се провери.', en: 'Only what can be checked.' }, Page: Today },
+    { id: 'teren', icon: 'printer', label: { mk: 'За копирање', en: 'For copiers' }, title: { mk: 'Дневник од терен', en: 'Fieldwork log' }, lead: { mk: 'За оној што ќе го прави ова во друг град: пополнете го кога вистински ќе поднесувате барање.', en: 'For whoever does this in another town: fill it in during a real application.' }, Page: Fieldwork },
   ],
 }

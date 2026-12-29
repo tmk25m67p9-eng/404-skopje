@@ -3,30 +3,35 @@
    the result on a pale blue panel, folded details with a square plus, and cautions that stay in view.
    Used by the 404 site and by the prototype tools.
    ========================================================================================= */
-/* a prototype tool (pages/ToolPage.tsx): the label over the title, and its screens as a row of words, quieter than the site's menu */
+/* a prototype tool (pages/ToolPage.tsx): the label over the title, and its screens as white buttons on a pale blue strip, the open one black */
 .toolpage.toolpage { padding-block-end: 0; }
 .k-theme .toolpage .pagehead { margin-block-end: 0; }
 .k-theme .toollabel { max-inline-size: none; display: flex; align-items: flex-start; gap: .6rem; margin: 0; padding: .75rem clamp(1.25rem, 4vw, 3rem); background: #fff4d1; color: var(--sm-black); font-size: var(--t-small); line-height: 1.5; }
 .toollabel .k-icon { flex: none; margin-block-start: .1rem; }
 .toolpage .sm-head__band { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: clamp(1.25rem, 3vw, 2rem) clamp(1.5rem, 3.4vw, 2.4rem); }
 .toolpage .sm-head__band > * + * { margin-block: 0 !important; }
+/* what the tool is for */
+.toolpage .sm-head__text > * { margin: 0; }
+.k-theme .toolpage .sm-head__text p { margin-block-start: .75rem; max-inline-size: 44rem; font-size: 1.0625rem; line-height: 1.55; color: var(--sm-black); }
 .toolpage .sm-head__band .sm-art { block-size: 5.5rem; }
 @media (max-width: 699px) { .toolpage .sm-head__band .sm-art { display: none; } }
+.k-theme .toolpage.toolpage > .toolnav { margin-block: 1rem 1.75rem; }
 /* on a phone the title is one line where it can be, so that the tool itself starts on the first screen */
 @media (max-width: 639px) {
   .k-theme .toollabel { padding-block: .6rem; }
   .toolpage .sm-head__band { padding-block: 1rem 1.25rem; }
   .voorbeeld-theme.k-theme main .toolpage h1 { font-size: 1.5rem; line-height: 1.22; }
-  .k-theme .toolpage > .toolnav { margin-block: .25rem 1.25rem; }
+  .k-theme .toolpage .sm-head__text p { margin-block-start: .5rem; font-size: var(--t-small); line-height: 1.5; }
+  .k-theme .toolpage.toolpage > .toolnav { margin-block: .75rem 1.25rem; }
 }
-.k-theme .toolpage > .toolnav { margin-block: .5rem 1.75rem; }
-.toolnav ul { list-style: none; display: flex; gap: 1.75rem; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; border-block-end: 1px solid var(--sm-line); }
+.toolnav { border-radius: var(--k-radius-lg); background: var(--sm-sky); overflow: hidden; }
+.toolnav ul { list-style: none; display: flex; gap: .5rem; margin: 0; padding: .75rem; overflow-x: auto; scrollbar-width: none; }
 .toolnav ul::-webkit-scrollbar { display: none; }
 .toolnav li { flex: none; margin: 0; }
-.toolnav a { display: flex; align-items: center; min-block-size: 48px; border-block-end: 3px solid transparent; color: var(--k-ink-soft); font-size: .9375rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
-.toolnav a[aria-current] { border-color: var(--sm-black); color: var(--sm-black); font-weight: 700; }
-.toolnav a:focus-visible { outline: 3px solid var(--sm-black); outline-offset: -3px; }
-@media (hover: hover) { .toolnav a:hover { color: var(--sm-black); text-decoration: underline; } }
+.toolnav a { display: flex; align-items: center; gap: .5rem; min-block-size: 44px; padding-inline: 1rem; border-radius: var(--k-radius); background: #fff; color: var(--sm-black); font-size: var(--t-small); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.toolnav a[aria-current] { background: var(--sm-black); color: #fff; }
+.toolnav a:focus-visible { outline: 3px solid var(--sm-black); outline-offset: 2px; }
+@media (hover: hover) { .toolnav a:not([aria-current]):hover { color: var(--sm-blue); text-decoration: underline; } }
 @media print { .toolnav { display: none; } }
 
 .sm-calc { border: 1px solid var(--sm-line); border-radius: var(--k-radius-lg); background: #fff; box-shadow: var(--k-shadow); overflow: clip; }

@@ -30,6 +30,23 @@ function PlaceList({ onPick }: { onPick?: () => void }) {
   )
 }
 
+/** On the area's home page the band comes only after the list of places has been passed: above it, the button at the top and the list itself do the same. */
+function usePastList(on: boolean) {
+  const [past, setPast] = useState(false)
+  useEffect(() => {
+    if (!on) return
+    const look = () => {
+      const list = document.getElementById('places-h')?.closest('section'), header = document.querySelector('.sm-header')
+      setPast(!!list && !!header && list.getBoundingClientRect().bottom < header.getBoundingClientRect().bottom)
+    }
+    look()
+    window.addEventListener('scroll', look, { passive: true })
+    window.addEventListener('resize', look)
+    return () => { window.removeEventListener('scroll', look); window.removeEventListener('resize', look) }
+  }, [on])
+  return on && past
+}
+
 /** The band under the header: which place is open, and the way to another one. Only where there are several places. */
 export function PlaceBar({ route }: { route: string }) {
   const t = useT()
@@ -43,10 +60,12 @@ export function PlaceBar({ route }: { route: string }) {
     if (open && !d.open) d.showModal()
     if (!open && d.open) d.close()
   }, [open])
-  // the area's home page is the list itself
-  if (!MULTI || (MODE === 'area' && route === '')) return null
+  const home = MODE === 'area' && route === ''
+  const past = usePastList(MULTI && home)
+  // an open list keeps the band: it is part of it
+  if (!MULTI || (home && !past && !open)) return null
   return (
-    <nav className={`sm-placebar${MODE === 'area' ? ' sm-placebar--area' : ''}`} aria-label={t(AREA.choose)}>
+    <nav className={`sm-placebar${MODE === 'area' ? ' sm-placebar--area' : ''}${home ? ' sm-placebar--over' : ''}`} aria-label={t(AREA.choose)}>
       <div className="k-container sm-placebar__in">
         {MODE !== 'area' && <a className="sm-placebar__name" href="#/">{t(TOWN.fullName)}</a>}
         <button type="button" className="sm-btn sm-btn--line" aria-haspopup="dialog" onClick={() => setOpen(true)}>

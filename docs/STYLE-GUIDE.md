@@ -76,7 +76,7 @@ The exception: where the wrong reading would **accuse someone** (a named company
 - A sentence that passes a `stop` or `care` test is never left as small print.
 - Pages that are entirely about the matter (privacy, accessibility) say it in their text, without boxes.
 - The amber strip over a prototype tool's title is part of the frame, not a notice. It keeps its own look.
-- A tool's screens are a row of words under its title: grey, the open one black with a black line. The site's menu alone is blue.
+- A tool's screens are white buttons with an icon on a pale blue strip under its title, the open one black with white text. The site's menu alone is blue.
 
 Every notice has a 1 px edge and 16 px corners. Cards on a finding's page stay white, the closing record grey.
 One exception (23 December 2026): the first box has the tint and edge of the finding's importance. For Substantial

@@ -6,9 +6,10 @@ import './smart-apps.css'
 
 export { screen } from './links'
 
-/** One screen of a tool: #/kako-moze/<tool>/<id>. `within`: not a tab of its own, but opened from the tab with that id. */
-export type View = { id: string; within?: string; label: T; title: T; lead?: T; Page: () => ReactElement }
-export type AppDef = { views: View[]; source: { label: T; href: string } }
+/** One screen of a tool: #/kako-moze/<tool>/<id>. `within`: not a button of its own, but opened from the button with that id; every other screen has an icon. */
+export type View = { id: string; label: T; title: T; lead?: T; Page: () => ReactElement } & ({ icon: string; within?: undefined } | { within: string; icon?: undefined })
+/** `about`: the paragraph under the tool's title, what it is for and what it does better. It holds in every place that has the tool, or changes with its data. */
+export type AppDef = { about: T; views: View[]; source: { label: T; href: string } }
 
 /** A value kept on this device only (votes, a trial application, chosen topics). Nothing leaves the browser. */
 export function useStored<V>(key: string, initial: V): [V, (v: V) => void] {

@@ -55,9 +55,10 @@ export function Trail({ trail }: { trail: { href?: string; label: T }[] }) {
 
 /** Breadcrumb, then one rounded panel holding the title, then the lead: the head of every inner page. */
 /** `label`: a tool's strip over the title, in place of the badge. `art`: its drawing beside the title, on a wide screen. */
-export function PageHead({ trail, title, lead, children, docTitle, label, art }: { trail: { href?: string; label: T }[]; eyebrow?: T; title: T; lead?: T; children?: ReactNode; docTitle?: T; label?: ReactNode; art?: ReactNode }) {
+export function PageHead({ trail, title, lead, children, docTitle, label, art, intro }: { trail: { href?: string; label: T }[]; eyebrow?: T; title: T; lead?: T; children?: ReactNode; docTitle?: T; label?: ReactNode; art?: ReactNode; /** a short paragraph in the title card, under the title */ intro?: T }) {
   const t = useT()
   const kind = useKind()
+  const heading = <h1 className={titleSize(t(title))} data-doc-title={docTitle ? t(docTitle) : undefined}>{t(title)}</h1>
   return (
     <div className={`pagehead${kind ? ` pagehead--${kind}` : ''}`}>
       <Trail trail={trail} />
@@ -66,7 +67,7 @@ export function PageHead({ trail, title, lead, children, docTitle, label, art }:
         <div className="sm-head__band">
           {/* findings carry no badge (heading, red line and tint say it); tools do, because it warns they are not official services */}
           {!label && kind && kind !== 'findings' && <p className={`kindbadge kindbadge--${kind}`}><NlIcon name={KIND[kind].icon} size="md" /> {t(KIND[kind].badge)}</p>}
-          <h1 className={titleSize(t(title))} data-doc-title={docTitle ? t(docTitle) : undefined}>{t(title)}</h1>
+          {intro ? <div className="sm-head__text">{heading}<p>{t(intro)}</p></div> : heading}
           {art}
         </div>
       </div>
